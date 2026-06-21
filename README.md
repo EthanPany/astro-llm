@@ -7,6 +7,12 @@
 
 It looks like a fortune-telling almanac. It's actually a benchmark.
 
+**▶ Live demo:** https://2-actual-hack.vercel.app · **Repo:** https://github.com/EthanPany/astro-llm
+
+![Astro-LLM showcase](docs/demo.gif)
+
+> Five completely different themed layouts (almanac · oracle · court · ink · aurora), a step-by-step value-match quiz, and a live model-fortune board. Full walkthrough: [`docs/showcase.mp4`](docs/showcase.mp4).
+
 ---
 
 ## Why
