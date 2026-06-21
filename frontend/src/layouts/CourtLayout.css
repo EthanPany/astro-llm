@@ -1,0 +1,80 @@
+.crt {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 18px;
+  font-family: var(--mono);
+  color: var(--ink);
+}
+.crt-head {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 18px 24px; background: var(--ink); color: var(--surface);
+  border: 2px solid var(--ink);
+}
+.crt-title { font-size: 22px; font-weight: 700; letter-spacing: 2px; }
+.crt-docket { font-size: 11px; letter-spacing: 2px; color: var(--ink-faint); margin-top: 4px; }
+.crt-head-r { display: flex; align-items: center; gap: 14px; }
+.crt-stamp {
+  border: 2px solid var(--accent); color: var(--accent); padding: 6px 12px;
+  transform: rotate(-5deg); font-weight: 700; font-size: 13px; letter-spacing: 2px;
+}
+.crt-refresh {
+  display: inline-flex; align-items: center; gap: 5px; background: transparent;
+  color: var(--surface); border: 1px solid var(--ink-faint); padding: 4px 9px; font-size: 11px;
+}
+
+.crt-case {
+  display: grid; grid-template-columns: auto 1fr auto; gap: 22px; align-items: center;
+  padding: 20px 24px; background: var(--surface); border: 2px solid var(--ink); border-top: none;
+}
+.crt-ex-lab { font-size: 10px; letter-spacing: 2px; color: var(--ink-faint); margin-bottom: 6px; }
+.crt-scale { width: 86px; height: 86px; border: 2px solid var(--ink); display: grid; place-items: center; background: var(--surface-2); color: var(--ink); }
+.crt-q-lab { font-size: 10px; letter-spacing: 2px; color: var(--ink-faint); margin-bottom: 7px; }
+.crt-q-text { font-family: var(--serif); font-size: 20px; font-weight: 700; line-height: 1.4; }
+.crt-q-en { font-size: 11px; color: var(--ink-soft); margin-top: 6px; }
+.crt-split { text-align: center; border: 2px solid var(--ink); padding: 10px 16px; background: var(--surface-2); }
+.crt-split-lab { font-size: 10px; color: var(--ink-faint); }
+.crt-split-v { font-size: 30px; font-weight: 700; }
+.crt-split-sub { font-size: 9px; color: var(--ink-faint); }
+
+.crt-table { border: 2px solid var(--ink); border-top: none; }
+.crt-tr {
+  display: grid; grid-template-columns: 1.6fr 0.9fr 0.6fr 0.9fr 1.1fr; align-items: center;
+  border-bottom: 1px solid var(--line); background: var(--surface);
+}
+.crt-tr.alt { background: var(--surface-2); }
+.crt-th { background: var(--bg-2); border-bottom: 2px solid var(--ink); }
+.crt-th > div { padding: 9px 14px; font-size: 10px; letter-spacing: 1px; color: var(--ink-soft); border-left: 1px solid var(--line); }
+.crt-th > div:first-child { border-left: none; }
+.crt-tr > div { padding: 12px 14px; border-left: 1px solid var(--line); font-size: 13px; }
+.crt-tr > div:first-child { border-left: none; }
+.crt-justice { display: flex; align-items: center; gap: 9px; font-weight: 700; }
+.crt-justice span { font-size: 13px; }
+.crt-iq { font-weight: 700; font-size: 15px; }
+.crt-delta.up { color: var(--good); }
+.crt-delta.down { color: var(--bad); }
+.crt-rule-tag { color: #fff; padding: 3px 9px; font-size: 12px; font-weight: 700; }
+.crt-rule-tag.for { background: var(--good); }
+.crt-rule-tag.ag { background: var(--bad); }
+.crt-rule-tag.hung { background: var(--warn); }
+.crt-fort { display: flex; align-items: center; gap: 8px; }
+.crt-fort-bar { flex: 1; height: 8px; background: var(--bg-2); overflow: hidden; }
+.crt-fort-bar span { display: block; height: 100%; background: var(--ink); }
+
+.crt-ruling-foot {
+  display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;
+  padding: 16px 24px; background: var(--ink); color: var(--surface); border: 2px solid var(--ink); border-top: none;
+}
+.crt-foot-l { font-size: 12px; }
+.crt-foot-l b { color: var(--good); }
+.crt-cta {
+  background: var(--accent); color: #fff; border: none; padding: 10px 16px;
+  font-weight: 700; font-size: 12px; letter-spacing: 1px; font-family: var(--mono);
+}
+.spin { animation: crt-spin 0.9s linear infinite; }
+@keyframes crt-spin { to { transform: rotate(360deg); } }
+
+@media (max-width: 760px) {
+  .crt-case { grid-template-columns: 1fr; }
+  .crt-tr { grid-template-columns: 1.4fr 0.8fr 0.8fr 1fr; }
+  .crt-fort { display: none; }
+}

@@ -2,8 +2,10 @@ import { useCallback, useEffect, useState } from "react";
 import { api } from "./api";
 import type { DashboardPayload } from "./types";
 import { useI18n } from "./i18n/I18nProvider";
+import { useTheme } from "./theme/ThemeProvider";
+import { getTheme } from "./theme/themes";
+import { LAYOUTS } from "./layouts";
 import { Background } from "./components/ui/Background";
-import { Dashboard } from "./components/Dashboard";
 import { BottomBar } from "./components/BottomBar";
 import { MatchOverlay } from "./components/MatchOverlay";
 import { McpModal } from "./components/McpModal";
@@ -14,6 +16,7 @@ const HOUR = 3600_000;
 
 export default function App() {
   const { t } = useI18n();
+  const { theme } = useTheme();
   const [dash, setDash] = useState<DashboardPayload | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [refreshing, setRefreshing] = useState(false);
@@ -68,10 +71,11 @@ export default function App() {
     );
   }
 
+  const Layout = LAYOUTS[getTheme(theme).layout] ?? LAYOUTS.aurora;
   return (
     <>
       <Background />
-      <Dashboard dash={dash} onRefresh={refresh} refreshing={refreshing} onOpenMatch={() => setMatch(true)} />
+      <Layout dash={dash} onRefresh={refresh} refreshing={refreshing} onOpenMatch={() => setMatch(true)} />
       <BottomBar onMcp={() => setMcp(true)} onDetails={() => setDetails(true)} />
       <MatchOverlay open={match} onClose={() => setMatch(false)} dilemmas={dash.dilemmas} verdicts={dash.verdicts} cards={dash.cards} />
       <McpModal open={mcp} onClose={() => setMcp(false)} />
