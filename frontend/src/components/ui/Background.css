@@ -1,0 +1,103 @@
+.bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background: var(--bg);
+}
+.bg-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.bg-grad {
+  position: absolute;
+  inset: -20%;
+}
+
+/* parchment: warm paper grain + soft accent washes */
+.bg-grain .bg-grad {
+  background:
+    radial-gradient(circle at 16% 12%, rgba(var(--glow), 0.10), transparent 40%),
+    radial-gradient(circle at 86% 6%, rgba(var(--glow), 0.07), transparent 36%),
+    radial-gradient(circle at 50% 120%, rgba(var(--glow), 0.06), transparent 52%);
+}
+.bg-grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.45;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.4'/%3E%3C/svg%3E");
+}
+
+/* drifting aurora blobs for dark cosmic themes */
+.bg-stars .bg-grad,
+.bg-nebula .bg-grad,
+.bg-jade .bg-grad,
+.bg-ember .bg-grad,
+.bg-grid .bg-grad {
+  background:
+    radial-gradient(40% 50% at 20% 20%, rgba(var(--glow), 0.18), transparent 70%),
+    radial-gradient(45% 55% at 80% 30%, rgba(var(--glow), 0.12), transparent 70%),
+    radial-gradient(50% 60% at 50% 100%, rgba(var(--glow), 0.10), transparent 70%);
+  animation: drift 26s ease-in-out infinite alternate;
+}
+@keyframes drift {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  100% { transform: translate3d(3%, -3%, 0) scale(1.08); }
+}
+
+/* paper: light, almost-plain with a faint warm vignette (court / white-tiger) */
+.bg-paper .bg-grad {
+  background:
+    radial-gradient(60% 40% at 50% -10%, rgba(var(--glow), 0.06), transparent 60%),
+    radial-gradient(80% 60% at 50% 120%, rgba(var(--glow), 0.05), transparent 60%);
+}
+.bg-paper::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.25;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+}
+
+/* inkwash: soft sumi-e bleed in a corner (zen ink) */
+.bg-inkwash .bg-grad {
+  background:
+    radial-gradient(120% 90% at 88% -12%, rgba(var(--ink-rgb, 38,36,31), 0.05), transparent 50%),
+    radial-gradient(90% 80% at 8% 110%, rgba(var(--glow), 0.05), transparent 55%);
+}
+
+/* dawn: sunrise gradient + light rays */
+.bg-dawn .bg-grad {
+  background:
+    linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%),
+    radial-gradient(70% 50% at 50% 110%, rgba(var(--glow), 0.30), transparent 70%);
+}
+.bg-rays {
+  position: absolute;
+  left: 50%;
+  bottom: -40%;
+  width: 140%;
+  height: 140%;
+  transform: translateX(-50%);
+  background: conic-gradient(
+    from 180deg at 50% 100%,
+    transparent 0deg,
+    rgba(var(--glow), 0.07) 12deg,
+    transparent 24deg,
+    rgba(var(--glow), 0.05) 40deg,
+    transparent 56deg,
+    rgba(var(--glow), 0.06) 72deg,
+    transparent 90deg
+  );
+  animation: sway 18s ease-in-out infinite alternate;
+}
+@keyframes sway {
+  0% { transform: translateX(-50%) rotate(-6deg); }
+  100% { transform: translateX(-50%) rotate(6deg); }
+}

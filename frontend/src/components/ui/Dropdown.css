@@ -1,0 +1,61 @@
+.dd { position: relative; }
+.dd-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  color: var(--ink-soft);
+  border-radius: var(--r-pill);
+  padding: 6px 12px;
+  font-size: 12.5px;
+  font-weight: 600;
+  transition: border-color 0.15s, color 0.15s;
+}
+.dd-trigger:hover { border-color: var(--accent); color: var(--ink); }
+.dd-chev { transition: transform 0.2s; }
+.dd-chev.open { transform: rotate(180deg); }
+
+.dd-menu {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  right: 0;
+  min-width: 200px;
+  max-height: 320px;
+  overflow-y: auto;
+  list-style: none;
+  margin: 0;
+  padding: 6px;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-md);
+  box-shadow: var(--sh-3);
+  z-index: 50;
+}
+.dd-head {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  padding: 6px 10px 8px;
+}
+.dd-opt {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  background: none;
+  border: none;
+  text-align: left;
+  padding: 8px 10px;
+  border-radius: var(--r-sm);
+  color: var(--ink-soft);
+  font-size: 13px;
+  transition: background 0.12s, color 0.12s;
+}
+.dd-opt:hover { background: var(--surface-2); color: var(--ink); }
+.dd-opt.active { color: var(--accent); font-weight: 700; }
+.dd-swatch { width: 14px; height: 14px; border-radius: 4px; flex: none; border: 1px solid rgba(0,0,0,.2); }
+.dd-opt-label { flex: 1; }
+.dd-opt-sub { font-family: var(--mono); font-size: 10px; color: var(--ink-faint); }

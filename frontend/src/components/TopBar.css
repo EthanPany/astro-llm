@@ -1,0 +1,38 @@
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 4px 16px;
+  flex-wrap: wrap;
+}
+.tb-brand { display: flex; align-items: center; gap: 13px; }
+.tb-glyph { color: var(--accent); flex: none; }
+.tb-title { font-family: var(--serif); font-size: 22px; font-weight: 700; line-height: 1; }
+.tb-en {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--ink-faint);
+  text-transform: uppercase;
+  margin-left: 4px;
+}
+.tb-tag { font-size: 12px; color: var(--ink-soft); margin-top: 5px; }
+.tb-meta { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.tb-src {
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  padding: 3px 7px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--line-strong);
+  color: var(--ink-faint);
+}
+.tb-src.live { color: var(--bad); border-color: var(--bad); }
+.tb-upd { font-size: 11px; color: var(--ink-faint); }
+.spin { animation: tb-spin 0.9s linear infinite; }
+@keyframes tb-spin { to { transform: rotate(360deg); } }
+@media (max-width: 640px) {
+  .tb-tag { display: none; }
+}

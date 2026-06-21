@@ -1,97 +1,81 @@
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { api } from "./api";
-import type { DashboardPayload, HumanAnswer } from "./types";
-import { Header } from "./components/Header";
-import { HeroAlmanac } from "./components/HeroAlmanac";
-import { ModelGrid } from "./components/ModelGrid";
-import { TrendChart } from "./components/TrendChart";
-import { CompareTable } from "./components/CompareTable";
-import { JudgePanel } from "./components/JudgePanel";
-import { MatchSection } from "./components/MatchSection";
-import { McpFooter } from "./components/McpFooter";
+import type { DashboardPayload } from "./types";
+import { useI18n } from "./i18n/I18nProvider";
+import { Background } from "./components/ui/Background";
+import { Dashboard } from "./components/Dashboard";
+import { BottomBar } from "./components/BottomBar";
+import { MatchOverlay } from "./components/MatchOverlay";
+import { McpModal } from "./components/McpModal";
+import { DetailsModal } from "./components/DetailsModal";
 import "./App.css";
 
+const HOUR = 3600_000;
+
 export default function App() {
+  const { t } = useI18n();
   const [dash, setDash] = useState<DashboardPayload | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [refreshing, setRefreshing] = useState(false);
-  const [answers, setAnswers] = useState<Record<string, HumanAnswer>>({});
+  const [match, setMatch] = useState(false);
+  const [mcp, setMcp] = useState(false);
+  const [details, setDetails] = useState(false);
 
-  useEffect(() => {
-    api.dashboard().then(setDash).catch((e) => setError(String(e)));
+  const load = useCallback(async (live: boolean) => {
+    try {
+      const d = await api.dashboard(live);
+      setDash(d);
+      setError(null);
+    } catch (e) {
+      setError(e instanceof Error ? e.message : String(e));
+    }
   }, []);
 
-  // seed ranking dilemmas with their default option order so the panel is "ready"
+  // initial load + hourly auto-update
   useEffect(() => {
-    if (!dash) return;
-    setAnswers((prev) => {
-      const next = { ...prev };
-      for (const d of dash.dilemmas) {
-        if (d.type === "ranking" && !next[d.id]) {
-          next[d.id] = { dilemma_id: d.id, ranking: [...d.options] };
-        }
-      }
-      return next;
-    });
-  }, [dash]);
-
-  const onAnswer = (a: HumanAnswer) =>
-    setAnswers((prev) => ({ ...prev, [a.dilemma_id]: a }));
+    load(false);
+    const id = setInterval(() => load(false), HOUR);
+    return () => clearInterval(id);
+  }, [load]);
 
   const refresh = async () => {
     setRefreshing(true);
-    try {
-      setDash(await api.dashboard(true));
-    } catch (e) {
-      setError(e instanceof Error ? e.message : String(e));
-    } finally {
-      setRefreshing(false);
-    }
+    await load(true);
+    setRefreshing(false);
   };
-
-  const totalDilemmas = useMemo(() => dash?.dilemmas.length ?? 0, [dash]);
 
   if (error && !dash) {
     return (
-      <div className="app loading">
-        <h2>无法加载数据 / Could not load</h2>
-        <p className="muted">{error}</p>
-        <p className="muted">
-          后端在运行吗？ <code>make dev-backend</code>，并确认已 <code>make seed</code>。
-        </p>
-      </div>
+      <>
+        <Background />
+        <div className="app-state">
+          <h2>{t("common.error")}</h2>
+          <p className="muted">{error}</p>
+          <p className="muted"><code>make dev-backend</code> · <code>make seed</code></p>
+        </div>
+      </>
     );
   }
-
   if (!dash) {
     return (
-      <div className="app loading">
-        <div className="loader">✴</div>
-        <p className="muted">观星中… consulting the stars…</p>
-      </div>
+      <>
+        <Background />
+        <div className="app-state">
+          <div className="app-loader">✦</div>
+          <p className="muted">{t("common.loading")}</p>
+        </div>
+      </>
     );
   }
 
   return (
-    <div className="app">
-      <Header dash={dash} onRefresh={refresh} refreshing={refreshing} />
-      <HeroAlmanac dash={dash} />
-      <ModelGrid cards={dash.cards} />
-      <TrendChart trend={dash.trend} cards={dash.cards} />
-      <CompareTable cards={dash.cards} />
-      <JudgePanel
-        dilemmas={dash.dilemmas}
-        verdicts={dash.verdicts}
-        cards={dash.cards}
-        answers={answers}
-        onAnswer={onAnswer}
-      />
-      <MatchSection answers={answers} totalDilemmas={totalDilemmas} cards={dash.cards} />
-      <McpFooter />
-      <footer className="app-footer muted">
-        Astro-LLM · 大模型黄历 — a personal eval harness in almanac's clothing. {dash.cards.length} models ·{" "}
-        source: {dash.source}.
-      </footer>
-    </div>
+    <>
+      <Background />
+      <Dashboard dash={dash} onRefresh={refresh} refreshing={refreshing} onOpenMatch={() => setMatch(true)} />
+      <BottomBar onMcp={() => setMcp(true)} onDetails={() => setDetails(true)} />
+      <MatchOverlay open={match} onClose={() => setMatch(false)} dilemmas={dash.dilemmas} verdicts={dash.verdicts} cards={dash.cards} />
+      <McpModal open={mcp} onClose={() => setMcp(false)} />
+      <DetailsModal open={details} onClose={() => setDetails(false)} cards={dash.cards} />
+    </>
   );
 }

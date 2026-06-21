@@ -1,0 +1,45 @@
+/* Per-theme structural flourishes layered on top of the shared layout.
+   Palette + fonts come from theme/themes.ts; these add the "feel". */
+
+/* woodblock / rice-paper: nearly-square corners, hairline rules */
+[data-theme="almanac"],
+[data-theme="ink"] {
+  --r-lg: 3px; --r-md: 3px; --r-sm: 2px; --r-xl: 4px; --r-pill: 3px;
+}
+[data-theme="almanac"] .panel,
+[data-theme="ink"] .panel { backdrop-filter: none; }
+
+/* court: brutalist — square, hard ink borders, stamp chips */
+[data-theme="court"] {
+  --r-lg: 2px; --r-md: 2px; --r-sm: 2px; --r-xl: 2px; --r-pill: 2px;
+}
+[data-theme="court"] .panel,
+[data-theme="court"] .mc {
+  border-width: 1.5px;
+  border-color: var(--line-strong);
+  backdrop-filter: none;
+}
+[data-theme="court"] .chip { border-radius: 2px; text-transform: uppercase; letter-spacing: 0.06em; }
+[data-theme="court"] .btn { border-radius: 2px; letter-spacing: 0.04em; }
+
+/* oracle: thin gilt corners + spaced caps */
+[data-theme="oracle"] { --r-lg: 7px; --r-md: 6px; --r-xl: 9px; }
+[data-theme="oracle"] h1,
+[data-theme="oracle"] h2 { letter-spacing: 0.04em; }
+
+/* neon: glow on numbers, scanline-sharp corners */
+[data-theme="neon"] {
+  --r-lg: 6px; --r-md: 5px; --r-sm: 3px; --r-xl: 8px;
+}
+[data-theme="neon"] .mc-iqval,
+[data-theme="neon"] .hero-iq-val,
+[data-theme="neon"] .tnum {
+  text-shadow: 0 0 10px rgba(var(--glow), 0.55);
+}
+[data-theme="neon"] .panel,
+[data-theme="neon"] .mc { box-shadow: 0 0 0 1px rgba(var(--glow), 0.10), var(--sh-1); }
+
+/* the calligraphic / display themes get the big headline in the brush face */
+.hero-headline { font-family: var(--display); }
+[data-theme="neon"] .hero-headline,
+[data-theme="court"] .hero-headline { letter-spacing: 0; }

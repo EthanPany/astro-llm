@@ -1,84 +1,86 @@
+import { ArrowDownRight, ArrowUpRight } from "lucide-react";
 import type { AlmanacCard } from "../types";
-import { CountUp } from "./CountUp";
-import { ZodiacBadge } from "./ZodiacBadge";
+import { useI18n } from "../i18n/I18nProvider";
+import { AnimatedBar } from "./ui/AnimatedBar";
+import { AnimatedNumber } from "./ui/AnimatedNumber";
+import { ProviderIcon } from "./ui/ProviderIcon";
+import { TiltCard } from "./ui/TiltCard";
 import "./ModelCard.css";
 
-function statusClass(status: string): string {
-  if (status.includes("夯爆")) return "good";
-  if (status.includes("低迷")) return "bad";
+function statusClass(s: string) {
+  if (s.includes("夯爆")) return "good";
+  if (s.includes("低迷")) return "bad";
   return "warn";
 }
 
-const ACTION_LABEL: Record<string, string> = {
-  speed_up: "宜速冲",
-  hold: "宜稳健",
-  conserve: "忌梭哈",
-};
-
 export function ModelCard({ c, rank }: { c: AlmanacCard; rank: number }) {
-  const delta = c.iq_delta;
-  const deltaStr = `${delta >= 0 ? "▲" : "▼"} ${Math.abs(delta).toFixed(1)}`;
+  const { t } = useI18n();
+  const up = c.iq_delta >= 0;
   return (
-    <article className="mcard" style={{ "--accent": c.color } as React.CSSProperties}>
-      <div className="mcard-top">
-        <span className="mcard-glyph">{c.glyph}</span>
-        <div className="mcard-id">
-          <div className="mcard-name">
-            {c.display_name}
-            {c.lucky && <span className="luck" title="今日吉">🍀</span>}
+    <TiltCard className="mc" glow={hexToRgb(c.color)} style={{ "--mc": c.color } as React.CSSProperties}>
+      <div className="mc-body">
+        <div className="mc-top">
+          <span className="mc-ico">
+            <ProviderIcon family={c.family} size={20} color={c.color} />
+          </span>
+          <div className="mc-id">
+            <div className="mc-name">{c.display_name}</div>
+            <div className="mc-tier">
+              {c.tier}
+              {!c.available && <span className="mc-sim">{t("card.sim")}</span>}
+            </div>
           </div>
-          <div className="mcard-tags">
-            <span className="tier">{c.tier}</span>
-            <span className="fam mono">{c.family}</span>
-            {!c.available && <span className="synth" title="No API key — simulated">sim</span>}
+          <span className="mc-rank mono">{rank}</span>
+        </div>
+
+        <div className="mc-iqrow">
+          <div className="mc-iq">
+            <AnimatedNumber value={c.iq} decimals={1} className="tnum mc-iqval" />
+            <span className="mc-iqu">{t("card.iq")}</span>
+          </div>
+          <div className="mc-right">
+            <span className={`mc-delta ${up ? "up" : "down"}`}>
+              {up ? <ArrowUpRight size={13} /> : <ArrowDownRight size={13} />}
+              {Math.abs(c.iq_delta).toFixed(1)}
+            </span>
+            <span className={`chip ${statusClass(c.status)}`}>{t(`status.${c.status}` as never)}</span>
           </div>
         </div>
-        <span className="mcard-rank mono">#{rank}</span>
-      </div>
 
-      <div className="mcard-iq">
-        <div className="iqval">
-          <CountUp value={c.iq} decimals={1} className="tnum" />
-          <span className="iqunit">IQ</span>
+        <div className="mc-fortune">
+          <AnimatedBar pct={c.fortune_score} color={c.color} height={20} />
+          <span className="mc-fortune-lab mono">
+            {t("card.fortune")} {c.fortune_score.toFixed(0)}
+          </span>
         </div>
-        <div className={`iqdelta ${delta >= 0 ? "up" : "down"}`}>{deltaStr}</div>
-        <span className={`chip ${statusClass(c.status)} mcard-status`}>{c.status}</span>
-      </div>
 
-      <div className="fortune-bar" title={`运势 ${c.fortune_score}`}>
-        <div className="fortune-fill" style={{ width: `${c.fortune_score}%` }} />
-        <span className="fortune-label mono">运势 {c.fortune_score.toFixed(0)}</span>
-      </div>
+        <div className="mc-foot">
+          <span className="mc-zodiac" title={c.zodiac?.element}>
+            <span className="mc-zsym">{c.zodiac?.symbol}</span>
+            {c.zodiac?.sun_sign}
+          </span>
+          {c.suggestion && (
+            <span className={`mc-action ${c.suggestion.action}`}>
+              {t(`action.${c.suggestion.action}` as never)}
+            </span>
+          )}
+        </div>
 
-      <div className="mcard-zodiac">
-        <ZodiacBadge z={c.zodiac} compact />
-        <span className={`action-pill ${c.suggestion?.action ?? "hold"}`}>
-          {ACTION_LABEL[c.suggestion?.action ?? "hold"]}
-        </span>
+        <div className="mc-stats mono">
+          <span>{c.pass_count}/{c.total}</span>
+          <span>{fmtMs(c.latency_ms_avg)}</span>
+          <span>${c.cost_usd.toFixed(4)}</span>
+        </div>
       </div>
-
-      <div className="mcard-stats">
-        <Stat k="通过" v={`${c.pass_count}/${c.total}`} />
-        <Stat k="耗时" v={fmtMs(c.latency_ms_avg)} />
-        <Stat k="tokens" v={fmtTok(c.tokens_total)} />
-        <Stat k="费用" v={`$${c.cost_usd.toFixed(4)}`} />
-      </div>
-    </article>
+    </TiltCard>
   );
 }
 
-function Stat({ k, v }: { k: string; v: string }) {
-  return (
-    <div className="stat">
-      <span className="sk">{k}</span>
-      <span className="sv mono">{v}</span>
-    </div>
-  );
-}
-
-function fmtMs(ms: number): string {
+function fmtMs(ms: number) {
   return ms >= 1000 ? `${(ms / 1000).toFixed(1)}s` : `${ms}ms`;
 }
-function fmtTok(t: number): string {
-  return t >= 1000 ? `${(t / 1000).toFixed(1)}k` : `${t}`;
+function hexToRgb(hex: string): string {
+  const m = hex.replace("#", "");
+  const n = parseInt(m.length === 3 ? m.split("").map((c) => c + c).join("") : m, 16);
+  return `${(n >> 16) & 255},${(n >> 8) & 255},${n & 255}`;
 }

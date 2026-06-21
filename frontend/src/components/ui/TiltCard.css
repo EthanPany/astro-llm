@@ -1,0 +1,26 @@
+.tilt-card {
+  position: relative;
+  border-radius: var(--r-lg, 20px);
+  transform-style: preserve-3d;
+  will-change: transform;
+  isolation: isolate;
+}
+.tilt-spotlight {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+  z-index: 2;
+  mix-blend-mode: screen;
+}
+.tilt-card:hover .tilt-spotlight {
+  opacity: 1;
+}
+.tilt-inner {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  transform: translateZ(0.01px);
+}

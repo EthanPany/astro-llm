@@ -1,29 +1,10 @@
 /* ============================================================
-   Design tokens — warm-paper almanac meets clean editorial.
-   Black & white base, one accent per model, soft rounded cards.
+   Structural tokens (theme-independent). Color variables (--bg,
+   --surface, --ink, --accent, --glow, …) are injected onto <html>
+   by applyTheme() in theme/themes.ts. Back-compat aliases below let
+   older component CSS keep resolving to the active theme.
    ============================================================ */
 :root {
-  /* paper + ink */
-  --paper: #f4efe4;
-  --paper-2: #efe8da;
-  --card: #fffdf8;
-  --card-2: #faf6ec;
-  --ink: #1a1712;
-  --ink-soft: #5c5446;
-  --ink-faint: #8c8372;
-  --line: #ddd3bf;
-  --line-strong: #c8bca3;
-
-  /* status semantics */
-  --good: #2f7d52;
-  --good-bg: #e4f0e6;
-  --warn: #b5762a;
-  --warn-bg: #f6 ebd8;
-  --warn-bg: #f6ecda;
-  --bad: #b23b3b;
-  --bad-bg: #f5e2dd;
-  --gold: #b8902f;
-
   /* type */
   --serif: "Fraunces", Georgia, "Times New Roman", serif;
   --sans: "Space Grotesk", system-ui, -apple-system, sans-serif;
@@ -32,17 +13,26 @@
   /* radii */
   --r-sm: 8px;
   --r-md: 14px;
-  --r-lg: 22px;
-  --r-xl: 30px;
+  --r-lg: 20px;
+  --r-xl: 28px;
   --r-pill: 999px;
 
-  /* shadow */
-  --sh-1: 0 1px 2px rgba(26, 23, 18, 0.05), 0 2px 8px rgba(26, 23, 18, 0.04);
-  --sh-2: 0 4px 14px rgba(26, 23, 18, 0.08), 0 1px 3px rgba(26, 23, 18, 0.06);
-  --sh-3: 0 18px 50px rgba(26, 23, 18, 0.14), 0 4px 12px rgba(26, 23, 18, 0.08);
+  /* elevation (works on light + dark) */
+  --sh-1: 0 1px 2px rgba(0, 0, 0, 0.12), 0 2px 10px rgba(0, 0, 0, 0.08);
+  --sh-2: 0 6px 20px rgba(0, 0, 0, 0.18), 0 1px 3px rgba(0, 0, 0, 0.12);
+  --sh-3: 0 22px 60px rgba(0, 0, 0, 0.30), 0 4px 14px rgba(0, 0, 0, 0.14);
 
-  /* spacing rhythm */
-  --gap: 18px;
-  --pad: 22px;
-  --maxw: 1140px;
+  --gap: 16px;
+  --pad: 20px;
+  --maxw: 1320px;
+
+  /* ---- back-compat aliases (old names -> live theme vars) ---- */
+  --paper: var(--bg);
+  --paper-2: var(--bg-2);
+  --card: var(--surface);
+  --card-2: var(--surface-2);
+  --gold: var(--accent);
+  --good-bg: color-mix(in srgb, var(--good) 18%, transparent);
+  --warn-bg: color-mix(in srgb, var(--warn) 18%, transparent);
+  --bad-bg: color-mix(in srgb, var(--bad) 18%, transparent);
 }

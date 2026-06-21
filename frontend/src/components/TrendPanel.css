@@ -1,0 +1,26 @@
+.trend-panel { padding: 16px 16px 14px; }
+.trend-chart { margin: 0 -4px; }
+.trend-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin-top: 8px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.tl-item { display: inline-flex; align-items: center; gap: 6px; font-size: 11.5px; color: var(--ink-soft); }
+.tl-dot { width: 9px; height: 9px; border-radius: 3px; }
+
+.trend-tip {
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-md);
+  padding: 9px 11px;
+  box-shadow: var(--sh-2);
+  font-size: 12px;
+}
+.tt-date { color: var(--ink-faint); font-size: 10.5px; margin-bottom: 6px; }
+.tt-row { display: flex; align-items: center; gap: 7px; margin: 2px 0; }
+.tt-dot { width: 8px; height: 8px; border-radius: 2px; flex: none; }
+.tt-name { color: var(--ink-soft); min-width: 96px; }
+.tt-val { color: var(--ink); margin-left: auto; font-weight: 700; }
