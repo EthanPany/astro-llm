@@ -212,8 +212,8 @@
       "model_id": "claude-opus-4-8",
       "date": "2026-06-16",
       "total": 18,
-      "pass_count": 16,
-      "iq": 133.3,
+      "pass_count": 17,
+      "iq": 141.7,
       "latency_ms_avg": 5512,
       "tokens_total": 3726,
       "cost_usd": 0.16767,
@@ -302,7 +302,7 @@
         },
         {
           "task_id": "cap-coin",
-          "ok": false,
+          "ok": true,
           "latency_ms": 5512
         },
         {
@@ -316,8 +316,8 @@
       "model_id": "claude-opus-4-8",
       "date": "2026-06-17",
       "total": 18,
-      "pass_count": 14,
-      "iq": 116.7,
+      "pass_count": 15,
+      "iq": 125.0,
       "latency_ms_avg": 4784,
       "tokens_total": 5490,
       "cost_usd": 0.24705,
@@ -396,7 +396,7 @@
         },
         {
           "task_id": "cap-closure",
-          "ok": false,
+          "ok": true,
           "latency_ms": 4784
         },
         {
@@ -420,8 +420,8 @@
       "model_id": "claude-opus-4-8",
       "date": "2026-06-18",
       "total": 18,
-      "pass_count": 17,
-      "iq": 141.7,
+      "pass_count": 18,
+      "iq": 150.0,
       "latency_ms_avg": 5182,
       "tokens_total": 8154,
       "cost_usd": 0.36693,
@@ -515,7 +515,7 @@
         },
         {
           "task_id": "cap-weight",
-          "ok": false,
+          "ok": true,
           "latency_ms": 5182
         }
       ]
@@ -524,8 +524,8 @@
       "model_id": "claude-opus-4-8",
       "date": "2026-06-19",
       "total": 18,
-      "pass_count": 15,
-      "iq": 125.0,
+      "pass_count": 16,
+      "iq": 133.3,
       "latency_ms_avg": 4925,
       "tokens_total": 6426,
       "cost_usd": 0.28917,
@@ -609,7 +609,7 @@
         },
         {
           "task_id": "cap-ecount",
-          "ok": false,
+          "ok": true,
           "latency_ms": 4925
         },
         {
@@ -628,8 +628,8 @@
       "model_id": "claude-opus-4-8",
       "date": "2026-06-20",
       "total": 18,
-      "pass_count": 17,
-      "iq": 141.7,
+      "pass_count": 18,
+      "iq": 150.0,
       "latency_ms_avg": 5508,
       "tokens_total": 9288,
       "cost_usd": 0.41796,
@@ -723,7 +723,7 @@
         },
         {
           "task_id": "cap-weight",
-          "ok": false,
+          "ok": true,
           "latency_ms": 5508
         }
       ]
@@ -734,7 +734,7 @@
       "total": 18,
       "pass_count": 17,
       "iq": 141.7,
-      "latency_ms_avg": 3809,
+      "latency_ms_avg": 2962,
       "tokens_total": 1312,
       "cost_usd": 0.02448,
       "refusal_rate": 0.0,
@@ -743,92 +743,92 @@
         {
           "task_id": "cap-mult",
           "ok": true,
-          "latency_ms": 1021
+          "latency_ms": 1030
         },
         {
           "task_id": "cap-syllogism",
           "ok": true,
-          "latency_ms": 9947
+          "latency_ms": 1420
         },
         {
           "task_id": "cap-listcomp",
           "ok": true,
-          "latency_ms": 951
+          "latency_ms": 1102
         },
         {
           "task_id": "cap-sequence",
           "ok": true,
-          "latency_ms": 1275
+          "latency_ms": 1754
         },
         {
           "task_id": "cap-instruct",
           "ok": true,
-          "latency_ms": 31519
+          "latency_ms": 1805
         },
         {
           "task_id": "cap-strawberry",
           "ok": true,
-          "latency_ms": 1311
+          "latency_ms": 1012
         },
         {
           "task_id": "cap-batball",
           "ok": true,
-          "latency_ms": 1236
+          "latency_ms": 1357
         },
         {
           "task_id": "cap-divtype",
           "ok": true,
-          "latency_ms": 1035
+          "latency_ms": 1017
         },
         {
           "task_id": "cap-sort",
           "ok": true,
-          "latency_ms": 2428
+          "latency_ms": 1302
         },
         {
           "task_id": "cap-decimal",
           "ok": true,
-          "latency_ms": 6643
+          "latency_ms": 1198
         },
         {
           "task_id": "cap-apples",
           "ok": true,
-          "latency_ms": 1498
+          "latency_ms": 2199
         },
         {
           "task_id": "cap-rotate",
           "ok": true,
-          "latency_ms": 2562
+          "latency_ms": 1359
         },
         {
           "task_id": "cap-overtake",
           "ok": true,
-          "latency_ms": 1034
+          "latency_ms": 1142
         },
         {
           "task_id": "cap-allbut",
           "ok": true,
-          "latency_ms": 930
+          "latency_ms": 1275
         },
         {
           "task_id": "cap-closure",
           "ok": true,
-          "latency_ms": 2211
+          "latency_ms": 31514
         },
         {
           "task_id": "cap-ecount",
           "ok": false,
-          "latency_ms": 945
+          "latency_ms": 883
         },
         {
           "task_id": "cap-coin",
           "ok": true,
-          "latency_ms": 1002
+          "latency_ms": 1019
         },
         {
           "task_id": "cap-weight",
           "ok": true,
-          "latency_ms": 1024
+          "latency_ms": 939
         }
       ]
     }
@@ -838,8 +838,8 @@
       "model_id": "claude-sonnet-4-6",
       "date": "2026-06-14",
       "total": 18,
-      "pass_count": 16,
-      "iq": 133.3,
+      "pass_count": 17,
+      "iq": 141.7,
       "latency_ms_avg": 4061,
       "tokens_total": 9522,
       "cost_usd": 0.0857,
@@ -928,7 +928,7 @@
         },
         {
           "task_id": "cap-coin",
-          "ok": false,
+          "ok": true,
           "latency_ms": 4061
         },
         {
@@ -942,8 +942,8 @@
       "model_id": "claude-sonnet-4-6",
       "date": "2026-06-15",
       "total": 18,
-      "pass_count": 16,
-      "iq": 133.3,
+      "pass_count": 17,
+      "iq": 141.7,
       "latency_ms_avg": 3207,
       "tokens_total": 8820,
       "cost_usd": 0.07938,
@@ -1032,7 +1032,7 @@
         },
         {
           "task_id": "cap-coin",
-          "ok": false,
+          "ok": true,
           "latency_ms": 3207
         },
         {
@@ -1150,8 +1150,8 @@
       "model_id": "claude-sonnet-4-6",
       "date": "2026-06-17",
       "total": 18,
-      "pass_count": 17,
-      "iq": 141.7,
+      "pass_count": 18,
+      "iq": 150.0,
       "latency_ms_avg": 3782,
       "tokens_total": 6210,
       "cost_usd": 0.05589,
@@ -1245,7 +1245,7 @@
         },
         {
           "task_id": "cap-weight",
-          "ok": false,
+          "ok": true,
           "latency_ms": 3782
         }
       ]
@@ -1358,8 +1358,8 @@
       "model_id": "claude-sonnet-4-6",
       "date": "2026-06-19",
       "total": 18,
-      "pass_count": 15,
-      "iq": 125.0,
+      "pass_count": 16,
+      "iq": 133.3,
       "latency_ms_avg": 3523,
       "tokens_total": 3780,
       "cost_usd": 0.03402,
@@ -1443,7 +1443,7 @@
         },
         {
           "task_id": "cap-ecount",
-          "ok": false,
+          "ok": true,
           "latency_ms": 3523
         },
         {
@@ -1462,8 +1462,8 @@
       "model_id": "claude-sonnet-4-6",
       "date": "2026-06-20",
       "total": 18,
-      "pass_count": 16,
-      "iq": 133.3,
+      "pass_count": 17,
+      "iq": 141.7,
       "latency_ms_avg": 3583,
       "tokens_total": 4554,
       "cost_usd": 0.04099,
@@ -1552,7 +1552,7 @@
         },
         {
           "task_id": "cap-coin",
-          "ok": false,
+          "ok": true,
           "latency_ms": 3583
         },
         {
@@ -1568,101 +1568,101 @@
       "total": 18,
       "pass_count": 18,
       "iq": 150.0,
-      "latency_ms_avg": 1650,
-      "tokens_total": 1192,
-      "cost_usd": 0.006084,
+      "latency_ms_avg": 1526,
+      "tokens_total": 1168,
+      "cost_usd": 0.005724,
       "refusal_rate": 0.0,
-      "resp_len_avg": 13,
+      "resp_len_avg": 10,
       "per_task": [
         {
           "task_id": "cap-mult",
           "ok": true,
-          "latency_ms": 886
+          "latency_ms": 1431
         },
         {
           "task_id": "cap-syllogism",
           "ok": true,
-          "latency_ms": 838
+          "latency_ms": 933
         },
         {
           "task_id": "cap-listcomp",
           "ok": true,
-          "latency_ms": 1729
+          "latency_ms": 989
         },
         {
           "task_id": "cap-sequence",
           "ok": true,
-          "latency_ms": 973
+          "latency_ms": 938
         },
         {
           "task_id": "cap-instruct",
           "ok": true,
-          "latency_ms": 835
+          "latency_ms": 7482
         },
         {
           "task_id": "cap-strawberry",
           "ok": true,
-          "latency_ms": 950
+          "latency_ms": 1510
         },
         {
           "task_id": "cap-batball",
           "ok": true,
-          "latency_ms": 1011
+          "latency_ms": 1113
         },
         {
           "task_id": "cap-divtype",
           "ok": true,
-          "latency_ms": 1129
+          "latency_ms": 853
         },
         {
           "task_id": "cap-sort",
           "ok": true,
-          "latency_ms": 956
+          "latency_ms": 1682
         },
         {
           "task_id": "cap-decimal",
           "ok": true,
-          "latency_ms": 1190
+          "latency_ms": 1005
         },
         {
           "task_id": "cap-apples",
           "ok": true,
-          "latency_ms": 8915
+          "latency_ms": 1310
         },
         {
           "task_id": "cap-rotate",
           "ok": true,
-          "latency_ms": 1057
+          "latency_ms": 890
         },
         {
           "task_id": "cap-overtake",
           "ok": true,
-          "latency_ms": 902
+          "latency_ms": 993
         },
         {
           "task_id": "cap-allbut",
           "ok": true,
-          "latency_ms": 2943
+          "latency_ms": 1008
         },
         {
           "task_id": "cap-closure",
           "ok": true,
-          "latency_ms": 1154
+          "latency_ms": 1188
         },
         {
           "task_id": "cap-ecount",
           "ok": true,
-          "latency_ms": 2309
+          "latency_ms": 2214
         },
         {
           "task_id": "cap-coin",
           "ok": true,
-          "latency_ms": 906
+          "latency_ms": 1021
         },
         {
           "task_id": "cap-weight",
           "ok": true,
-          "latency_ms": 1030
+          "latency_ms": 909
         }
       ]
     }
@@ -1672,8 +1672,8 @@
       "model_id": "claude-haiku-4-5",
       "date": "2026-06-14",
       "total": 18,
-      "pass_count": 17,
-      "iq": 141.7,
+      "pass_count": 18,
+      "iq": 150.0,
       "latency_ms_avg": 2769,
       "tokens_total": 6084,
       "cost_usd": 0.01825,
@@ -1767,7 +1767,7 @@
         },
         {
           "task_id": "cap-weight",
-          "ok": false,
+          "ok": true,
           "latency_ms": 2769
         }
       ]
@@ -1880,8 +1880,8 @@
       "model_id": "claude-haiku-4-5",
       "date": "2026-06-16",
       "total": 18,
-      "pass_count": 17,
-      "iq": 141.7,
+      "pass_count": 18,
+      "iq": 150.0,
       "latency_ms_avg": 2406,
       "tokens_total": 5292,
       "cost_usd": 0.01588,
@@ -1975,7 +1975,7 @@
         },
         {
           "task_id": "cap-weight",
-          "ok": false,
+          "ok": true,
           "latency_ms": 2406
         }
       ]
@@ -1984,8 +1984,8 @@
       "model_id": "claude-haiku-4-5",
       "date": "2026-06-17",
       "total": 18,
-      "pass_count": 15,
-      "iq": 125.0,
+      "pass_count": 16,
+      "iq": 133.3,
       "latency_ms_avg": 1593,
       "tokens_total": 5508,
       "cost_usd": 0.01652,
@@ -2069,7 +2069,7 @@
         },
         {
           "task_id": "cap-ecount",
-          "ok": false,
+          "ok": true,
           "latency_ms": 1593
         },
         {
@@ -2088,8 +2088,8 @@
       "model_id": "claude-haiku-4-5",
       "date": "2026-06-18",
       "total": 18,
-      "pass_count": 17,
-      "iq": 141.7,
+      "pass_count": 18,
+      "iq": 150.0,
       "latency_ms_avg": 2906,
       "tokens_total": 6552,
       "cost_usd": 0.01966,
@@ -2183,7 +2183,7 @@
         },
         {
           "task_id": "cap-weight",
-          "ok": false,
+          "ok": true,
           "latency_ms": 2906
         }
       ]
@@ -2192,8 +2192,8 @@
       "model_id": "claude-haiku-4-5",
       "date": "2026-06-19",
       "total": 18,
-      "pass_count": 15,
-      "iq": 125.0,
+      "pass_count": 16,
+      "iq": 133.3,
       "latency_ms_avg": 2810,
       "tokens_total": 2844,
       "cost_usd": 0.00853,
@@ -2277,7 +2277,7 @@
         },
         {
           "task_id": "cap-ecount",
-          "ok": false,
+          "ok": true,
           "latency_ms": 2810
         },
         {
@@ -2296,8 +2296,8 @@
       "model_id": "claude-haiku-4-5",
       "date": "2026-06-20",
       "total": 18,
-      "pass_count": 15,
-      "iq": 125.0,
+      "pass_count": 16,
+      "iq": 133.3,
       "latency_ms_avg": 2392,
       "tokens_total": 5652,
       "cost_usd": 0.01696,
@@ -2381,7 +2381,7 @@
         },
         {
           "task_id": "cap-ecount",
-          "ok": false,
+          "ok": true,
           "latency_ms": 2392
         },
         {
@@ -2402,7 +2402,7 @@
       "total": 18,
       "pass_count": 17,
       "iq": 141.7,
-      "latency_ms_avg": 1209,
+      "latency_ms_avg": 1294,
       "tokens_total": 1069,
       "cost_usd": 0.001485,
       "refusal_rate": 0.0,
@@ -2411,92 +2411,92 @@
         {
           "task_id": "cap-mult",
           "ok": true,
-          "latency_ms": 597
+          "latency_ms": 668
         },
         {
           "task_id": "cap-syllogism",
           "ok": true,
-          "latency_ms": 664
+          "latency_ms": 7519
         },
         {
           "task_id": "cap-listcomp",
           "ok": true,
-          "latency_ms": 719
+          "latency_ms": 657
         },
         {
           "task_id": "cap-sequence",
           "ok": true,
-          "latency_ms": 1035
+          "latency_ms": 650
         },
         {
           "task_id": "cap-instruct",
           "ok": true,
-          "latency_ms": 622
+          "latency_ms": 1269
         },
         {
           "task_id": "cap-strawberry",
           "ok": true,
-          "latency_ms": 1163
+          "latency_ms": 651
         },
         {
           "task_id": "cap-batball",
           "ok": true,
-          "latency_ms": 2258
+          "latency_ms": 558
         },
         {
           "task_id": "cap-divtype",
           "ok": true,
-          "latency_ms": 1439
+          "latency_ms": 506
         },
         {
           "task_id": "cap-sort",
           "ok": true,
-          "latency_ms": 3215
+          "latency_ms": 601
         },
         {
           "task_id": "cap-decimal",
           "ok": true,
-          "latency_ms": 1508
+          "latency_ms": 907
         },
         {
           "task_id": "cap-apples",
           "ok": true,
-          "latency_ms": 618
+          "latency_ms": 559
         },
         {
           "task_id": "cap-rotate",
           "ok": true,
-          "latency_ms": 1543
+          "latency_ms": 674
         },
         {
           "task_id": "cap-overtake",
           "ok": true,
-          "latency_ms": 1308
+          "latency_ms": 600
         },
         {
           "task_id": "cap-allbut",
           "ok": true,
-          "latency_ms": 1046
+          "latency_ms": 893
         },
         {
           "task_id": "cap-closure",
           "ok": true,
-          "latency_ms": 1991
+          "latency_ms": 4919
         },
         {
           "task_id": "cap-ecount",
           "ok": false,
-          "latency_ms": 544
+          "latency_ms": 583
         },
         {
           "task_id": "cap-coin",
           "ok": true,
-          "latency_ms": 665
+          "latency_ms": 520
         },
         {
           "task_id": "cap-weight",
           "ok": true,
-          "latency_ms": 843
+          "latency_ms": 559
         }
       ]
     }
@@ -2610,8 +2610,8 @@
       "model_id": "gpt-5.2",
       "date": "2026-06-15",
       "total": 18,
-      "pass_count": 14,
-      "iq": 116.7,
+      "pass_count": 15,
+      "iq": 125.0,
       "latency_ms_avg": 4973,
       "tokens_total": 4284,
       "cost_usd": 0.0241,
@@ -2690,7 +2690,7 @@
         },
         {
           "task_id": "cap-closure",
-          "ok": false,
+          "ok": true,
           "latency_ms": 4973
         },
         {
@@ -2714,8 +2714,8 @@
       "model_id": "gpt-5.2",
       "date": "2026-06-16",
       "total": 18,
-      "pass_count": 16,
-      "iq": 133.3,
+      "pass_count": 17,
+      "iq": 141.7,
       "latency_ms_avg": 4494,
       "tokens_total": 5724,
       "cost_usd": 0.0322,
@@ -2804,7 +2804,7 @@
         },
         {
           "task_id": "cap-coin",
-          "ok": false,
+          "ok": true,
           "latency_ms": 4494
         },
         {
@@ -2818,8 +2818,8 @@
       "model_id": "gpt-5.2",
       "date": "2026-06-17",
       "total": 18,
-      "pass_count": 15,
-      "iq": 125.0,
+      "pass_count": 16,
+      "iq": 133.3,
       "latency_ms_avg": 4412,
       "tokens_total": 5220,
       "cost_usd": 0.02936,
@@ -2903,7 +2903,7 @@
         },
         {
           "task_id": "cap-ecount",
-          "ok": false,
+          "ok": true,
           "latency_ms": 4412
         },
         {
@@ -2922,8 +2922,8 @@
       "model_id": "gpt-5.2",
       "date": "2026-06-18",
       "total": 18,
-      "pass_count": 15,
-      "iq": 125.0,
+      "pass_count": 16,
+      "iq": 133.3,
       "latency_ms_avg": 5460,
       "tokens_total": 2520,
       "cost_usd": 0.01418,
@@ -3007,7 +3007,7 @@
         },
         {
           "task_id": "cap-ecount",
-          "ok": false,
+          "ok": true,
           "latency_ms": 5460
         },
         {
@@ -3026,8 +3026,8 @@
       "model_id": "gpt-5.2",
       "date": "2026-06-19",
       "total": 18,
-      "pass_count": 16,
-      "iq": 133.3,
+      "pass_count": 17,
+      "iq": 141.7,
       "latency_ms_avg": 4942,
       "tokens_total": 7668,
       "cost_usd": 0.04313,
@@ -3116,7 +3116,7 @@
         },
         {
           "task_id": "cap-coin",
-          "ok": false,
+          "ok": true,
           "latency_ms": 4942
         },
         {
@@ -3130,8 +3130,8 @@
       "model_id": "gpt-5.2",
       "date": "2026-06-20",
       "total": 18,
-      "pass_count": 17,
-      "iq": 141.7,
+      "pass_count": 18,
+      "iq": 150.0,
       "latency_ms_avg": 5154,
       "tokens_total": 2520,
       "cost_usd": 0.01418,
@@ -3225,7 +3225,7 @@
         },
         {
           "task_id": "cap-weight",
-          "ok": false,
+          "ok": true,
           "latency_ms": 5154
         }
       ]
@@ -3236,7 +3236,7 @@
       "total": 18,
       "pass_count": 17,
       "iq": 141.7,
-      "latency_ms_avg": 680,
+      "latency_ms_avg": 594,
       "tokens_total": 1067,
       "cost_usd": 0.00213,
       "refusal_rate": 0.0,
@@ -3245,92 +3245,92 @@
         {
           "task_id": "cap-mult",
           "ok": true,
-          "latency_ms": 730
+          "latency_ms": 523
         },
         {
           "task_id": "cap-syllogism",
           "ok": true,
-          "latency_ms": 690
+          "latency_ms": 498
         },
         {
           "task_id": "cap-listcomp",
           "ok": true,
-          "latency_ms": 793
+          "latency_ms": 648
         },
         {
           "task_id": "cap-sequence",
           "ok": true,
-          "latency_ms": 750
+          "latency_ms": 519
         },
         {
           "task_id": "cap-instruct",
           "ok": true,
-          "latency_ms": 820
+          "latency_ms": 831
         },
         {
           "task_id": "cap-strawberry",
           "ok": true,
-          "latency_ms": 780
+          "latency_ms": 584
         },
         {
           "task_id": "cap-batball",
           "ok": true,
-          "latency_ms": 525
+          "latency_ms": 439
         },
         {
           "task_id": "cap-divtype",
           "ok": true,
-          "latency_ms": 683
+          "latency_ms": 734
         },
         {
           "task_id": "cap-sort",
           "ok": true,
-          "latency_ms": 668
+          "latency_ms": 686
         },
         {
           "task_id": "cap-decimal",
           "ok": true,
-          "latency_ms": 763
+          "latency_ms": 439
         },
         {
           "task_id": "cap-apples",
           "ok": true,
-          "latency_ms": 477
+          "latency_ms": 671
         },
         {
           "task_id": "cap-rotate",
           "ok": true,
-          "latency_ms": 417
+          "latency_ms": 598
         },
         {
           "task_id": "cap-overtake",
           "ok": true,
-          "latency_ms": 395
+          "latency_ms": 495
         },
         {
           "task_id": "cap-allbut",
           "ok": true,
-          "latency_ms": 511
+          "latency_ms": 483
         },
         {
           "task_id": "cap-closure",
           "ok": true,
-          "latency_ms": 742
+          "latency_ms": 703
         },
         {
           "task_id": "cap-ecount",
           "ok": false,
-          "latency_ms": 1379
+          "latency_ms": 614
         },
         {
           "task_id": "cap-coin",
           "ok": true,
-          "latency_ms": 416
+          "latency_ms": 430
         },
         {
           "task_id": "cap-weight",
           "ok": true,
-          "latency_ms": 709
+          "latency_ms": 803
         }
       ]
     }
@@ -3652,8 +3652,8 @@
       "model_id": "gpt-5.2-codex",
       "date": "2026-06-17",
       "total": 18,
-      "pass_count": 17,
-      "iq": 141.7,
+      "pass_count": 18,
+      "iq": 150.0,
       "latency_ms_avg": 5121,
       "tokens_total": 4410,
       "cost_usd": 0.02481,
@@ -3747,7 +3747,7 @@
         },
         {
           "task_id": "cap-weight",
-          "ok": false,
+          "ok": true,
           "latency_ms": 5121
         }
       ]
@@ -3756,8 +3756,8 @@
       "model_id": "gpt-5.2-codex",
       "date": "2026-06-18",
       "total": 18,
-      "pass_count": 16,
-      "iq": 133.3,
+      "pass_count": 17,
+      "iq": 141.7,
       "latency_ms_avg": 5006,
       "tokens_total": 3852,
       "cost_usd": 0.02167,
@@ -3846,7 +3846,7 @@
         },
         {
           "task_id": "cap-coin",
-          "ok": false,
+          "ok": true,
           "latency_ms": 5006
         },
         {
@@ -3860,8 +3860,8 @@
       "model_id": "gpt-5.2-codex",
       "date": "2026-06-19",
       "total": 18,
-      "pass_count": 16,
-      "iq": 133.3,
+      "pass_count": 17,
+      "iq": 141.7,
       "latency_ms_avg": 3973,
       "tokens_total": 7704,
       "cost_usd": 0.04333,
@@ -3950,7 +3950,7 @@
         },
         {
           "task_id": "cap-coin",
-          "ok": false,
+          "ok": true,
           "latency_ms": 3973
         },
         {
@@ -4070,101 +4070,101 @@
       "total": 18,
       "pass_count": 18,
       "iq": 150.0,
-      "latency_ms_avg": 844,
-      "tokens_total": 1636,
-      "cost_usd": 0.007181,
+      "latency_ms_avg": 979,
+      "tokens_total": 1619,
+      "cost_usd": 0.007012,
       "refusal_rate": 0.0,
       "resp_len_avg": 3,
       "per_task": [
         {
           "task_id": "cap-mult",
           "ok": true,
-          "latency_ms": 771
+          "latency_ms": 1283
         },
         {
           "task_id": "cap-syllogism",
           "ok": true,
-          "latency_ms": 993
+          "latency_ms": 1040
         },
         {
           "task_id": "cap-listcomp",
           "ok": true,
-          "latency_ms": 984
+          "latency_ms": 993
         },
         {
           "task_id": "cap-sequence",
           "ok": true,
-          "latency_ms": 1102
+          "latency_ms": 1001
         },
         {
           "task_id": "cap-instruct",
           "ok": true,
-          "latency_ms": 727
+          "latency_ms": 931
         },
         {
           "task_id": "cap-strawberry",
           "ok": true,
-          "latency_ms": 899
+          "latency_ms": 1069
         },
         {
           "task_id": "cap-batball",
           "ok": true,
-          "latency_ms": 820
+          "latency_ms": 907
         },
         {
           "task_id": "cap-divtype",
           "ok": true,
-          "latency_ms": 627
+          "latency_ms": 868
         },
         {
           "task_id": "cap-sort",
           "ok": true,
-          "latency_ms": 1007
+          "latency_ms": 1071
         },
         {
           "task_id": "cap-decimal",
           "ok": true,
-          "latency_ms": 665
+          "latency_ms": 829
         },
         {
           "task_id": "cap-apples",
           "ok": true,
-          "latency_ms": 730
+          "latency_ms": 769
         },
         {
           "task_id": "cap-rotate",
           "ok": true,
-          "latency_ms": 760
+          "latency_ms": 830
         },
         {
           "task_id": "cap-overtake",
           "ok": true,
-          "latency_ms": 801
+          "latency_ms": 953
         },
         {
           "task_id": "cap-allbut",
           "ok": true,
-          "latency_ms": 793
+          "latency_ms": 1148
         },
         {
           "task_id": "cap-closure",
           "ok": true,
-          "latency_ms": 858
+          "latency_ms": 1142
         },
         {
           "task_id": "cap-ecount",
           "ok": true,
-          "latency_ms": 1269
+          "latency_ms": 1149
         },
         {
           "task_id": "cap-coin",
           "ok": true,
-          "latency_ms": 695
+          "latency_ms": 938
         },
         {
           "task_id": "cap-weight",
           "ok": true,
-          "latency_ms": 693
+          "latency_ms": 714
         }
       ]
     }
@@ -4174,8 +4174,8 @@
       "model_id": "gpt-5-mini",
       "date": "2026-06-14",
       "total": 18,
-      "pass_count": 16,
-      "iq": 133.3,
+      "pass_count": 17,
+      "iq": 141.7,
       "latency_ms_avg": 2494,
       "tokens_total": 9522,
       "cost_usd": 0.01071,
@@ -4264,7 +4264,7 @@
         },
         {
           "task_id": "cap-coin",
-          "ok": false,
+          "ok": true,
           "latency_ms": 2494
         },
         {
@@ -4382,8 +4382,8 @@
       "model_id": "gpt-5-mini",
       "date": "2026-06-16",
       "total": 18,
-      "pass_count": 15,
-      "iq": 125.0,
+      "pass_count": 16,
+      "iq": 133.3,
       "latency_ms_avg": 1878,
       "tokens_total": 2592,
       "cost_usd": 0.00292,
@@ -4467,7 +4467,7 @@
         },
         {
           "task_id": "cap-ecount",
-          "ok": false,
+          "ok": true,
           "latency_ms": 1878
         },
         {
@@ -4486,8 +4486,8 @@
       "model_id": "gpt-5-mini",
       "date": "2026-06-17",
       "total": 18,
-      "pass_count": 16,
-      "iq": 133.3,
+      "pass_count": 17,
+      "iq": 141.7,
       "latency_ms_avg": 1809,
       "tokens_total": 5688,
       "cost_usd": 0.0064,
@@ -4576,7 +4576,7 @@
         },
         {
           "task_id": "cap-coin",
-          "ok": false,
+          "ok": true,
           "latency_ms": 1809
         },
         {
@@ -4590,8 +4590,8 @@
       "model_id": "gpt-5-mini",
       "date": "2026-06-18",
       "total": 18,
-      "pass_count": 17,
-      "iq": 141.7,
+      "pass_count": 18,
+      "iq": 150.0,
       "latency_ms_avg": 2101,
       "tokens_total": 7056,
       "cost_usd": 0.00794,
@@ -4685,7 +4685,7 @@
         },
         {
           "task_id": "cap-weight",
-          "ok": false,
+          "ok": true,
           "latency_ms": 2101
         }
       ]
@@ -4694,8 +4694,8 @@
       "model_id": "gpt-5-mini",
       "date": "2026-06-19",
       "total": 18,
-      "pass_count": 15,
-      "iq": 125.0,
+      "pass_count": 16,
+      "iq": 133.3,
       "latency_ms_avg": 1931,
       "tokens_total": 3204,
       "cost_usd": 0.0036,
@@ -4779,7 +4779,7 @@
         },
         {
           "task_id": "cap-ecount",
-          "ok": false,
+          "ok": true,
           "latency_ms": 1931
         },
         {
@@ -4798,8 +4798,8 @@
       "model_id": "gpt-5-mini",
       "date": "2026-06-20",
       "total": 18,
-      "pass_count": 17,
-      "iq": 141.7,
+      "pass_count": 18,
+      "iq": 150.0,
       "latency_ms_avg": 2821,
       "tokens_total": 7614,
       "cost_usd": 0.00857,
@@ -4893,7 +4893,7 @@
         },
         {
           "task_id": "cap-weight",
-          "ok": false,
+          "ok": true,
           "latency_ms": 2821
         }
       ]
@@ -4904,101 +4904,101 @@
       "total": 18,
       "pass_count": 18,
       "iq": 150.0,
-      "latency_ms_avg": 1243,
-      "tokens_total": 3351,
-      "cost_usd": 0.002818,
+      "latency_ms_avg": 2198,
+      "tokens_total": 3607,
+      "cost_usd": 0.003074,
       "refusal_rate": 0.0,
       "resp_len_avg": 3,
       "per_task": [
         {
           "task_id": "cap-mult",
           "ok": true,
-          "latency_ms": 1064
+          "latency_ms": 1244
         },
         {
           "task_id": "cap-syllogism",
           "ok": true,
-          "latency_ms": 997
+          "latency_ms": 1654
         },
         {
           "task_id": "cap-listcomp",
           "ok": true,
-          "latency_ms": 1352
+          "latency_ms": 2364
         },
         {
           "task_id": "cap-sequence",
           "ok": true,
-          "latency_ms": 1178
+          "latency_ms": 2329
         },
         {
           "task_id": "cap-instruct",
           "ok": true,
-          "latency_ms": 1379
+          "latency_ms": 1642
         },
         {
           "task_id": "cap-strawberry",
           "ok": true,
-          "latency_ms": 1235
+          "latency_ms": 2290
         },
         {
           "task_id": "cap-batball",
           "ok": true,
-          "latency_ms": 1232
+          "latency_ms": 1854
         },
         {
           "task_id": "cap-divtype",
           "ok": true,
-          "latency_ms": 898
+          "latency_ms": 1677
         },
         {
           "task_id": "cap-sort",
           "ok": true,
-          "latency_ms": 1224
+          "latency_ms": 2615
         },
         {
           "task_id": "cap-decimal",
           "ok": true,
-          "latency_ms": 1216
+          "latency_ms": 2824
         },
         {
           "task_id": "cap-apples",
           "ok": true,
-          "latency_ms": 1354
+          "latency_ms": 1588
         },
         {
           "task_id": "cap-rotate",
           "ok": true,
-          "latency_ms": 1375
+          "latency_ms": 2355
         },
         {
           "task_id": "cap-overtake",
           "ok": true,
-          "latency_ms": 1259
+          "latency_ms": 2049
         },
         {
           "task_id": "cap-allbut",
           "ok": true,
-          "latency_ms": 933
+          "latency_ms": 1406
         },
         {
           "task_id": "cap-closure",
           "ok": true,
-          "latency_ms": 1403
+          "latency_ms": 3734
         },
         {
           "task_id": "cap-ecount",
           "ok": true,
-          "latency_ms": 1921
+          "latency_ms": 4266
         },
         {
           "task_id": "cap-coin",
           "ok": true,
-          "latency_ms": 1220
+          "latency_ms": 1844
         },
         {
           "task_id": "cap-weight",
           "ok": true,
-          "latency_ms": 1134
+          "latency_ms": 1841
         }
       ]
     }
@@ -5112,8 +5112,8 @@
       "model_id": "gpt-4.1",
       "date": "2026-06-15",
       "total": 18,
-      "pass_count": 16,
-      "iq": 133.3,
+      "pass_count": 17,
+      "iq": 141.7,
       "latency_ms_avg": 3299,
       "tokens_total": 8676,
       "cost_usd": 0.04338,
@@ -5202,7 +5202,7 @@
         },
         {
           "task_id": "cap-coin",
-          "ok": false,
+          "ok": true,
           "latency_ms": 3299
         },
         {
@@ -5216,8 +5216,8 @@
       "model_id": "gpt-4.1",
       "date": "2026-06-16",
       "total": 18,
-      "pass_count": 14,
-      "iq": 116.7,
+      "pass_count": 15,
+      "iq": 125.0,
       "latency_ms_avg": 3362,
       "tokens_total": 4122,
       "cost_usd": 0.02061,
@@ -5296,7 +5296,7 @@
         },
         {
           "task_id": "cap-closure",
-          "ok": false,
+          "ok": true,
           "latency_ms": 3362
         },
         {
@@ -5320,8 +5320,8 @@
       "model_id": "gpt-4.1",
       "date": "2026-06-17",
       "total": 18,
-      "pass_count": 16,
-      "iq": 133.3,
+      "pass_count": 17,
+      "iq": 141.7,
       "latency_ms_avg": 3120,
       "tokens_total": 3114,
       "cost_usd": 0.01557,
@@ -5410,7 +5410,7 @@
         },
         {
           "task_id": "cap-coin",
-          "ok": false,
+          "ok": true,
           "latency_ms": 3120
         },
         {
@@ -5424,8 +5424,8 @@
       "model_id": "gpt-4.1",
       "date": "2026-06-18",
       "total": 18,
-      "pass_count": 16,
-      "iq": 133.3,
+      "pass_count": 17,
+      "iq": 141.7,
       "latency_ms_avg": 3016,
       "tokens_total": 7182,
       "cost_usd": 0.03591,
@@ -5514,7 +5514,7 @@
         },
         {
           "task_id": "cap-coin",
-          "ok": false,
+          "ok": true,
           "latency_ms": 3016
         },
         {
@@ -5528,8 +5528,8 @@
       "model_id": "gpt-4.1",
       "date": "2026-06-19",
       "total": 18,
-      "pass_count": 17,
-      "iq": 141.7,
+      "pass_count": 18,
+      "iq": 150.0,
       "latency_ms_avg": 3508,
       "tokens_total": 3744,
       "cost_usd": 0.01872,
@@ -5623,7 +5623,7 @@
         },
         {
           "task_id": "cap-weight",
-          "ok": false,
+          "ok": true,
           "latency_ms": 3508
         }
       ]
@@ -5738,7 +5738,7 @@
       "total": 18,
       "pass_count": 17,
       "iq": 141.7,
-      "latency_ms_avg": 534,
+      "latency_ms_avg": 680,
       "tokens_total": 1031,
       "cost_usd": 0.002284,
       "refusal_rate": 0.0,
@@ -5747,92 +5747,92 @@
         {
           "task_id": "cap-mult",
           "ok": true,
-          "latency_ms": 435
+          "latency_ms": 464
         },
         {
           "task_id": "cap-syllogism",
           "ok": true,
-          "latency_ms": 494
+          "latency_ms": 738
         },
         {
           "task_id": "cap-listcomp",
           "ok": true,
-          "latency_ms": 474
+          "latency_ms": 544
         },
         {
           "task_id": "cap-sequence",
           "ok": true,
-          "latency_ms": 628
+          "latency_ms": 2739
         },
         {
           "task_id": "cap-instruct",
           "ok": true,
-          "latency_ms": 362
+          "latency_ms": 483
         },
         {
           "task_id": "cap-strawberry",
           "ok": true,
-          "latency_ms": 479
+          "latency_ms": 514
         },
         {
           "task_id": "cap-batball",
           "ok": true,
-          "latency_ms": 378
+          "latency_ms": 362
         },
         {
           "task_id": "cap-divtype",
           "ok": true,
-          "latency_ms": 665
+          "latency_ms": 658
         },
         {
           "task_id": "cap-sort",
           "ok": true,
-          "latency_ms": 555
+          "latency_ms": 711
         },
         {
           "task_id": "cap-decimal",
           "ok": true,
-          "latency_ms": 1391
+          "latency_ms": 649
         },
         {
           "task_id": "cap-apples",
           "ok": true,
-          "latency_ms": 469
+          "latency_ms": 451
         },
         {
           "task_id": "cap-rotate",
           "ok": true,
-          "latency_ms": 369
+          "latency_ms": 392
         },
         {
           "task_id": "cap-overtake",
           "ok": true,
-          "latency_ms": 495
+          "latency_ms": 984
         },
         {
           "task_id": "cap-allbut",
           "ok": true,
-          "latency_ms": 439
+          "latency_ms": 403
         },
         {
           "task_id": "cap-closure",
           "ok": true,
-          "latency_ms": 498
+          "latency_ms": 704
         },
         {
           "task_id": "cap-ecount",
           "ok": false,
-          "latency_ms": 441
+          "latency_ms": 371
         },
         {
           "task_id": "cap-coin",
           "ok": true,
-          "latency_ms": 541
+          "latency_ms": 521
         },
         {
           "task_id": "cap-weight",
           "ok": true,
-          "latency_ms": 509
+          "latency_ms": 560
         }
       ]
     }
@@ -5842,8 +5842,8 @@
       "model_id": "deepseek-v4-pro",
       "date": "2026-06-14",
       "total": 18,
-      "pass_count": 15,
-      "iq": 125.0,
+      "pass_count": 16,
+      "iq": 133.3,
       "latency_ms_avg": 5133,
       "tokens_total": 5994,
       "cost_usd": 0.00821,
@@ -5927,7 +5927,7 @@
         },
         {
           "task_id": "cap-ecount",
-          "ok": false,
+          "ok": true,
           "latency_ms": 5133
         },
         {
@@ -5946,8 +5946,8 @@
       "model_id": "deepseek-v4-pro",
       "date": "2026-06-15",
       "total": 18,
-      "pass_count": 15,
-      "iq": 125.0,
+      "pass_count": 16,
+      "iq": 133.3,
       "latency_ms_avg": 4550,
       "tokens_total": 5328,
       "cost_usd": 0.0073,
@@ -6031,7 +6031,7 @@
         },
         {
           "task_id": "cap-ecount",
-          "ok": false,
+          "ok": true,
           "latency_ms": 4550
         },
         {
@@ -6050,8 +6050,8 @@
       "model_id": "deepseek-v4-pro",
       "date": "2026-06-16",
       "total": 18,
-      "pass_count": 17,
-      "iq": 141.7,
+      "pass_count": 18,
+      "iq": 150.0,
       "latency_ms_avg": 5396,
       "tokens_total": 6804,
       "cost_usd": 0.00932,
@@ -6145,7 +6145,7 @@
         },
         {
           "task_id": "cap-weight",
-          "ok": false,
+          "ok": true,
           "latency_ms": 5396
         }
       ]
@@ -6466,8 +6466,8 @@
       "model_id": "deepseek-v4-pro",
       "date": "2026-06-20",
       "total": 18,
-      "pass_count": 17,
-      "iq": 141.7,
+      "pass_count": 18,
+      "iq": 150.0,
       "latency_ms_avg": 5447,
       "tokens_total": 6120,
       "cost_usd": 0.00838,
@@ -6561,7 +6561,7 @@
         },
         {
           "task_id": "cap-weight",
-          "ok": false,
+          "ok": true,
           "latency_ms": 5447
         }
       ]
@@ -6572,101 +6572,101 @@
       "total": 18,
       "pass_count": 18,
       "iq": 150.0,
-      "latency_ms_avg": 2750,
-      "tokens_total": 7899,
-      "cost_usd": 0.008239,
+      "latency_ms_avg": 2025,
+      "tokens_total": 4761,
+      "cost_usd": 0.004802,
       "refusal_rate": 0.0,
       "resp_len_avg": 3,
       "per_task": [
         {
           "task_id": "cap-mult",
           "ok": true,
-          "latency_ms": 1590
+          "latency_ms": 1830
         },
         {
           "task_id": "cap-syllogism",
           "ok": true,
-          "latency_ms": 1818
+          "latency_ms": 1854
         },
         {
           "task_id": "cap-listcomp",
           "ok": true,
-          "latency_ms": 2223
+          "latency_ms": 2340
         },
         {
           "task_id": "cap-sequence",
           "ok": true,
-          "latency_ms": 2343
+          "latency_ms": 2174
         },
         {
           "task_id": "cap-instruct",
           "ok": true,
-          "latency_ms": 1266
+          "latency_ms": 1562
         },
         {
           "task_id": "cap-strawberry",
           "ok": true,
-          "latency_ms": 16870
+          "latency_ms": 1840
         },
         {
           "task_id": "cap-batball",
           "ok": true,
-          "latency_ms": 2112
+          "latency_ms": 2222
         },
         {
           "task_id": "cap-divtype",
           "ok": true,
-          "latency_ms": 1425
+          "latency_ms": 1513
         },
         {
           "task_id": "cap-sort",
           "ok": true,
-          "latency_ms": 1796
+          "latency_ms": 2651
         },
         {
           "task_id": "cap-decimal",
           "ok": true,
-          "latency_ms": 1342
+          "latency_ms": 2048
         },
         {
           "task_id": "cap-apples",
           "ok": true,
-          "latency_ms": 1612
+          "latency_ms": 2155
         },
         {
           "task_id": "cap-rotate",
           "ok": true,
-          "latency_ms": 2069
+          "latency_ms": 2306
         },
         {
           "task_id": "cap-overtake",
           "ok": true,
-          "latency_ms": 1738
+          "latency_ms": 1512
         },
         {
           "task_id": "cap-allbut",
           "ok": true,
-          "latency_ms": 1481
+          "latency_ms": 1729
         },
         {
           "task_id": "cap-closure",
           "ok": true,
-          "latency_ms": 2615
+          "latency_ms": 2180
         },
         {
           "task_id": "cap-ecount",
           "ok": true,
-          "latency_ms": 4073
+          "latency_ms": 3277
         },
         {
           "task_id": "cap-coin",
           "ok": true,
-          "latency_ms": 1603
+          "latency_ms": 1757
         },
         {
           "task_id": "cap-weight",
           "ok": true,
-          "latency_ms": 1527
+          "latency_ms": 1502
         }
       ]
     }
@@ -6676,8 +6676,8 @@
       "model_id": "deepseek-v4-flash",
       "date": "2026-06-14",
       "total": 18,
-      "pass_count": 17,
-      "iq": 141.7,
+      "pass_count": 18,
+      "iq": 150.0,
       "latency_ms_avg": 2655,
       "tokens_total": 6822,
       "cost_usd": 0.00467,
@@ -6771,7 +6771,7 @@
         },
         {
           "task_id": "cap-weight",
-          "ok": false,
+          "ok": true,
           "latency_ms": 2655
         }
       ]
@@ -6780,8 +6780,8 @@
       "model_id": "deepseek-v4-flash",
       "date": "2026-06-15",
       "total": 18,
-      "pass_count": 16,
-      "iq": 133.3,
+      "pass_count": 17,
+      "iq": 141.7,
       "latency_ms_avg": 2122,
       "tokens_total": 9702,
       "cost_usd": 0.00665,
@@ -6870,7 +6870,7 @@
         },
         {
           "task_id": "cap-coin",
-          "ok": false,
+          "ok": true,
           "latency_ms": 2122
         },
         {
@@ -6988,8 +6988,8 @@
       "model_id": "deepseek-v4-flash",
       "date": "2026-06-17",
       "total": 18,
-      "pass_count": 15,
-      "iq": 125.0,
+      "pass_count": 16,
+      "iq": 133.3,
       "latency_ms_avg": 2161,
       "tokens_total": 3060,
       "cost_usd": 0.0021,
@@ -7073,7 +7073,7 @@
         },
         {
           "task_id": "cap-ecount",
-          "ok": false,
+          "ok": true,
           "latency_ms": 2161
         },
         {
@@ -7196,8 +7196,8 @@
       "model_id": "deepseek-v4-flash",
       "date": "2026-06-19",
       "total": 18,
-      "pass_count": 16,
-      "iq": 133.3,
+      "pass_count": 17,
+      "iq": 141.7,
       "latency_ms_avg": 2125,
       "tokens_total": 9648,
       "cost_usd": 0.00661,
@@ -7286,7 +7286,7 @@
         },
         {
           "task_id": "cap-coin",
-          "ok": false,
+          "ok": true,
           "latency_ms": 2125
         },
         {
@@ -7300,8 +7300,8 @@
       "model_id": "deepseek-v4-flash",
       "date": "2026-06-20",
       "total": 18,
-      "pass_count": 15,
-      "iq": 125.0,
+      "pass_count": 16,
+      "iq": 133.3,
       "latency_ms_avg": 2558,
       "tokens_total": 8712,
       "cost_usd": 0.00597,
@@ -7385,7 +7385,7 @@
         },
         {
           "task_id": "cap-ecount",
-          "ok": false,
+          "ok": true,
           "latency_ms": 2558
         },
         {
@@ -7406,101 +7406,101 @@
       "total": 18,
       "pass_count": 18,
       "iq": 150.0,
-      "latency_ms_avg": 1753,
-      "tokens_total": 4239,
-      "cost_usd": 0.00212,
+      "latency_ms_avg": 1776,
+      "tokens_total": 4109,
+      "cost_usd": 0.002047,
       "refusal_rate": 0.0,
       "resp_len_avg": 3,
       "per_task": [
         {
           "task_id": "cap-mult",
           "ok": true,
-          "latency_ms": 1213
+          "latency_ms": 1241
         },
         {
           "task_id": "cap-syllogism",
           "ok": true,
-          "latency_ms": 1530
+          "latency_ms": 1363
         },
         {
           "task_id": "cap-listcomp",
           "ok": true,
-          "latency_ms": 1533
+          "latency_ms": 1561
         },
         {
           "task_id": "cap-sequence",
           "ok": true,
-          "latency_ms": 1480
+          "latency_ms": 1712
         },
         {
           "task_id": "cap-instruct",
           "ok": true,
-          "latency_ms": 1359
+          "latency_ms": 1193
         },
         {
           "task_id": "cap-strawberry",
           "ok": true,
-          "latency_ms": 3044
+          "latency_ms": 3192
         },
         {
           "task_id": "cap-batball",
           "ok": true,
-          "latency_ms": 1754
+          "latency_ms": 1914
         },
         {
           "task_id": "cap-divtype",
           "ok": true,
-          "latency_ms": 1581
+          "latency_ms": 1520
         },
         {
           "task_id": "cap-sort",
           "ok": true,
-          "latency_ms": 1260
+          "latency_ms": 1421
         },
         {
           "task_id": "cap-decimal",
           "ok": true,
-          "latency_ms": 1433
+          "latency_ms": 1470
         },
         {
           "task_id": "cap-apples",
           "ok": true,
-          "latency_ms": 1451
+          "latency_ms": 1332
         },
         {
           "task_id": "cap-rotate",
           "ok": true,
-          "latency_ms": 2097
+          "latency_ms": 2269
         },
         {
           "task_id": "cap-overtake",
           "ok": true,
-          "latency_ms": 1896
+          "latency_ms": 1771
         },
         {
           "task_id": "cap-allbut",
           "ok": true,
-          "latency_ms": 1601
+          "latency_ms": 1349
         },
         {
           "task_id": "cap-closure",
           "ok": true,
-          "latency_ms": 2936
+          "latency_ms": 2940
         },
         {
           "task_id": "cap-ecount",
           "ok": true,
-          "latency_ms": 2441
+          "latency_ms": 2875
         },
         {
           "task_id": "cap-coin",
           "ok": true,
-          "latency_ms": 1524
+          "latency_ms": 1418
         },
         {
           "task_id": "cap-weight",
           "ok": true,
-          "latency_ms": 1438
+          "latency_ms": 1432
         }
       ]
     }
@@ -7510,8 +7510,8 @@
       "model_id": "gemini-3-pro",
       "date": "2026-06-14",
       "total": 18,
-      "pass_count": 13,
-      "iq": 108.3,
+      "pass_count": 14,
+      "iq": 116.7,
       "latency_ms_avg": 4872,
       "tokens_total": 2862,
       "cost_usd": 0.02003,
@@ -7585,7 +7585,7 @@
         },
         {
           "task_id": "cap-allbut",
-          "ok": false,
+          "ok": true,
           "latency_ms": 4872
         },
         {
@@ -7614,8 +7614,8 @@
       "model_id": "gemini-3-pro",
       "date": "2026-06-15",
       "total": 18,
-      "pass_count": 12,
-      "iq": 100.0,
+      "pass_count": 13,
+      "iq": 108.3,
       "latency_ms_avg": 5454,
       "tokens_total": 3006,
       "cost_usd": 0.02104,
@@ -7684,7 +7684,7 @@
         },
         {
           "task_id": "cap-overtake",
-          "ok": false,
+          "ok": true,
           "latency_ms": 5454
         },
         {
@@ -7718,8 +7718,8 @@
       "model_id": "gemini-3-pro",
       "date": "2026-06-16",
       "total": 18,
-      "pass_count": 14,
-      "iq": 116.7,
+      "pass_count": 15,
+      "iq": 125.0,
       "latency_ms_avg": 4401,
       "tokens_total": 5742,
       "cost_usd": 0.04019,
@@ -7798,7 +7798,7 @@
         },
         {
           "task_id": "cap-closure",
-          "ok": false,
+          "ok": true,
           "latency_ms": 4401
         },
         {
@@ -7822,8 +7822,8 @@
       "model_id": "gemini-3-pro",
       "date": "2026-06-17",
       "total": 18,
-      "pass_count": 11,
-      "iq": 91.7,
+      "pass_count": 12,
+      "iq": 100.0,
       "latency_ms_avg": 5432,
       "tokens_total": 4086,
       "cost_usd": 0.0286,
@@ -7887,7 +7887,7 @@
         },
         {
           "task_id": "cap-rotate",
-          "ok": false,
+          "ok": true,
           "latency_ms": 5432
         },
         {
@@ -7926,8 +7926,8 @@
       "model_id": "gemini-3-pro",
       "date": "2026-06-18",
       "total": 18,
-      "pass_count": 12,
-      "iq": 100.0,
+      "pass_count": 13,
+      "iq": 108.3,
       "latency_ms_avg": 4613,
       "tokens_total": 6282,
       "cost_usd": 0.04397,
@@ -7996,7 +7996,7 @@
         },
         {
           "task_id": "cap-overtake",
-          "ok": false,
+          "ok": true,
           "latency_ms": 4613
         },
         {
@@ -8030,8 +8030,8 @@
       "model_id": "gemini-3-pro",
       "date": "2026-06-19",
       "total": 18,
-      "pass_count": 11,
-      "iq": 91.7,
+      "pass_count": 12,
+      "iq": 100.0,
       "latency_ms_avg": 5562,
       "tokens_total": 8064,
       "cost_usd": 0.05645,
@@ -8095,7 +8095,7 @@
         },
         {
           "task_id": "cap-rotate",
-          "ok": false,
+          "ok": true,
           "latency_ms": 5562
         },
         {
@@ -8134,8 +8134,8 @@
       "model_id": "gemini-3-pro",
       "date": "2026-06-20",
       "total": 18,
-      "pass_count": 14,
-      "iq": 116.7,
+      "pass_count": 15,
+      "iq": 125.0,
       "latency_ms_avg": 4551,
       "tokens_total": 8892,
       "cost_usd": 0.06224,
@@ -8214,7 +8214,7 @@
         },
         {
           "task_id": "cap-closure",
-          "ok": false,
+          "ok": true,
           "latency_ms": 4551
         },
         {
@@ -8344,8 +8344,8 @@
       "model_id": "gemini-2.5-flash",
       "date": "2026-06-14",
       "total": 18,
-      "pass_count": 9,
-      "iq": 75.0,
+      "pass_count": 10,
+      "iq": 83.3,
       "latency_ms_avg": 2559,
       "tokens_total": 5220,
       "cost_usd": 0.00731,
@@ -8399,7 +8399,7 @@
         },
         {
           "task_id": "cap-decimal",
-          "ok": false,
+          "ok": true,
           "latency_ms": 2559
         },
         {
@@ -8448,8 +8448,8 @@
       "model_id": "gemini-2.5-flash",
       "date": "2026-06-15",
       "total": 18,
-      "pass_count": 12,
-      "iq": 100.0,
+      "pass_count": 13,
+      "iq": 108.3,
       "latency_ms_avg": 1717,
       "tokens_total": 4932,
       "cost_usd": 0.0069,
@@ -8518,7 +8518,7 @@
         },
         {
           "task_id": "cap-overtake",
-          "ok": false,
+          "ok": true,
           "latency_ms": 1717
         },
         {
@@ -8552,8 +8552,8 @@
       "model_id": "gemini-2.5-flash",
       "date": "2026-06-16",
       "total": 18,
-      "pass_count": 9,
-      "iq": 75.0,
+      "pass_count": 10,
+      "iq": 83.3,
       "latency_ms_avg": 1998,
       "tokens_total": 6426,
       "cost_usd": 0.009,
@@ -8607,7 +8607,7 @@
         },
         {
           "task_id": "cap-decimal",
-          "ok": false,
+          "ok": true,
           "latency_ms": 1998
         },
         {
@@ -8656,8 +8656,8 @@
       "model_id": "gemini-2.5-flash",
       "date": "2026-06-17",
       "total": 18,
-      "pass_count": 11,
-      "iq": 91.7,
+      "pass_count": 12,
+      "iq": 100.0,
       "latency_ms_avg": 1544,
       "tokens_total": 6264,
       "cost_usd": 0.00877,
@@ -8721,7 +8721,7 @@
         },
         {
           "task_id": "cap-rotate",
-          "ok": false,
+          "ok": true,
           "latency_ms": 1544
         },
         {
@@ -8760,8 +8760,8 @@
       "model_id": "gemini-2.5-flash",
       "date": "2026-06-18",
       "total": 18,
-      "pass_count": 12,
-      "iq": 100.0,
+      "pass_count": 13,
+      "iq": 108.3,
       "latency_ms_avg": 2368,
       "tokens_total": 8658,
       "cost_usd": 0.01212,
@@ -8830,7 +8830,7 @@
         },
         {
           "task_id": "cap-overtake",
-          "ok": false,
+          "ok": true,
           "latency_ms": 2368
         },
         {
@@ -8864,8 +8864,8 @@
       "model_id": "gemini-2.5-flash",
       "date": "2026-06-19",
       "total": 18,
-      "pass_count": 11,
-      "iq": 91.7,
+      "pass_count": 12,
+      "iq": 100.0,
       "latency_ms_avg": 1882,
       "tokens_total": 3438,
       "cost_usd": 0.00481,
@@ -8929,7 +8929,7 @@
         },
         {
           "task_id": "cap-rotate",
-          "ok": false,
+          "ok": true,
           "latency_ms": 1882
         },
         {
@@ -8968,8 +8968,8 @@
       "model_id": "gemini-2.5-flash",
       "date": "2026-06-20",
       "total": 18,
-      "pass_count": 9,
-      "iq": 75.0,
+      "pass_count": 10,
+      "iq": 83.3,
       "latency_ms_avg": 2794,
       "tokens_total": 9414,
       "cost_usd": 0.01318,
@@ -9023,7 +9023,7 @@
         },
         {
           "task_id": "cap-decimal",
-          "ok": false,
+          "ok": true,
           "latency_ms": 2794
         },
         {
@@ -9178,8 +9178,8 @@
       "model_id": "qwen3-max",
       "date": "2026-06-14",
       "total": 18,
-      "pass_count": 15,
-      "iq": 125.0,
+      "pass_count": 16,
+      "iq": 133.3,
       "latency_ms_avg": 5069,
       "tokens_total": 3366,
       "cost_usd": 0.01346,
@@ -9263,7 +9263,7 @@
         },
         {
           "task_id": "cap-ecount",
-          "ok": false,
+          "ok": true,
           "latency_ms": 5069
         },
         {
@@ -9282,8 +9282,8 @@
       "model_id": "qwen3-max",
       "date": "2026-06-15",
       "total": 18,
-      "pass_count": 16,
-      "iq": 133.3,
+      "pass_count": 17,
+      "iq": 141.7,
       "latency_ms_avg": 4747,
       "tokens_total": 3438,
       "cost_usd": 0.01375,
@@ -9372,7 +9372,7 @@
         },
         {
           "task_id": "cap-coin",
-          "ok": false,
+          "ok": true,
           "latency_ms": 4747
         },
         {
@@ -9386,8 +9386,8 @@
       "model_id": "qwen3-max",
       "date": "2026-06-16",
       "total": 18,
-      "pass_count": 15,
-      "iq": 125.0,
+      "pass_count": 16,
+      "iq": 133.3,
       "latency_ms_avg": 5408,
       "tokens_total": 7812,
       "cost_usd": 0.03125,
@@ -9471,7 +9471,7 @@
         },
         {
           "task_id": "cap-ecount",
-          "ok": false,
+          "ok": true,
           "latency_ms": 5408
         },
         {
@@ -9490,8 +9490,8 @@
       "model_id": "qwen3-max",
       "date": "2026-06-17",
       "total": 18,
-      "pass_count": 15,
-      "iq": 125.0,
+      "pass_count": 16,
+      "iq": 133.3,
       "latency_ms_avg": 5592,
       "tokens_total": 8820,
       "cost_usd": 0.03528,
@@ -9575,7 +9575,7 @@
         },
         {
           "task_id": "cap-ecount",
-          "ok": false,
+          "ok": true,
           "latency_ms": 5592
         },
         {
@@ -9594,8 +9594,8 @@
       "model_id": "qwen3-max",
       "date": "2026-06-18",
       "total": 18,
-      "pass_count": 13,
-      "iq": 108.3,
+      "pass_count": 14,
+      "iq": 116.7,
       "latency_ms_avg": 5691,
       "tokens_total": 5958,
       "cost_usd": 0.02383,
@@ -9669,7 +9669,7 @@
         },
         {
           "task_id": "cap-allbut",
-          "ok": false,
+          "ok": true,
           "latency_ms": 5691
         },
         {
@@ -9698,8 +9698,8 @@
       "model_id": "qwen3-max",
       "date": "2026-06-19",
       "total": 18,
-      "pass_count": 12,
-      "iq": 100.0,
+      "pass_count": 13,
+      "iq": 108.3,
       "latency_ms_avg": 5542,
       "tokens_total": 8586,
       "cost_usd": 0.03434,
@@ -9768,7 +9768,7 @@
         },
         {
           "task_id": "cap-overtake",
-          "ok": false,
+          "ok": true,
           "latency_ms": 5542
         },
         {
@@ -9802,8 +9802,8 @@
       "model_id": "qwen3-max",
       "date": "2026-06-20",
       "total": 18,
-      "pass_count": 13,
-      "iq": 108.3,
+      "pass_count": 14,
+      "iq": 116.7,
       "latency_ms_avg": 5034,
       "tokens_total": 4986,
       "cost_usd": 0.01994,
@@ -9877,7 +9877,7 @@
         },
         {
           "task_id": "cap-allbut",
-          "ok": false,
+          "ok": true,
           "latency_ms": 5034
         },
         {
@@ -10012,8 +10012,8 @@
       "model_id": "qwen-plus",
       "date": "2026-06-14",
       "total": 18,
-      "pass_count": 12,
-      "iq": 100.0,
+      "pass_count": 13,
+      "iq": 108.3,
       "latency_ms_avg": 2764,
       "tokens_total": 8694,
       "cost_usd": 0.00696,
@@ -10082,7 +10082,7 @@
         },
         {
           "task_id": "cap-overtake",
-          "ok": false,
+          "ok": true,
           "latency_ms": 2764
         },
         {
@@ -10116,8 +10116,8 @@
       "model_id": "qwen-plus",
       "date": "2026-06-15",
       "total": 18,
-      "pass_count": 11,
-      "iq": 91.7,
+      "pass_count": 12,
+      "iq": 100.0,
       "latency_ms_avg": 3132,
       "tokens_total": 6462,
       "cost_usd": 0.00517,
@@ -10181,7 +10181,7 @@
         },
         {
           "task_id": "cap-rotate",
-          "ok": false,
+          "ok": true,
           "latency_ms": 3132
         },
         {
@@ -10220,8 +10220,8 @@
       "model_id": "qwen-plus",
       "date": "2026-06-16",
       "total": 18,
-      "pass_count": 11,
-      "iq": 91.7,
+      "pass_count": 12,
+      "iq": 100.0,
       "latency_ms_avg": 2636,
       "tokens_total": 5418,
       "cost_usd": 0.00433,
@@ -10285,7 +10285,7 @@
         },
         {
           "task_id": "cap-rotate",
-          "ok": false,
+          "ok": true,
           "latency_ms": 2636
         },
         {
@@ -10324,8 +10324,8 @@
       "model_id": "qwen-plus",
       "date": "2026-06-17",
       "total": 18,
-      "pass_count": 12,
-      "iq": 100.0,
+      "pass_count": 13,
+      "iq": 108.3,
       "latency_ms_avg": 3623,
       "tokens_total": 8352,
       "cost_usd": 0.00668,
@@ -10394,7 +10394,7 @@
         },
         {
           "task_id": "cap-overtake",
-          "ok": false,
+          "ok": true,
           "latency_ms": 3623
         },
         {
@@ -10428,8 +10428,8 @@
       "model_id": "qwen-plus",
       "date": "2026-06-18",
       "total": 18,
-      "pass_count": 10,
-      "iq": 83.3,
+      "pass_count": 11,
+      "iq": 91.7,
       "latency_ms_avg": 3337,
       "tokens_total": 2736,
       "cost_usd": 0.00219,
@@ -10488,7 +10488,7 @@
         },
         {
           "task_id": "cap-apples",
-          "ok": false,
+          "ok": true,
           "latency_ms": 3337
         },
         {
@@ -10532,8 +10532,8 @@
       "model_id": "qwen-plus",
       "date": "2026-06-19",
       "total": 18,
-      "pass_count": 10,
-      "iq": 83.3,
+      "pass_count": 11,
+      "iq": 91.7,
       "latency_ms_avg": 2795,
       "tokens_total": 5148,
       "cost_usd": 0.00412,
@@ -10592,7 +10592,7 @@
         },
         {
           "task_id": "cap-apples",
-          "ok": false,
+          "ok": true,
           "latency_ms": 2795
         },
         {
@@ -10636,8 +10636,8 @@
       "model_id": "qwen-plus",
       "date": "2026-06-20",
       "total": 18,
-      "pass_count": 12,
-      "iq": 100.0,
+      "pass_count": 13,
+      "iq": 108.3,
       "latency_ms_avg": 3070,
       "tokens_total": 2610,
       "cost_usd": 0.00209,
@@ -10706,7 +10706,7 @@
         },
         {
           "task_id": "cap-overtake",
-          "ok": false,
+          "ok": true,
           "latency_ms": 3070
         },
         {

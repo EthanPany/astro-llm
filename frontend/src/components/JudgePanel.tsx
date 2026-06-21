@@ -1,5 +1,6 @@
 import { useState } from "react";
 import type { AlmanacCard, Dilemma, HumanAnswer, ModelVerdict } from "../types";
+import { CustomDilemma } from "./CustomDilemma";
 import { Reveal } from "./Reveal";
 import "./JudgePanel.css";
 
@@ -31,6 +32,7 @@ export function JudgePanel({ dilemmas, verdicts, cards, answers, onAnswer }: Pro
         compute which model shares your taste. (We measure how a model was <em>tuned to present
         itself</em>, not a hidden soul.)
       </p>
+      <CustomDilemma cards={cards} />
       <Reveal stagger className="judge-grid">
         {dilemmas.map((d) => (
           <DilemmaCard
@@ -74,8 +76,12 @@ function DilemmaCard({ d, verdicts, answer, onAnswer, colorOf, glyphOf, nameOf, 
             const picked = answer?.choice === opt;
             return (
               <div key={opt} className={`voption ${picked ? "picked" : ""}`}>
-                <button className="vbtn" onClick={() => onAnswer({ dilemma_id: d.id, choice: opt })}>
-                  <span className="vradio">{picked ? "●" : "○"}</span>
+                <button
+                  className="vbtn"
+                  onClick={() => onAnswer({ dilemma_id: d.id, choice: opt })}
+                  aria-pressed={picked}
+                >
+                  <span className="vradio" aria-hidden>{picked ? "●" : "○"}</span>
                   {opt}
                   <span className="vcount mono">{models.length}</span>
                 </button>
@@ -130,7 +136,7 @@ function DilemmaCard({ d, verdicts, answer, onAnswer, colorOf, glyphOf, nameOf, 
           </ol>
         </div>
         <div className="rank-consensus">
-          <button className="rlabel as-btn" onClick={() => setOpen((o) => !o)}>
+          <button className="rlabel as-btn" onClick={() => setOpen((o) => !o)} aria-expanded={open}>
             模型共识 · consensus {open ? "▾" : "▸"}
           </button>
           <ol className="rlist consensus">

@@ -1,0 +1,24 @@
+# keep the build context (and final image) lean and free of host/local state
+**/.venv
+**/__pycache__
+**/*.py[cod]
+**/.pytest_cache
+**/.ruff_cache
+**/.mypy_cache
+
+frontend/node_modules
+frontend/dist
+frontend/.vite
+
+# never bake secrets or local runtime data into the image
+.env
+*.env
+!.env.example
+backend/data/*.db
+backend/data/*.db-journal
+backend/data/runs
+
+.git
+.gitignore
+.DS_Store
+**/*.log

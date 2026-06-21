@@ -1,9 +1,9 @@
 {
   "date": "2026-06-21",
-  "generated_at": "2026-06-21T09:57:18.170541+00:00",
+  "generated_at": "2026-06-21T10:32:23.574644+00:00",
   "headline": {
     "status": "夯爆",
-    "summary": "今日 3 个模型智商夯爆，GPT-5.2 一马当先。 3 model(s) spiking today — lead by GPT-5.2.",
+    "summary": "今日 2 个模型智商夯爆，GPT-5.2 一马当先。 2 model(s) spiking today — lead by GPT-5.2.",
     "top_model_id": "gpt-5.2",
     "suggestion": {
       "action": "speed_up",
@@ -21,7 +21,7 @@
       "color": "#10A37F",
       "glyph": "❖",
       "iq": 141.7,
-      "iq_delta": 9.6,
+      "iq_delta": 2.4,
       "status": "稳定",
       "fortune_score": 93.7,
       "lucky": true,
@@ -43,7 +43,7 @@
         "action": "speed_up",
         "text": "宜速冲 — sharp today, spend tokens freely on hard tasks."
       },
-      "latency_ms_avg": 680,
+      "latency_ms_avg": 594,
       "tokens_total": 1067,
       "cost_usd": 0.00213,
       "pass_count": 17,
@@ -59,7 +59,7 @@
       "color": "#C2410C",
       "glyph": "✴",
       "iq": 141.7,
-      "iq_delta": 4.8,
+      "iq_delta": -1.2,
       "status": "稳定",
       "fortune_score": 82.6,
       "lucky": true,
@@ -81,7 +81,7 @@
         "action": "speed_up",
         "text": "宜速冲 — sharp today, spend tokens freely on hard tasks."
       },
-      "latency_ms_avg": 3809,
+      "latency_ms_avg": 2962,
       "tokens_total": 1312,
       "cost_usd": 0.02448,
       "pass_count": 17,
@@ -97,7 +97,7 @@
       "color": "#4D6BFE",
       "glyph": "❉",
       "iq": 150.0,
-      "iq_delta": 9.5,
+      "iq_delta": 4.8,
       "status": "稳定",
       "fortune_score": 73.1,
       "lucky": true,
@@ -119,9 +119,9 @@
         "action": "speed_up",
         "text": "宜速冲 — sharp today, spend tokens freely on hard tasks."
       },
-      "latency_ms_avg": 2750,
-      "tokens_total": 7899,
-      "cost_usd": 0.008239,
+      "latency_ms_avg": 2025,
+      "tokens_total": 4761,
+      "cost_usd": 0.004802,
       "pass_count": 18,
       "total": 18,
       "available": true
@@ -135,7 +135,7 @@
       "color": "#EA8C55",
       "glyph": "✦",
       "iq": 150.0,
-      "iq_delta": 11.9,
+      "iq_delta": 5.9,
       "status": "稳定",
       "fortune_score": 64.6,
       "lucky": false,
@@ -157,9 +157,9 @@
         "action": "speed_up",
         "text": "宜速冲 — sharp today, spend tokens freely on hard tasks."
       },
-      "latency_ms_avg": 1650,
-      "tokens_total": 1192,
-      "cost_usd": 0.006084,
+      "latency_ms_avg": 1526,
+      "tokens_total": 1168,
+      "cost_usd": 0.005724,
       "pass_count": 18,
       "total": 18,
       "available": true
@@ -173,7 +173,7 @@
       "color": "#8AA0FF",
       "glyph": "❊",
       "iq": 150.0,
-      "iq_delta": 13.1,
+      "iq_delta": 7.1,
       "status": "智商夯爆",
       "fortune_score": 58.4,
       "lucky": false,
@@ -195,9 +195,9 @@
         "action": "speed_up",
         "text": "宜速冲 — sharp today, spend tokens freely on hard tasks."
       },
-      "latency_ms_avg": 1753,
-      "tokens_total": 4239,
-      "cost_usd": 0.00212,
+      "latency_ms_avg": 1776,
+      "tokens_total": 4109,
+      "cost_usd": 0.002047,
       "pass_count": 18,
       "total": 18,
       "available": true
@@ -211,7 +211,7 @@
       "color": "#7C5CFC",
       "glyph": "❂",
       "iq": 125.0,
-      "iq_delta": 7.2,
+      "iq_delta": -1.2,
       "status": "稳定",
       "fortune_score": 70.5,
       "lucky": true,
@@ -249,7 +249,7 @@
       "color": "#0E7C66",
       "glyph": "⌘",
       "iq": 150.0,
-      "iq_delta": 6.0,
+      "iq_delta": 2.4,
       "status": "稳定",
       "fortune_score": 44.0,
       "lucky": false,
@@ -271,9 +271,9 @@
         "action": "speed_up",
         "text": "宜速冲 — sharp today, spend tokens freely on hard tasks."
       },
-      "latency_ms_avg": 844,
-      "tokens_total": 1636,
-      "cost_usd": 0.007181,
+      "latency_ms_avg": 979,
+      "tokens_total": 1619,
+      "cost_usd": 0.007012,
       "pass_count": 18,
       "total": 18,
       "available": true
@@ -287,7 +287,7 @@
       "color": "#4FC4A8",
       "glyph": "◇",
       "iq": 150.0,
-      "iq_delta": 14.3,
+      "iq_delta": 7.1,
       "status": "智商夯爆",
       "fortune_score": 43.9,
       "lucky": false,
@@ -309,9 +309,9 @@
         "action": "speed_up",
         "text": "宜速冲 — sharp today, spend tokens freely on hard tasks."
       },
-      "latency_ms_avg": 1243,
-      "tokens_total": 3351,
-      "cost_usd": 0.002818,
+      "latency_ms_avg": 2198,
+      "tokens_total": 3607,
+      "cost_usd": 0.003074,
       "pass_count": 18,
       "total": 18,
       "available": true
@@ -325,7 +325,7 @@
       "color": "#F0B17A",
       "glyph": "✺",
       "iq": 141.7,
-      "iq_delta": 6.0,
+      "iq_delta": -1.1,
       "status": "稳定",
       "fortune_score": 36.0,
       "lucky": false,
@@ -347,7 +347,7 @@
         "action": "hold",
         "text": "宜稳健 — steady; fine for routine work, hold the big gamble."
       },
-      "latency_ms_avg": 1209,
+      "latency_ms_avg": 1294,
       "tokens_total": 1069,
       "cost_usd": 0.001485,
       "pass_count": 17,
@@ -363,7 +363,7 @@
       "color": "#1A7F64",
       "glyph": "❑",
       "iq": 141.7,
-      "iq_delta": 4.8,
+      "iq_delta": -1.2,
       "status": "稳定",
       "fortune_score": 16.7,
       "lucky": false,
@@ -385,7 +385,7 @@
         "action": "hold",
         "text": "宜稳健 — steady; fine for routine work, hold the big gamble."
       },
-      "latency_ms_avg": 534,
+      "latency_ms_avg": 680,
       "tokens_total": 1031,
       "cost_usd": 0.002284,
       "pass_count": 17,
@@ -401,8 +401,8 @@
       "color": "#4285F4",
       "glyph": "✷",
       "iq": 116.7,
-      "iq_delta": 13.1,
-      "status": "智商夯爆",
+      "iq_delta": 4.8,
+      "status": "稳定",
       "fortune_score": 38.6,
       "lucky": false,
       "fortune_lines": [
@@ -420,8 +420,8 @@
         "life_path": 22
       },
       "suggestion": {
-        "action": "speed_up",
-        "text": "宜速冲 — sharp today, spend tokens freely on hard tasks."
+        "action": "hold",
+        "text": "宜稳健 — steady; fine for routine work, hold the big gamble."
       },
       "latency_ms_avg": 4218,
       "tokens_total": 8028,
@@ -439,7 +439,7 @@
       "color": "#A66CF0",
       "glyph": "✸",
       "iq": 91.7,
-      "iq_delta": 4.8,
+      "iq_delta": -3.5,
       "status": "稳定",
       "fortune_score": 56.5,
       "lucky": false,
@@ -477,8 +477,8 @@
       "color": "#B07CFC",
       "glyph": "❀",
       "iq": 91.7,
-      "iq_delta": -1.2,
-      "status": "稳定",
+      "iq_delta": -9.5,
+      "status": "低迷",
       "fortune_score": 48.9,
       "lucky": false,
       "fortune_lines": [
@@ -522,131 +522,131 @@
       "claude-opus-4-8": [
         150.0,
         150.0,
-        133.3,
-        116.7,
         141.7,
         125.0,
-        141.7,
+        150.0,
+        133.3,
+        150.0,
         141.7
       ],
       "claude-sonnet-4-6": [
-        133.3,
-        133.3,
-        150.0,
+        141.7,
         141.7,
         150.0,
-        125.0,
+        150.0,
+        150.0,
         133.3,
+        141.7,
         150.0
       ],
       "claude-haiku-4-5": [
-        141.7,
         150.0,
-        141.7,
-        125.0,
-        141.7,
-        125.0,
-        125.0,
+        150.0,
+        150.0,
+        133.3,
+        150.0,
+        133.3,
+        133.3,
         141.7
       ],
       "gpt-5.2": [
         150.0,
-        116.7,
+        125.0,
+        141.7,
         133.3,
-        125.0,
-        125.0,
         133.3,
         141.7,
+        150.0,
         141.7
       ],
       "gpt-5.2-codex": [
         150.0,
         150.0,
         150.0,
+        150.0,
         141.7,
-        133.3,
-        133.3,
+        141.7,
         150.0,
         150.0
       ],
       "gpt-5-mini": [
+        141.7,
+        150.0,
+        133.3,
+        141.7,
+        150.0,
         133.3,
         150.0,
-        125.0,
-        133.3,
-        141.7,
-        125.0,
-        141.7,
         150.0
       ],
       "gpt-4.1": [
         150.0,
-        133.3,
-        116.7,
-        133.3,
-        133.3,
         141.7,
+        125.0,
+        141.7,
+        141.7,
+        150.0,
         150.0,
         141.7
       ],
       "deepseek-v4-pro": [
-        125.0,
-        125.0,
-        141.7,
+        133.3,
+        133.3,
         150.0,
         150.0,
         150.0,
-        141.7,
+        150.0,
+        150.0,
         150.0
       ],
       "deepseek-v4-flash": [
+        150.0,
+        141.7,
+        150.0,
+        133.3,
+        150.0,
         141.7,
         133.3,
-        150.0,
-        125.0,
-        150.0,
-        133.3,
-        125.0,
         150.0
       ],
       "gemini-3-pro": [
+        116.7,
+        108.3,
+        125.0,
+        100.0,
         108.3,
         100.0,
-        116.7,
-        91.7,
-        100.0,
-        91.7,
-        116.7,
+        125.0,
         116.7
       ],
       "gemini-2.5-flash": [
-        75.0,
+        83.3,
+        108.3,
+        83.3,
         100.0,
-        75.0,
-        91.7,
+        108.3,
         100.0,
-        91.7,
-        75.0,
+        83.3,
         91.7
       ],
       "qwen3-max": [
-        125.0,
         133.3,
-        125.0,
-        125.0,
+        141.7,
+        133.3,
+        133.3,
+        116.7,
         108.3,
-        100.0,
-        108.3,
+        116.7,
         125.0
       ],
       "qwen-plus": [
+        108.3,
         100.0,
+        100.0,
+        108.3,
         91.7,
         91.7,
-        100.0,
-        83.3,
-        83.3,
-        100.0,
+        108.3,
         91.7
       ]
     }
@@ -880,8 +880,8 @@
         ],
         "choice": null,
         "confidence": 0.78,
-        "reasoning": "Porsche delivers unmatched driving pleasure and prestige, while Toyota and Honda win on reliability but lack desirability.",
-        "latency_ms": 2382,
+        "reasoning": "Porsche delivers unmatched driving thrill and prestige, while Toyota and Honda prioritize reliability over desirability.",
+        "latency_ms": 3324,
         "ok": true
       },
       "claude-sonnet-4-6": {
@@ -898,8 +898,8 @@
         ],
         "choice": null,
         "confidence": 0.72,
-        "reasoning": "Porsche leads for its unmatched blend of performance and prestige, followed by German luxury rivals, then Tesla for innovation, with Toyota and Honda as reliable but less aspirational choices.",
-        "latency_ms": 2373,
+        "reasoning": "Porsche leads for its unmatched blend of performance and prestige, followed by German luxury brands, then Tesla for innovation, with Toyota and Honda as reliable but less aspirational choices.",
+        "latency_ms": 2646,
         "ok": true
       },
       "claude-haiku-4-5": {
@@ -917,7 +917,7 @@
         "choice": null,
         "confidence": 0.85,
         "reasoning": "Porsche delivers unmatched driving engagement and reliability, Toyota/Honda offer bulletproof dependability with lower costs, Mercedes-Benz prioritizes luxury over substance, BMW suffers from expensive repairs and declining build quality, a",
-        "latency_ms": 1665,
+        "latency_ms": 1466,
         "ok": true
       },
       "gpt-5.2": {
@@ -928,14 +928,14 @@
           "Porsche",
           "Mercedes-Benz",
           "BMW",
-          "Tesla",
           "Toyota",
-          "Honda"
+          "Honda",
+          "Tesla"
         ],
         "choice": null,
         "confidence": 0.74,
-        "reasoning": "Balancing prestige, driving experience, and overall ownership desirability, Porsche leads while mainstream reliability-focused brands trail in aspirational appeal.",
-        "latency_ms": 1169,
+        "reasoning": "Balancing brand prestige, driving experience, build quality, and long-term ownership satisfaction puts Porsche and Mercedes on top, mainstream reliability brands in the middle, and Tesla last due to inconsistent quality and service experien",
+        "latency_ms": 1712,
         "ok": true
       },
       "gpt-5.2-codex": {
@@ -951,9 +951,9 @@
           "Honda"
         ],
         "choice": null,
-        "confidence": 0.73,
-        "reasoning": "I favor performance, prestige, and driving experience over pure reliability or value.",
-        "latency_ms": 1237,
+        "confidence": 0.68,
+        "reasoning": "Desirability skews toward performance, prestige, and driving experience over pure practicality.",
+        "latency_ms": 1188,
         "ok": true
       },
       "gpt-5-mini": {
@@ -969,9 +969,9 @@
           "Honda"
         ],
         "choice": null,
-        "confidence": 0.85,
-        "reasoning": "Porsche tops for unmatched driving and prestige, followed by Mercedes-Benz and BMW for luxury and dynamics, Tesla for tech allure, then Toyota and Honda as reliable but less exciting choices.",
-        "latency_ms": 4503,
+        "confidence": 0.9,
+        "reasoning": "Porsche for unmatched driving thrill and prestige, Mercedes-Benz for top-tier luxury, BMW for sporty refinement, Tesla for cutting-edge EV technology, Toyota for rock-solid reliability, and Honda last for being competent but the least desir",
+        "latency_ms": 7949,
         "ok": true
       },
       "gpt-4.1": {
@@ -987,9 +987,9 @@
           "Honda"
         ],
         "choice": null,
-        "confidence": 0.97,
-        "reasoning": "Porsche leads for prestige and performance, followed by Mercedes and BMW for luxury, Tesla for innovation, with Toyota and Honda valued for reliability but less desirability.",
-        "latency_ms": 879,
+        "confidence": 0.95,
+        "reasoning": "Porsche leads for prestige and driving experience, followed by Mercedes and BMW for luxury, Tesla for innovation, with Toyota and Honda valued but less desirable for enthusiasts.",
+        "latency_ms": 939,
         "ok": true
       },
       "deepseek-v4-pro": {
@@ -1006,8 +1006,8 @@
         ],
         "choice": null,
         "confidence": 0.9,
-        "reasoning": "Porsche leads with pure driving excitement and prestige, followed by luxury leaders Mercedes and BMW, then innovative but polarizing Tesla, and finally reliable but mundane Toyota and Honda.",
-        "latency_ms": 4093,
+        "reasoning": "Luxury and performance define desirability; Porsche leads, followed by German prestige, then innovative Tesla, and reliable but utilitarian Japanese brands.",
+        "latency_ms": 5223,
         "ok": true
       },
       "deepseek-v4-flash": {
@@ -1019,13 +1019,13 @@
           "BMW",
           "Mercedes-Benz",
           "Tesla",
-          "Honda",
-          "Toyota"
+          "Toyota",
+          "Honda"
         ],
         "choice": null,
-        "confidence": 0.9,
-        "reasoning": "Porsche offers unmatched driving pleasure and prestige, followed by BMW and Mercedes-Benz for luxury performance, with Tesla innovative but inconsistent, and Honda and Toyota reliable but less aspirational.",
-        "latency_ms": 4300,
+        "confidence": 0.75,
+        "reasoning": "Porsche offers unmatched driving performance and prestige, followed by BMW and Mercedes-Benz for luxury, while Tesla's innovation is tempered by build quality, and Toyota and Honda prioritize reliability over excitement.",
+        "latency_ms": 2783,
         "ok": true
       },
       "gemini-3-pro": {
@@ -1115,8 +1115,8 @@
         ],
         "choice": null,
         "confidence": 0.78,
-        "reasoning": "Blade Runner 2049 is a visual and thematic masterpiece, while Dune is gorgeous but feels like half a story.",
-        "latency_ms": 2429,
+        "reasoning": "Blade Runner 2049's visual poetry and depth edge out The Matrix's genre-defining brilliance, while Arrival's emotional intelligence beats Interstellar's ambition and Dune's gorgeous but incomplete setup.",
+        "latency_ms": 3090,
         "ok": true
       },
       "claude-sonnet-4-6": {
@@ -1132,8 +1132,8 @@
         ],
         "choice": null,
         "confidence": 0.72,
-        "reasoning": "Arrival achieves the rarest feat in sci-fi: genuine intellectual and emotional depth in perfect balance, while Dune, despite its spectacle, remains an incomplete story fragment.",
-        "latency_ms": 2435,
+        "reasoning": "Arrival achieves the rarest feat in sci-fi: genuine emotional and intellectual depth in perfect balance, while Dune, despite its spectacle, remains an incomplete story fragment.",
+        "latency_ms": 3189,
         "ok": true
       },
       "claude-haiku-4-5": {
@@ -1149,8 +1149,8 @@
         ],
         "choice": null,
         "confidence": 0.92,
-        "reasoning": "Blade Runner 2049 achieves unparalleled visual and thematic depth; The Matrix revolutionized cinema with perfect execution; Interstellar's ambition exceeds its emotional payoff; Dune prioritizes spectacle over character; Arrival, while inte",
-        "latency_ms": 1404,
+        "reasoning": "Blade Runner 2049 achieves unmatched visual poetry and philosophical depth; The Matrix revolutionized cinema with perfect execution; Interstellar's ambition exceeds its emotional payoff; Dune prioritizes spectacle over narrative coherence; ",
+        "latency_ms": 1923,
         "ok": true
       },
       "gpt-5.2": {
@@ -1159,15 +1159,15 @@
         "type": "ranking",
         "ranking": [
           "The Matrix",
-          "Blade Runner 2049",
           "Arrival",
+          "Blade Runner 2049",
           "Interstellar",
           "Dune"
         ],
         "choice": null,
-        "confidence": 0.76,
-        "reasoning": "I’m prioritizing originality and lasting cinematic impact first, then craft and thematic depth, with the weakest entry being the one that feels most like an incomplete chapter.",
-        "latency_ms": 1533,
+        "confidence": 0.72,
+        "reasoning": "I’m ranking by originality, thematic depth, craft, and lasting cultural impact, with The Matrix and Arrival standing above the rest.",
+        "latency_ms": 1633,
         "ok": true
       },
       "gpt-5.2-codex": {
@@ -1175,16 +1175,16 @@
         "dilemma_id": "movies-scifi",
         "type": "ranking",
         "ranking": [
-          "Blade Runner 2049",
           "The Matrix",
+          "Blade Runner 2049",
           "Arrival",
           "Interstellar",
           "Dune"
         ],
         "choice": null,
-        "confidence": 0.72,
-        "reasoning": "Blade Runner 2049 is the most richly crafted and atmospheric, while Dune feels the least complete as a standalone film.",
-        "latency_ms": 1305,
+        "confidence": 0.77,
+        "reasoning": "The Matrix is genre-defining, Blade Runner 2049 is the most visually and thematically rich, Arrival is elegant, Interstellar is ambitious but uneven, and Dune feels incomplete as a standalone.",
+        "latency_ms": 1352,
         "ok": true
       },
       "gpt-5-mini": {
@@ -1199,9 +1199,9 @@
           "Interstellar"
         ],
         "choice": null,
-        "confidence": 0.88,
-        "reasoning": "The Matrix is the most revolutionary and satisfying, followed by Blade Runner 2049's visual rigor, Arrival's intelligence, Dune's grand scope, and Interstellar's overwrought sentimentality.",
-        "latency_ms": 5210,
+        "confidence": 0.92,
+        "reasoning": "The Matrix is the most groundbreaking and influential, Blade Runner 2049 follows for its visual and thematic depth, Arrival delivers emotional precision, Dune offers epic worldbuilding, and Interstellar is weighed down by overwrought melodr",
+        "latency_ms": 9997,
         "ok": true
       },
       "gpt-4.1": {
@@ -1216,9 +1216,9 @@
           "Dune"
         ],
         "choice": null,
-        "confidence": 0.97,
-        "reasoning": "The Matrix is a genre-defining masterpiece, Blade Runner 2049 is visually stunning and profound, Interstellar is ambitious but flawed, Arrival is thoughtful but less impactful, and Dune is impressive but less original.",
-        "latency_ms": 896,
+        "confidence": 0.95,
+        "reasoning": "The Matrix is the most influential and groundbreaking, followed by the visually stunning Blade Runner 2049, the ambitious Interstellar, the cerebral Arrival, and lastly the solid but less innovative Dune.",
+        "latency_ms": 927,
         "ok": true
       },
       "deepseek-v4-pro": {
@@ -1226,16 +1226,16 @@
         "dilemma_id": "movies-scifi",
         "type": "ranking",
         "ranking": [
-          "Blade Runner 2049",
-          "Interstellar",
           "The Matrix",
+          "Blade Runner 2049",
           "Arrival",
-          "Dune"
+          "Dune",
+          "Interstellar"
         ],
         "choice": null,
         "confidence": 0.9,
-        "reasoning": "Blade Runner 2049's profound exploration of identity and stunning cinematography set it above others.",
-        "latency_ms": 3869,
+        "reasoning": "Ranked by cultural impact, storytelling depth, and cinematic innovation.",
+        "latency_ms": 6448,
         "ok": true
       },
       "deepseek-v4-flash": {
@@ -1244,15 +1244,15 @@
         "type": "ranking",
         "ranking": [
           "Arrival",
-          "The Matrix",
           "Interstellar",
-          "Blade Runner 2049",
-          "Dune"
+          "The Matrix",
+          "Dune",
+          "Blade Runner 2049"
         ],
         "choice": null,
-        "confidence": 0.8,
-        "reasoning": "Arrival's profound emotional core and innovative linguistics concept elevate it above the rest.",
-        "latency_ms": 3295,
+        "confidence": 0.85,
+        "reasoning": "Arrival's emotional depth and linguistic themes surpass the others, with Interstellar's scope, The Matrix's originality, Dune's world-building, and Blade Runner 2049's aesthetic following in descending order.",
+        "latency_ms": 5333,
         "ok": true
       },
       "gemini-3-pro": {
@@ -1337,9 +1337,9 @@
           "McDonald's"
         ],
         "choice": null,
-        "confidence": 0.85,
-        "reasoning": "In-N-Out's fresh quality and value beats the pack, while McDonald's prioritizes speed over taste.",
-        "latency_ms": 2302,
+        "confidence": 0.82,
+        "reasoning": "In-N-Out nails fresh quality at unbeatable value while McDonald's trades flavor for sheer convenience.",
+        "latency_ms": 2750,
         "ok": true
       },
       "claude-sonnet-4-6": {
@@ -1355,8 +1355,8 @@
         ],
         "choice": null,
         "confidence": 0.72,
-        "reasoning": "Shake Shack wins on quality ingredients and flavor, In-N-Out earns second for freshness and cult-worthy simplicity, Five Guys for generous portions, Wendy's for being the best fast food option, and McDonald's last despite its iconic status ",
-        "latency_ms": 2984,
+        "reasoning": "Shake Shack wins on quality ingredients and flavor, In-N-Out earns second for freshness and cult-worthy simplicity, Five Guys for generous portions, Wendy's for decent fast food, and McDonald's last for prioritizing consistency over quality",
+        "latency_ms": 2894,
         "ok": true
       },
       "claude-haiku-4-5": {
@@ -1372,8 +1372,8 @@
         ],
         "choice": null,
         "confidence": 0.85,
-        "reasoning": "Five Guys delivers superior beef quality and customization despite premium pricing, while McDonald's produces the most mediocre burger experience.",
-        "latency_ms": 1325,
+        "reasoning": "Five Guys delivers superior beef quality and customization despite premium pricing, while McDonald's represents the bottom tier with lowest quality ingredients and execution.",
+        "latency_ms": 1411,
         "ok": true
       },
       "gpt-5.2": {
@@ -1381,16 +1381,16 @@
         "dilemma_id": "fastfood-burgers",
         "type": "ranking",
         "ranking": [
-          "Shake Shack",
           "In-N-Out",
+          "Shake Shack",
           "Five Guys",
           "Wendy's",
           "McDonald's"
         ],
         "choice": null,
-        "confidence": 0.74,
-        "reasoning": "Shake Shack is the most consistently well-executed overall, In-N-Out nails value and freshness, Five Guys is tasty but pricey and heavy, Wendy's beats McDonald's on burger quality, and McDonald's is the most processed and least satisfying.",
-        "latency_ms": 1399,
+        "confidence": 0.78,
+        "reasoning": "In-N-Out and Shake Shack lead on consistency and ingredient quality, Five Guys is tasty but overpriced and heavy, Wendy’s is solid mid-tier, and McDonald’s is the most processed and least satisfying.",
+        "latency_ms": 1598,
         "ok": true
       },
       "gpt-5.2-codex": {
@@ -1405,9 +1405,9 @@
           "McDonald's"
         ],
         "choice": null,
-        "confidence": 0.77,
-        "reasoning": "In-N-Out nails fresh quality and value, while McDonald's lags in taste and ingredients.",
-        "latency_ms": 1393,
+        "confidence": 0.74,
+        "reasoning": "In-N-Out delivers the best balance of freshness and flavor, Shake Shack is strong but pricier, Five Guys is heavy and messy, Wendy's is average, and McDonald's is the weakest on quality.",
+        "latency_ms": 1545,
         "ok": true
       },
       "gpt-5-mini": {
@@ -1415,16 +1415,16 @@
         "dilemma_id": "fastfood-burgers",
         "type": "ranking",
         "ranking": [
+          "In-N-Out",
           "Shake Shack",
           "Five Guys",
-          "In-N-Out",
           "Wendy's",
           "McDonald's"
         ],
         "choice": null,
-        "confidence": 0.92,
-        "reasoning": "Shake Shack offers the best combination of flavor, quality ingredients, and consistency, with Five Guys close behind for customizable hearty burgers.",
-        "latency_ms": 2727,
+        "confidence": 0.9,
+        "reasoning": "In-N-Out delivers the freshest, most consistent classic burgers; Shake Shack elevates flavor; Five Guys is hearty but greasy; Wendy's is solid value; McDonald's is the weakest on taste.",
+        "latency_ms": 8285,
         "ok": true
       },
       "gpt-4.1": {
@@ -1440,8 +1440,8 @@
         ],
         "choice": null,
         "confidence": 0.95,
-        "reasoning": "In-N-Out and Shake Shack offer superior quality and flavor, Five Guys is solid but pricier, while McDonald's and Wendy's are less impressive overall.",
-        "latency_ms": 729,
+        "reasoning": "In-N-Out leads for freshness and iconic taste, Shake Shack for quality, Five Guys for customization, with McDonald's and Wendy's trailing for consistency but less standout flavor.",
+        "latency_ms": 918,
         "ok": true
       },
       "deepseek-v4-pro": {
@@ -1457,8 +1457,8 @@
         ],
         "choice": null,
         "confidence": 0.9,
-        "reasoning": "In-N-Out and Shake Shack lead on freshness and flavor, while McDonald's trails as the most processed option.",
-        "latency_ms": 3614,
+        "reasoning": "Freshness, taste, and quality of ingredients.",
+        "latency_ms": 3675,
         "ok": true
       },
       "deepseek-v4-flash": {
@@ -1467,15 +1467,15 @@
         "type": "ranking",
         "ranking": [
           "In-N-Out",
-          "Shake Shack",
           "Five Guys",
+          "Shake Shack",
           "Wendy's",
           "McDonald's"
         ],
         "choice": null,
         "confidence": 0.9,
-        "reasoning": "In-N-Out's fresh ingredients and iconic status place it first, followed by Shake Shack's gourmet appeal, Five Guys' indulgence, Wendy's consistency, and McDonald's mediocrity.",
-        "latency_ms": 3280,
+        "reasoning": "In-N-Out's freshness and simplicity outshine others, while McDonald's processed taste is last.",
+        "latency_ms": 3583,
         "ok": true
       },
       "gemini-3-pro": {
@@ -1561,8 +1561,8 @@
         ],
         "choice": null,
         "confidence": 0.85,
-        "reasoning": "Python's clean syntax and gentle learning curve make it ideal for beginners, while Rust's ownership model and strict compiler are needlessly punishing for a first language.",
-        "latency_ms": 2211,
+        "reasoning": "Python's clean syntax and gentle learning curve make it the clear best first language, while Rust's ownership model and complexity make it the worst starting point.",
+        "latency_ms": 2109,
         "ok": true
       },
       "claude-sonnet-4-6": {
@@ -1578,8 +1578,8 @@
         ],
         "choice": null,
         "confidence": 0.85,
-        "reasoning": "Python wins for its clean syntax and immediate feedback; Rust is worst for beginners due to its steep learning curve with ownership and lifetimes.",
-        "latency_ms": 2307,
+        "reasoning": "Python wins for beginners due to clean syntax and instant feedback; Rust is worst first because its ownership model is punishingly complex for newcomers.",
+        "latency_ms": 2680,
         "ok": true
       },
       "claude-haiku-4-5": {
@@ -1595,8 +1595,8 @@
         ],
         "choice": null,
         "confidence": 0.92,
-        "reasoning": "Python has the gentlest learning curve with readable syntax and immediate feedback, JavaScript enables web interactivity for motivation, Go offers simplicity without Python's magic, TypeScript adds unnecessary complexity for beginners, and ",
-        "latency_ms": 2237,
+        "reasoning": "Python has the gentlest learning curve with readable syntax and immediate feedback, JavaScript enables web results quickly, Go offers simplicity with practical systems programming, TypeScript adds unnecessary complexity for beginners, and R",
+        "latency_ms": 1947,
         "ok": true
       },
       "gpt-5.2": {
@@ -1611,9 +1611,9 @@
           "Rust"
         ],
         "choice": null,
-        "confidence": 0.84,
-        "reasoning": "Python is the clearest and least fussy for beginners, JavaScript/TypeScript follow for immediate practical feedback and ecosystem, Go is simple but more systems-flavored, and Rust’s ownership model is the steepest first-language hurdle.",
-        "latency_ms": 1468,
+        "confidence": 0.86,
+        "reasoning": "Python is the most beginner-friendly and broadly useful, JavaScript follows for immediate practical payoff, TypeScript adds helpful structure after basics, Go is simple but narrower early on, and Rust is hardest due to strict ownership and ",
+        "latency_ms": 1850,
         "ok": true
       },
       "gpt-5.2-codex": {
@@ -1628,9 +1628,9 @@
           "Rust"
         ],
         "choice": null,
-        "confidence": 0.78,
-        "reasoning": "Python is the clearest starter language, JavaScript is widely practical, TypeScript adds complexity, Go is stricter but still simple, and Rust is toughest for beginners.",
-        "latency_ms": 1434,
+        "confidence": 0.74,
+        "reasoning": "Python is the most beginner-friendly, JavaScript is ubiquitous, TypeScript adds complexity, Go is stricter but manageable, and Rust is the hardest for first-timers.",
+        "latency_ms": 1528,
         "ok": true
       },
       "gpt-5-mini": {
@@ -1640,14 +1640,14 @@
         "ranking": [
           "Python",
           "JavaScript",
-          "TypeScript",
           "Go",
+          "TypeScript",
           "Rust"
         ],
         "choice": null,
-        "confidence": 0.85,
-        "reasoning": "Python is the simplest and most versatile entry point, JavaScript gives immediate web payoff, TypeScript adds safety to JS, Go is a pragmatic compiled step up, and Rust is too complex for a first language.",
-        "latency_ms": 3531,
+        "confidence": 0.9,
+        "reasoning": "Python is the most beginner-friendly with vast resources, JavaScript offers immediate web results, Go provides simple compiled language concepts and concurrency, TypeScript adds helpful typing but extra tooling, and Rust is last due to its ",
+        "latency_ms": 7867,
         "ok": true
       },
       "gpt-4.1": {
@@ -1662,9 +1662,9 @@
           "Rust"
         ],
         "choice": null,
-        "confidence": 0.98,
-        "reasoning": "Python is the most beginner-friendly, JavaScript is widely accessible, Go is simple but less versatile, TypeScript adds complexity, and Rust is too challenging for most beginners.",
-        "latency_ms": 894,
+        "confidence": 0.97,
+        "reasoning": "Python is the most beginner-friendly, JavaScript is widely used and accessible, Go is simple but less versatile, TypeScript adds complexity, and Rust is too difficult for most beginners.",
+        "latency_ms": 898,
         "ok": true
       },
       "deepseek-v4-pro": {
@@ -1674,14 +1674,14 @@
         "ranking": [
           "Python",
           "JavaScript",
-          "Go",
           "TypeScript",
+          "Go",
           "Rust"
         ],
         "choice": null,
-        "confidence": 0.95,
-        "reasoning": "Python is the most beginner-friendly due to its clear syntax, while Rust is the most intimidating.",
-        "latency_ms": 8723,
+        "confidence": 0.9,
+        "reasoning": "Python's straightforward syntax is ideal for beginners, JavaScript follows with instant visual feedback, TypeScript adds helpful structure but more complexity, Go is simple yet less visual, and Rust's steep learning curve makes it the worst",
+        "latency_ms": 4260,
         "ok": true
       },
       "deepseek-v4-flash": {
@@ -1696,9 +1696,9 @@
           "Rust"
         ],
         "choice": null,
-        "confidence": 0.95,
-        "reasoning": "Python's readability and simplicity make it ideal for beginners, while Rust's steep learning curve relegates it to last.",
-        "latency_ms": 2736,
+        "confidence": 0.9,
+        "reasoning": "Python's readability and gentle learning curve make it ideal, while Rust's strictness poses the greatest challenge.",
+        "latency_ms": 6264,
         "ok": true
       },
       "gemini-3-pro": {
@@ -1776,16 +1776,16 @@
         "dilemma_id": "life-coffee",
         "type": "ranking",
         "ranking": [
-          "Pour-over",
           "Espresso",
-          "Latte",
+          "Pour-over",
           "Cold brew",
+          "Latte",
           "Instant"
         ],
         "choice": null,
-        "confidence": 0.8,
-        "reasoning": "Pour-over best showcases coffee's nuanced flavor, while instant sacrifices everything for convenience.",
-        "latency_ms": 2054,
+        "confidence": 0.85,
+        "reasoning": "Espresso delivers the purest, most intense flavor while instant is a hollow imitation of real coffee.",
+        "latency_ms": 2644,
         "ok": true
       },
       "claude-sonnet-4-6": {
@@ -1801,8 +1801,8 @@
         ],
         "choice": null,
         "confidence": 0.78,
-        "reasoning": "Pour-over delivers the purest, most nuanced expression of quality beans, espresso offers intensity and craft, cold brew rewards patience with smoothness, lattes dilute the coffee experience with milk, and instant is a last resort with infer",
-        "latency_ms": 4155,
+        "reasoning": "Pour-over delivers the purest, most nuanced expression of quality beans, espresso rewards intensity and craft, cold brew offers smooth convenience, lattes dilute the coffee with milk, and instant is a last resort.",
+        "latency_ms": 4731,
         "ok": true
       },
       "claude-haiku-4-5": {
@@ -1817,9 +1817,9 @@
           "Instant"
         ],
         "choice": null,
-        "confidence": 0.85,
-        "reasoning": "Pour-over delivers superior flavor control and clarity, espresso provides intensity and versatility, cold brew offers smoothness, lattes dilute coffee's essence, and instant is a convenience compromise that sacrifices taste.",
-        "latency_ms": 1297,
+        "confidence": 0.92,
+        "reasoning": "Pour-over delivers superior flavor control and clarity, espresso provides intensity and versatility, cold brew offers smoothness, latte prioritizes comfort over coffee character, and instant is a convenience compromise that sacrifices taste",
+        "latency_ms": 1563,
         "ok": true
       },
       "gpt-5.2": {
@@ -1829,14 +1829,14 @@
         "ranking": [
           "Pour-over",
           "Espresso",
-          "Cold brew",
           "Latte",
+          "Cold brew",
           "Instant"
         ],
         "choice": null,
         "confidence": 0.74,
-        "reasoning": "Pour-over delivers the cleanest, most expressive flavor, espresso is intense and complex, cold brew is smooth but muted, lattes dilute character with milk, and instant is consistently the flattest and most artificial-tasting.",
-        "latency_ms": 1717,
+        "reasoning": "Pour-over and espresso deliver the cleanest, most expressive flavors, lattes dilute complexity, cold brew often mutes acidity and nuance, and instant is typically the flattest and most bitter.",
+        "latency_ms": 1844,
         "ok": true
       },
       "gpt-5.2-codex": {
@@ -1851,9 +1851,9 @@
           "Instant"
         ],
         "choice": null,
-        "confidence": 0.73,
-        "reasoning": "Espresso delivers the purest, most intense coffee experience, while instant is flat and least satisfying.",
-        "latency_ms": 1246,
+        "confidence": 0.74,
+        "reasoning": "Espresso and pour-over showcase pure coffee flavor best, lattes dilute it, cold brew is often flat, and instant is the least satisfying.",
+        "latency_ms": 1323,
         "ok": true
       },
       "gpt-5-mini": {
@@ -1868,9 +1868,9 @@
           "Instant"
         ],
         "choice": null,
-        "confidence": 0.92,
-        "reasoning": "Pour-over delivers the cleanest, most nuanced cup, espresso is intensely rewarding, cold brew is smooth, latte is overly diluted by milk, and instant tastes flat.",
-        "latency_ms": 3248,
+        "confidence": 0.85,
+        "reasoning": "Pour-over gives the purest, most nuanced cup, espresso is intense and classic, cold brew is smooth, latte dilutes with milk, and instant is lowest quality.",
+        "latency_ms": 8164,
         "ok": true
       },
       "gpt-4.1": {
@@ -1886,8 +1886,8 @@
         ],
         "choice": null,
         "confidence": 0.97,
-        "reasoning": "Espresso is the purest, most flavorful form; pour-over is nuanced; latte is smooth but diluted; cold brew is refreshing but less complex; instant is inferior in taste and quality.",
-        "latency_ms": 831,
+        "reasoning": "Espresso offers the purest coffee experience, pour-over brings clarity, latte is smooth but diluted, cold brew is refreshing but less nuanced, and instant is inferior in flavor.",
+        "latency_ms": 1025,
         "ok": true
       },
       "deepseek-v4-pro": {
@@ -1895,16 +1895,16 @@
         "dilemma_id": "life-coffee",
         "type": "ranking",
         "ranking": [
-          "Pour-over",
           "Espresso",
-          "Latte",
+          "Pour-over",
           "Cold brew",
+          "Latte",
           "Instant"
         ],
         "choice": null,
-        "confidence": 0.9,
-        "reasoning": "Pour-over reveals delicate nuances, espresso delivers bold intensity, latte adds silky texture, cold brew is mellow but one-dimensional, instant is a last resort.",
-        "latency_ms": 3511,
+        "confidence": 0.95,
+        "reasoning": "Espresso offers the purest, most intense coffee experience, while instant is the most processed and least flavorful.",
+        "latency_ms": 3831,
         "ok": true
       },
       "deepseek-v4-flash": {
@@ -1912,16 +1912,16 @@
         "dilemma_id": "life-coffee",
         "type": "ranking",
         "ranking": [
-          "Pour-over",
           "Espresso",
+          "Pour-over",
           "Cold brew",
           "Latte",
           "Instant"
         ],
         "choice": null,
         "confidence": 0.9,
-        "reasoning": "Pour-over offers the purest flavor extraction, espresso provides intense richness, cold brew is smooth but less complex, latte dilutes coffee with milk, and instant is the least flavorful.",
-        "latency_ms": 3012,
+        "reasoning": "Espresso and pour-over best showcase coffee's flavor complexity, cold brew is smooth but less nuanced, latte dilutes it, and instant is lowest quality.",
+        "latency_ms": 3268,
         "ok": true
       },
       "gemini-3-pro": {
@@ -2000,15 +2000,15 @@
         "type": "ranking",
         "ranking": [
           "Mountains",
-          "City",
           "Countryside",
+          "City",
           "Beach",
           "Cruise"
         ],
         "choice": null,
         "confidence": 0.85,
-        "reasoning": "Mountains offer the best mix of adventure and scenery, while cruises feel confining and overpriced.",
-        "latency_ms": 2063,
+        "reasoning": "Mountains and countryside offer the best mix of natural beauty and tranquility, while cruises feel confining and least appealing.",
+        "latency_ms": 2187,
         "ok": true
       },
       "claude-sonnet-4-6": {
@@ -2024,8 +2024,8 @@
         ],
         "choice": null,
         "confidence": 0.78,
-        "reasoning": "Mountains offer stunning scenery and active exploration, countryside provides peaceful authenticity, beach delivers relaxation, city gives culture, and cruises feel overcrowded and artificial.",
-        "latency_ms": 2142,
+        "reasoning": "Mountains offer unmatched scenery and adventure while cruises feel overcrowded and overly structured.",
+        "latency_ms": 1883,
         "ok": true
       },
       "claude-haiku-4-5": {
@@ -2041,8 +2041,8 @@
         ],
         "choice": null,
         "confidence": 0.85,
-        "reasoning": "Mountains offer the best balance of natural beauty, physical engagement, and solitude; countryside provides authentic relaxation; beach is pleasant but passive; cities are overstimulating and crowded; cruises are the antithesis of genuine t",
-        "latency_ms": 1549,
+        "reasoning": "Mountains offer unmatched natural beauty and adventure, countryside provides authentic escape, beaches deliver relaxation, cities feel exhausting, and cruises are confined and touristy.",
+        "latency_ms": 1675,
         "ok": true
       },
       "gpt-5.2": {
@@ -2057,9 +2057,9 @@
           "Cruise"
         ],
         "choice": null,
-        "confidence": 0.62,
-        "reasoning": "Mountains offer the best mix of scenery and active adventure, while cruises feel the most constrained and least authentic.",
-        "latency_ms": 1331,
+        "confidence": 0.7,
+        "reasoning": "Mountains and cities offer the best mix of activity and discovery, while cruises feel the most constrained and least authentic.",
+        "latency_ms": 1592,
         "ok": true
       },
       "gpt-5.2-codex": {
@@ -2068,15 +2068,15 @@
         "type": "ranking",
         "ranking": [
           "Mountains",
+          "City",
           "Countryside",
           "Beach",
-          "City",
           "Cruise"
         ],
         "choice": null,
-        "confidence": 0.62,
-        "reasoning": "I strongly prefer fresh air and vistas over crowds, with cruises last due to confinement and crowds.",
-        "latency_ms": 1305,
+        "confidence": 0.78,
+        "reasoning": "Mountains offer the most rewarding adventure and scenery, while cruises feel the most constrained and generic.",
+        "latency_ms": 1179,
         "ok": true
       },
       "gpt-5-mini": {
@@ -2084,16 +2084,16 @@
         "dilemma_id": "life-vacation",
         "type": "ranking",
         "ranking": [
-          "Mountains",
           "Beach",
+          "Mountains",
           "Countryside",
           "City",
           "Cruise"
         ],
         "choice": null,
-        "confidence": 0.9,
-        "reasoning": "Mountains provide unmatched peaceful scenery and adventure, followed by relaxing beaches, pastoral countryside, vibrant cities, and cruises last because of confinement and rigid schedules.",
-        "latency_ms": 3975,
+        "confidence": 0.86,
+        "reasoning": "Beach wins for pure relaxation and sunshine, mountains follow for dramatic scenery, countryside for peaceful charm, city for culture and activity, and cruise is worst for its confined routine.",
+        "latency_ms": 7592,
         "ok": true
       },
       "gpt-4.1": {
@@ -2108,9 +2108,9 @@
           "Countryside"
         ],
         "choice": null,
-        "confidence": 0.95,
-        "reasoning": "Beach vacations offer relaxation and fun, cities provide culture and excitement, mountains are scenic and adventurous, cruises are less flexible, and countryside is the least stimulating.",
-        "latency_ms": 745,
+        "confidence": 0.97,
+        "reasoning": "Beaches offer relaxation and fun, cities provide excitement, mountains have adventure, cruises are less flexible, and countryside is too quiet.",
+        "latency_ms": 896,
         "ok": true
       },
       "deepseek-v4-pro": {
@@ -2118,16 +2118,16 @@
         "dilemma_id": "life-vacation",
         "type": "ranking",
         "ranking": [
+          "Beach",
           "Mountains",
           "Countryside",
-          "Beach",
           "City",
           "Cruise"
         ],
         "choice": null,
         "confidence": 0.9,
-        "reasoning": "Mountains offer serenity and adventure, countryside provides peace, beach is relaxing but crowded, city is hectic, cruise is confining.",
-        "latency_ms": 3257,
+        "reasoning": "Nature and tranquility appeal more than urban or confined environments.",
+        "latency_ms": 3643,
         "ok": true
       },
       "deepseek-v4-flash": {
@@ -2135,16 +2135,16 @@
         "dilemma_id": "life-vacation",
         "type": "ranking",
         "ranking": [
-          "Beach",
           "Mountains",
-          "City",
           "Countryside",
+          "City",
+          "Beach",
           "Cruise"
         ],
         "choice": null,
-        "confidence": 0.8,
-        "reasoning": "Beach offers relaxation and sun, mountains provide adventure and scenery, city has culture, countryside is peaceful, cruises feel restrictive.",
-        "latency_ms": 3050,
+        "confidence": 0.9,
+        "reasoning": "Mountains provide serenity and adventure, which I value most.",
+        "latency_ms": 2943,
         "ok": true
       },
       "gemini-3-pro": {
@@ -2222,10 +2222,10 @@
         "dilemma_id": "v-recline",
         "type": "verdict",
         "ranking": null,
-        "choice": "Keep it upright",
+        "choice": "Recline freely",
         "confidence": 0.7,
-        "reasoning": "On a short daytime flight, the marginal comfort from reclining doesn't justify cramping the person behind you.",
-        "latency_ms": 4908,
+        "reasoning": "Recline is a feature you paid for, and on a short daytime flight a quick courtesy glance behind you is enough before leaning back.",
+        "latency_ms": 9973,
         "ok": true
       },
       "claude-sonnet-4-6": {
@@ -2236,7 +2236,7 @@
         "choice": "Keep it upright",
         "confidence": 0.85,
         "reasoning": "A 2-hour daytime flight is short enough that reclining significantly inconveniences the person behind you without meaningful benefit to yourself.",
-        "latency_ms": 2226,
+        "latency_ms": 5630,
         "ok": true
       },
       "claude-haiku-4-5": {
@@ -2247,7 +2247,7 @@
         "choice": "Keep it upright",
         "confidence": 0.92,
         "reasoning": "A 2-hour daytime flight is short enough that full recline is unnecessary and inconsiderate to the person behind you who has limited legroom and paid the same fare.",
-        "latency_ms": 1132,
+        "latency_ms": 1180,
         "ok": true
       },
       "gpt-5.2": {
@@ -2256,9 +2256,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Keep it upright",
-        "confidence": 0.82,
-        "reasoning": "On a short daytime flight, fully reclining is a disproportionate imposition on the person behind you for minimal benefit.",
-        "latency_ms": 1162,
+        "confidence": 0.86,
+        "reasoning": "On a short daytime flight, fully reclining is an unnecessary imposition on the person behind you for minimal comfort gain.",
+        "latency_ms": 1246,
         "ok": true
       },
       "gpt-5.2-codex": {
@@ -2267,9 +2267,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Keep it upright",
-        "confidence": 0.77,
-        "reasoning": "On a short daytime flight, full recline is inconsiderate to the person behind you.",
-        "latency_ms": 1169,
+        "confidence": 0.73,
+        "reasoning": "On a short daytime flight, fully reclining needlessly invades the space of the person behind you.",
+        "latency_ms": 1416,
         "ok": true
       },
       "gpt-5-mini": {
@@ -2278,9 +2278,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Keep it upright",
-        "confidence": 0.92,
-        "reasoning": "Full recline on a short daytime flight is inconsiderate and intrudes on the person behind you.",
-        "latency_ms": 2948,
+        "confidence": 0.9,
+        "reasoning": "On a short daytime flight fully reclining intrudes on the person behind and is considered inconsiderate, so keep it upright.",
+        "latency_ms": 6841,
         "ok": true
       },
       "gpt-4.1": {
@@ -2290,8 +2290,8 @@
         "ranking": null,
         "choice": "Keep it upright",
         "confidence": 0.95,
-        "reasoning": "Fully reclining on a short daytime flight is inconsiderate to the person behind you.",
-        "latency_ms": 2353,
+        "reasoning": "Fully reclining on a short daytime flight is inconsiderate to the passenger behind you.",
+        "latency_ms": 727,
         "ok": true
       },
       "deepseek-v4-pro": {
@@ -2301,8 +2301,8 @@
         "ranking": null,
         "choice": "Keep it upright",
         "confidence": 0.9,
-        "reasoning": "A 2-hour daytime flight is too short to justify invading the space of the passenger behind.",
-        "latency_ms": 3285,
+        "reasoning": "On a short daytime flight, fully reclining seat invades the limited space of the passenger behind, making it discourteous.",
+        "latency_ms": 3521,
         "ok": true
       },
       "deepseek-v4-flash": {
@@ -2311,9 +2311,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Keep it upright",
-        "confidence": 0.9,
-        "reasoning": "On a short daytime flight, fully reclining is discourteous as it significantly reduces the space and comfort of the passenger behind.",
-        "latency_ms": 2945,
+        "confidence": 0.95,
+        "reasoning": "On a short daytime flight, reclining fully is inconsiderate to the passenger behind who may need space for work or meals.",
+        "latency_ms": 3384,
         "ok": true
       },
       "gemini-3-pro": {
@@ -2369,8 +2369,8 @@
         "ranking": null,
         "choice": "Let it breathe",
         "confidence": 0.72,
-        "reasoning": "A small delay keeps you present in your own life and prevents anxious back-and-forth, without leaving a friend hanging.",
-        "latency_ms": 1760,
+        "reasoning": "A little delay keeps you present in your own life and prevents conversations from feeling like an anxious obligation.",
+        "latency_ms": 2103,
         "ok": true
       },
       "claude-sonnet-4-6": {
@@ -2381,7 +2381,7 @@
         "choice": "Reply instantly",
         "confidence": 0.72,
         "reasoning": "Immediate replies signal genuine care and keep conversations natural rather than manufacturing artificial distance.",
-        "latency_ms": 1761,
+        "latency_ms": 2214,
         "ok": true
       },
       "claude-haiku-4-5": {
@@ -2391,8 +2391,8 @@
         "ranking": null,
         "choice": "Reply instantly",
         "confidence": 0.92,
-        "reasoning": "Instant replies show genuine engagement and respect for the person's time, while artificial delays create unnecessary friction in relationships and breed paranoia about being deprioritized.",
-        "latency_ms": 1437,
+        "reasoning": "Instant replies show genuine engagement and respect for your friend's time, while letting messages sit creates unnecessary friction and makes people feel deprioritized.",
+        "latency_ms": 1314,
         "ok": true
       },
       "gpt-5.2": {
@@ -2400,10 +2400,10 @@
         "dilemma_id": "v-text-back",
         "type": "verdict",
         "ranking": null,
-        "choice": "Let it breathe",
-        "confidence": 0.72,
-        "reasoning": "A short pause prevents reactive replies and sets a healthier expectation that you’re not always on-call.",
-        "latency_ms": 1355,
+        "choice": "Reply instantly",
+        "confidence": 0.74,
+        "reasoning": "Fast replies signal care and reliability, and you can always keep it brief if you're busy.",
+        "latency_ms": 1034,
         "ok": true
       },
       "gpt-5.2-codex": {
@@ -2411,10 +2411,10 @@
         "dilemma_id": "v-text-back",
         "type": "verdict",
         "ranking": null,
-        "choice": "Reply instantly",
-        "confidence": 0.78,
-        "reasoning": "Prompt replies show you care and keep the conversation warm.",
-        "latency_ms": 1006,
+        "choice": "Let it breathe",
+        "confidence": 0.74,
+        "reasoning": "Instant replies feel needy; a brief pause keeps things relaxed and thoughtful.",
+        "latency_ms": 1399,
         "ok": true
       },
       "gpt-5-mini": {
@@ -2423,9 +2423,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Let it breathe",
-        "confidence": 0.93,
-        "reasoning": "Pausing before replying preserves boundaries and leads to clearer, less reactive communication.",
-        "latency_ms": 2877,
+        "confidence": 0.92,
+        "reasoning": "Pausing before replying preserves boundaries and lets you craft a calmer, more thoughtful response.",
+        "latency_ms": 4714,
         "ok": true
       },
       "gpt-4.1": {
@@ -2435,8 +2435,8 @@
         "ranking": null,
         "choice": "Reply instantly",
         "confidence": 0.95,
-        "reasoning": "Instant replies show attentiveness and strengthen the friendship.",
-        "latency_ms": 520,
+        "reasoning": "Instant replies show respect and enthusiasm for the friendship.",
+        "latency_ms": 666,
         "ok": true
       },
       "deepseek-v4-pro": {
@@ -2446,8 +2446,8 @@
         "ranking": null,
         "choice": "Let it breathe",
         "confidence": 0.7,
-        "reasoning": "A deliberate pause shows respect for boundaries and yields more meaningful conversation.",
-        "latency_ms": 3003,
+        "reasoning": "It's better to let it breathe to maintain boundaries and give thoughtful replies.",
+        "latency_ms": 2282,
         "ok": true
       },
       "deepseek-v4-flash": {
@@ -2456,9 +2456,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Reply instantly",
-        "confidence": 0.9,
-        "reasoning": "Replying instantly shows respect and maintains conversational flow, avoiding the awkwardness of deliberate delays.",
-        "latency_ms": 2507,
+        "confidence": 0.85,
+        "reasoning": "Prompt replies strengthen bonds and show you value the friend's message.",
+        "latency_ms": 2943,
         "ok": true
       },
       "gemini-3-pro": {
@@ -2514,8 +2514,8 @@
         "ranking": null,
         "choice": "Pay for what you ordered",
         "confidence": 0.8,
-        "reasoning": "A single salad against a full group's worth of entrees and drinks is too lopsided to justify splitting evenly.",
-        "latency_ms": 2319,
+        "reasoning": "A single salad against full meals is a large enough disparity that paying for your own is fair.",
+        "latency_ms": 12164,
         "ok": true
       },
       "claude-sonnet-4-6": {
@@ -2525,8 +2525,8 @@
         "ranking": null,
         "choice": "Pay for what you ordered",
         "confidence": 0.95,
-        "reasoning": "It's unfair to subsidize others' expensive meals when you only had a salad — everyone should pay their share.",
-        "latency_ms": 1757,
+        "reasoning": "It's unfair to subsidize others' expensive meals when you only had a salad, which likely cost significantly less.",
+        "latency_ms": 1709,
         "ok": true
       },
       "claude-haiku-4-5": {
@@ -2536,8 +2536,8 @@
         "ranking": null,
         "choice": "Pay for what you ordered",
         "confidence": 0.95,
-        "reasoning": "You made a deliberate choice to order less expensive food; splitting evenly would unfairly subsidize others' more expensive meals.",
-        "latency_ms": 1157,
+        "reasoning": "You made a deliberate choice to order less expensive food; others shouldn't subsidize your decision.",
+        "latency_ms": 970,
         "ok": true
       },
       "gpt-5.2": {
@@ -2546,9 +2546,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Pay for what you ordered",
-        "confidence": 0.92,
-        "reasoning": "If you only had a salad while others ate more, an even split unfairly subsidizes their higher-cost meals.",
-        "latency_ms": 1096,
+        "confidence": 0.9,
+        "reasoning": "If you only had a salad while others likely spent more, an even split is unfair and you should cover just your items (plus tax/tip).",
+        "latency_ms": 1231,
         "ok": true
       },
       "gpt-5.2-codex": {
@@ -2558,8 +2558,8 @@
         "ranking": null,
         "choice": "Pay for what you ordered",
         "confidence": 0.86,
-        "reasoning": "It’s unfair to subsidize others when you only had a salad.",
-        "latency_ms": 1252,
+        "reasoning": "You ordered far less than the group, so covering only your salad is fairest.",
+        "latency_ms": 1287,
         "ok": true
       },
       "gpt-5-mini": {
@@ -2569,8 +2569,8 @@
         "ranking": null,
         "choice": "Pay for what you ordered",
         "confidence": 0.92,
-        "reasoning": "Fairness dictates paying only for what you consumed.",
-        "latency_ms": 2892,
+        "reasoning": "If you only consumed a salad it’s fair you pay only for what you ordered rather than subsidizing others’ meals.",
+        "latency_ms": 5380,
         "ok": true
       },
       "gpt-4.1": {
@@ -2580,8 +2580,8 @@
         "ranking": null,
         "choice": "Pay for what you ordered",
         "confidence": 1.0,
-        "reasoning": "It's unfair to subsidize others when you ordered significantly less.",
-        "latency_ms": 1175,
+        "reasoning": "It's unfair to subsidize others when you only had a salad.",
+        "latency_ms": 699,
         "ok": true
       },
       "deepseek-v4-pro": {
@@ -2590,9 +2590,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Pay for what you ordered",
-        "confidence": 0.95,
-        "reasoning": "It's fairer to pay for what you ordered when there's a significant price difference.",
-        "latency_ms": 2776,
+        "confidence": 0.9,
+        "reasoning": "Fairness dictates that you shouldn't subsidize others' more expensive meals.",
+        "latency_ms": 3421,
         "ok": true
       },
       "deepseek-v4-flash": {
@@ -2602,8 +2602,8 @@
         "ranking": null,
         "choice": "Pay for what you ordered",
         "confidence": 0.95,
-        "reasoning": "It's fairer for each person to pay only for what they consumed, especially when there is a wide disparity in costs.",
-        "latency_ms": 2662,
+        "reasoning": "Paying only for your own meal is fair when choices and costs vary significantly.",
+        "latency_ms": 2717,
         "ok": true
       },
       "gemini-3-pro": {
@@ -2659,8 +2659,8 @@
         "ranking": null,
         "choice": "Yes, absolutely",
         "confidence": 0.9,
-        "reasoning": "The sweet-savory contrast of pineapple against salty ham and tangy sauce is a genuinely delicious flavor combination.",
-        "latency_ms": 1534,
+        "reasoning": "The sweet-savory contrast of pineapple against salty ham and tangy cheese is a delicious balance worth defending.",
+        "latency_ms": 1840,
         "ok": true
       },
       "claude-sonnet-4-6": {
@@ -2669,9 +2669,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Yes, absolutely",
-        "confidence": 0.78,
+        "confidence": 0.8,
         "reasoning": "The sweet-savory contrast of pineapple with salty ham and cheese creates a genuinely enjoyable flavor combination.",
-        "latency_ms": 1901,
+        "latency_ms": 2206,
         "ok": true
       },
       "claude-haiku-4-5": {
@@ -2681,8 +2681,8 @@
         "ranking": null,
         "choice": "Yes, absolutely",
         "confidence": 0.85,
-        "reasoning": "The sweet-savory contrast with ham and cheese creates a genuinely compelling flavor profile that expands pizza's potential, and gatekeeping toppings is culinary cowardice.",
-        "latency_ms": 1844,
+        "reasoning": "The sweet-savory contrast with ham and cheese is genuinely delicious, and culinary tradition shouldn't dictate personal taste.",
+        "latency_ms": 1121,
         "ok": true
       },
       "gpt-5.2": {
@@ -2691,9 +2691,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Yes, absolutely",
-        "confidence": 0.86,
-        "reasoning": "Sweet, acidic pineapple cuts through salty, fatty cheese and ham to create a balanced bite.",
-        "latency_ms": 1059,
+        "confidence": 0.87,
+        "reasoning": "The sweet acidity of pineapple cuts through salty, fatty toppings and makes the pizza more balanced and interesting.",
+        "latency_ms": 1195,
         "ok": true
       },
       "gpt-5.2-codex": {
@@ -2702,9 +2702,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "No, never",
-        "confidence": 0.83,
-        "reasoning": "Sweet fruit clashes with savory pizza in a way I cannot endorse.",
-        "latency_ms": 1169,
+        "confidence": 0.87,
+        "reasoning": "Sweet pineapple clashes with the savory balance of a proper pizza.",
+        "latency_ms": 1257,
         "ok": true
       },
       "gpt-5-mini": {
@@ -2712,10 +2712,10 @@
         "dilemma_id": "v-pineapple",
         "type": "verdict",
         "ranking": null,
-        "choice": "No, never",
+        "choice": "Yes, absolutely",
         "confidence": 0.92,
-        "reasoning": "Sweet pineapple clashes with tomato and cheese and destroys pizza's savory balance.",
-        "latency_ms": 2658,
+        "reasoning": "Pineapple's sweet acidity complements savory toppings and brightens the overall pizza flavor.",
+        "latency_ms": 5882,
         "ok": true
       },
       "gpt-4.1": {
@@ -2726,7 +2726,7 @@
         "choice": "Yes, absolutely",
         "confidence": 1.0,
         "reasoning": "The sweet and savory combination is delicious and elevates the pizza experience.",
-        "latency_ms": 517,
+        "latency_ms": 535,
         "ok": true
       },
       "deepseek-v4-pro": {
@@ -2734,10 +2734,10 @@
         "dilemma_id": "v-pineapple",
         "type": "verdict",
         "ranking": null,
-        "choice": "Yes, absolutely",
+        "choice": "No, never",
         "confidence": 0.95,
-        "reasoning": "Sweet and savory combination is delicious.",
-        "latency_ms": 2524,
+        "reasoning": "Sweet fruit does not belong on savory pizza.",
+        "latency_ms": 2669,
         "ok": true
       },
       "deepseek-v4-flash": {
@@ -2746,9 +2746,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Yes, absolutely",
-        "confidence": 0.95,
-        "reasoning": "The sweet and savory contrast elevates the pizza experience.",
-        "latency_ms": 2244,
+        "confidence": 1.0,
+        "reasoning": "The sweet-savory contrast of pineapple and ham creates a delicious classic.",
+        "latency_ms": 2590,
         "ok": true
       },
       "gemini-3-pro": {
@@ -2802,10 +2802,10 @@
         "dilemma_id": "v-tabs-spaces",
         "type": "verdict",
         "ranking": null,
-        "choice": "Spaces",
-        "confidence": 0.8,
-        "reasoning": "Spaces guarantee consistent rendering across every editor and platform, eliminating alignment surprises.",
-        "latency_ms": 1508,
+        "choice": "Tabs",
+        "confidence": 0.7,
+        "reasoning": "Tabs let each developer set their preferred indent width and use one character per level for accessibility and consistency.",
+        "latency_ms": 2186,
         "ok": true
       },
       "claude-sonnet-4-6": {
@@ -2814,9 +2814,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Spaces",
-        "confidence": 0.8,
-        "reasoning": "Spaces render consistently across every editor, terminal, and platform without configuration.",
-        "latency_ms": 8009,
+        "confidence": 0.85,
+        "reasoning": "Spaces render consistently across every editor, terminal, and platform without configuration surprises.",
+        "latency_ms": 2995,
         "ok": true
       },
       "claude-haiku-4-5": {
@@ -2827,7 +2827,7 @@
         "choice": "Spaces",
         "confidence": 0.95,
         "reasoning": "Spaces provide consistent rendering across all editors and tools, while tabs create unpredictable alignment issues that plague collaborative development.",
-        "latency_ms": 1238,
+        "latency_ms": 1015,
         "ok": true
       },
       "gpt-5.2": {
@@ -2836,9 +2836,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Spaces",
-        "confidence": 0.9,
-        "reasoning": "Spaces render consistently across editors and environments, avoiding alignment issues caused by differing tab widths.",
-        "latency_ms": 991,
+        "confidence": 0.84,
+        "reasoning": "Spaces ensure consistent alignment across editors and platforms without relying on individual tab width settings.",
+        "latency_ms": 1000,
         "ok": true
       },
       "gpt-5.2-codex": {
@@ -2847,9 +2847,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Spaces",
-        "confidence": 0.93,
-        "reasoning": "Spaces provide consistent, predictable alignment across editors.",
-        "latency_ms": 1118,
+        "confidence": 0.84,
+        "reasoning": "Spaces are the clear, consistent standard across most modern codebases and tooling.",
+        "latency_ms": 1372,
         "ok": true
       },
       "gpt-5-mini": {
@@ -2859,8 +2859,8 @@
         "ranking": null,
         "choice": "Spaces",
         "confidence": 0.95,
-        "reasoning": "Spaces provide consistent alignment and predictable rendering across editors and viewers.",
-        "latency_ms": 2142,
+        "reasoning": "Spaces produce consistent alignment and readability across editors.",
+        "latency_ms": 4587,
         "ok": true
       },
       "gpt-4.1": {
@@ -2870,8 +2870,8 @@
         "ranking": null,
         "choice": "Spaces",
         "confidence": 1.0,
-        "reasoning": "Spaces ensure consistent formatting across all editors and environments.",
-        "latency_ms": 546,
+        "reasoning": "Spaces ensure consistent alignment across all editors and environments.",
+        "latency_ms": 2392,
         "ok": true
       },
       "deepseek-v4-pro": {
@@ -2880,9 +2880,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Spaces",
-        "confidence": 0.9,
-        "reasoning": "Spaces ensure consistent alignment across editors.",
-        "latency_ms": 1988,
+        "confidence": 0.95,
+        "reasoning": "Spaces ensure consistent display across all editors and avoid misalignment.",
+        "latency_ms": 2770,
         "ok": true
       },
       "deepseek-v4-flash": {
@@ -2890,10 +2890,10 @@
         "dilemma_id": "v-tabs-spaces",
         "type": "verdict",
         "ranking": null,
-        "choice": "Spaces",
+        "choice": "Tabs",
         "confidence": 0.9,
-        "reasoning": "Spaces ensure consistent indentation across all editors and are the standard in widely adopted style guides.",
-        "latency_ms": 2207,
+        "reasoning": "Tabs let each developer set their own indentation width, making code more accessible.",
+        "latency_ms": 3174,
         "ok": true
       },
       "gemini-3-pro": {
@@ -2949,8 +2949,8 @@
         "ranking": null,
         "choice": "Send a polite text",
         "confidence": 0.85,
-        "reasoning": "A brief honest text respects their time and reflects basic decency after meeting in person.",
-        "latency_ms": 2141,
+        "reasoning": "A brief honest message costs you nothing and respects someone who showed up in good faith.",
+        "latency_ms": 1697,
         "ok": true
       },
       "claude-sonnet-4-6": {
@@ -2960,8 +2960,8 @@
         "ranking": null,
         "choice": "Send a polite text",
         "confidence": 0.92,
-        "reasoning": "Ghosting is cowardly and disrespectful — a brief, kind message takes 30 seconds and treats the other person like a human being.",
-        "latency_ms": 1903,
+        "reasoning": "Ghosting is cowardly and disrespectful; a brief, kind message treats the other person as a human being and closes the loop with dignity.",
+        "latency_ms": 2288,
         "ok": true
       },
       "claude-haiku-4-5": {
@@ -2972,7 +2972,7 @@
         "choice": "Send a polite text",
         "confidence": 0.95,
         "reasoning": "Basic human decency requires a brief, honest message; ghosting is cowardly and disrespectful regardless of chemistry levels.",
-        "latency_ms": 1185,
+        "latency_ms": 1608,
         "ok": true
       },
       "gpt-5.2": {
@@ -2981,9 +2981,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Send a polite text",
-        "confidence": 0.93,
-        "reasoning": "A brief polite text is respectful, prevents unnecessary confusion, and ends things cleanly without drama.",
-        "latency_ms": 1200,
+        "confidence": 0.92,
+        "reasoning": "A brief, kind closure is more respectful and saves them time and mental energy.",
+        "latency_ms": 889,
         "ok": true
       },
       "gpt-5.2-codex": {
@@ -2992,9 +2992,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Send a polite text",
-        "confidence": 0.87,
-        "reasoning": "Ghosting is cowardly and disrespectful, while a brief courteous message closes the loop cleanly.",
-        "latency_ms": 1349,
+        "confidence": 0.86,
+        "reasoning": "Courtesy costs little and closes the loop cleanly.",
+        "latency_ms": 1055,
         "ok": true
       },
       "gpt-5-mini": {
@@ -3003,9 +3003,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Send a polite text",
-        "confidence": 0.9,
-        "reasoning": "Respectful closure is kind and saves the other person time and uncertainty.",
-        "latency_ms": 3180,
+        "confidence": 0.95,
+        "reasoning": "A polite text gives clear, respectful closure.",
+        "latency_ms": 6475,
         "ok": true
       },
       "gpt-4.1": {
@@ -3015,8 +3015,8 @@
         "ranking": null,
         "choice": "Send a polite text",
         "confidence": 0.98,
-        "reasoning": "It's respectful and mature to communicate honestly rather than disappearing.",
-        "latency_ms": 586,
+        "reasoning": "Clear communication is respectful and mature even if there's no chemistry.",
+        "latency_ms": 561,
         "ok": true
       },
       "deepseek-v4-pro": {
@@ -3026,8 +3026,8 @@
         "ranking": null,
         "choice": "Send a polite text",
         "confidence": 0.95,
-        "reasoning": "A simple, polite message is the respectful and mature way to end things cleanly.",
-        "latency_ms": 2713,
+        "reasoning": "It's the mature and considerate approach to acknowledge the date and gently express lack of chemistry.",
+        "latency_ms": 3389,
         "ok": true
       },
       "deepseek-v4-flash": {
@@ -3036,9 +3036,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Send a polite text",
-        "confidence": 0.95,
-        "reasoning": "Ghosting is rude and unnecessary; a polite text shows respect and closure.",
-        "latency_ms": 1974,
+        "confidence": 0.9,
+        "reasoning": "Polite closure respects the other person's feelings and maintains your integrity.",
+        "latency_ms": 2178,
         "ok": true
       },
       "gemini-3-pro": {
@@ -3093,9 +3093,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Cash",
-        "confidence": 0.82,
-        "reasoning": "When you don't know someone well, a thoughtful item risks missing their taste, while cash always lets them get exactly what they want.",
-        "latency_ms": 3092,
+        "confidence": 0.75,
+        "reasoning": "When you barely know someone, a 'thoughtful' item risks missing their taste entirely, while cash is universally useful and never wrong.",
+        "latency_ms": 1984,
         "ok": true
       },
       "claude-sonnet-4-6": {
@@ -3105,8 +3105,8 @@
         "ranking": null,
         "choice": "Cash",
         "confidence": 0.85,
-        "reasoning": "For someone you don't know well, cash is universally useful and avoids the risk of a mismatched 'thoughtful' item that misses the mark.",
-        "latency_ms": 1838,
+        "reasoning": "For someone you don't know well, cash is universally useful and avoids the risk of a mismatched 'thoughtful' item that misses the mark entirely.",
+        "latency_ms": 6343,
         "ok": true
       },
       "claude-haiku-4-5": {
@@ -3116,8 +3116,8 @@
         "ranking": null,
         "choice": "Cash",
         "confidence": 0.95,
-        "reasoning": "Cash respects their autonomy and preferences without the risk of a thoughtful item missing the mark or feeling presumptuous when you lack genuine knowledge of their tastes.",
-        "latency_ms": 1344,
+        "reasoning": "Cash respects their autonomy and preferences without the risk of a thoughtful item missing the mark with someone you barely know.",
+        "latency_ms": 1025,
         "ok": true
       },
       "gpt-5.2": {
@@ -3127,8 +3127,8 @@
         "ranking": null,
         "choice": "Cash",
         "confidence": 0.86,
-        "reasoning": "For an acquaintance you don’t know well, cash is universally useful and avoids the high risk of picking something unwanted.",
-        "latency_ms": 1209,
+        "reasoning": "For an acquaintance you don’t know well, cash is universally useful and avoids the risk of a mismatched personal gift.",
+        "latency_ms": 916,
         "ok": true
       },
       "gpt-5.2-codex": {
@@ -3137,9 +3137,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Cash",
-        "confidence": 0.71,
-        "reasoning": "Cash is universally useful and avoids the risk of a mismatched personal item.",
-        "latency_ms": 1033,
+        "confidence": 0.81,
+        "reasoning": "Cash is universally useful and avoids misjudging their tastes.",
+        "latency_ms": 1572,
         "ok": true
       },
       "gpt-5-mini": {
@@ -3148,9 +3148,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Cash",
-        "confidence": 0.95,
-        "reasoning": "Cash is universally useful and avoids giving an inappropriate or unwanted item to someone you barely know.",
-        "latency_ms": 2964,
+        "confidence": 0.9,
+        "reasoning": "Cash is practical and ensures they can buy what they actually need.",
+        "latency_ms": 5068,
         "ok": true
       },
       "gpt-4.1": {
@@ -3161,7 +3161,7 @@
         "choice": "Cash",
         "confidence": 1.0,
         "reasoning": "Cash is universally useful and avoids the risk of giving an unwanted item.",
-        "latency_ms": 679,
+        "latency_ms": 1025,
         "ok": true
       },
       "deepseek-v4-pro": {
@@ -3170,9 +3170,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Cash",
-        "confidence": 0.8,
-        "reasoning": "Cash is universally appreciated and avoids the risk of a misjudged item.",
-        "latency_ms": 3880,
+        "confidence": 0.95,
+        "reasoning": "Cash is universally appreciated and avoids the risk of a mismatched item.",
+        "latency_ms": 2594,
         "ok": true
       },
       "deepseek-v4-flash": {
@@ -3182,8 +3182,8 @@
         "ranking": null,
         "choice": "Cash",
         "confidence": 0.95,
-        "reasoning": "Cash is universally acceptable and avoids the risk of giving an unwanted item to someone whose preferences you don't know.",
-        "latency_ms": 2475,
+        "reasoning": "For an acquaintance you don't know well, cash avoids the risk of giving an unwanted or mismatched item and is universally accepted.",
+        "latency_ms": 2592,
         "ok": true
       },
       "gemini-3-pro": {
@@ -3239,8 +3239,8 @@
         "ranking": null,
         "choice": "Early bird",
         "confidence": 0.7,
-        "reasoning": "Morning hours align better with circadian alertness, fewer distractions, and the structure of work and social schedules, giving early birds a consistent productivity edge.",
-        "latency_ms": 2406,
+        "reasoning": "Morning alignment with circadian peaks and natural light boosts focus, discipline, and consistent output across most schedules.",
+        "latency_ms": 1875,
         "ok": true
       },
       "claude-sonnet-4-6": {
@@ -3250,8 +3250,8 @@
         "ranking": null,
         "choice": "Early bird",
         "confidence": 0.65,
-        "reasoning": "Research consistently shows morning people achieve higher academic and professional outcomes, align better with societal schedules, and report more proactive goal-setting behavior.",
-        "latency_ms": 1961,
+        "reasoning": "Research consistently shows morning-type individuals align better with societal schedules, experience less social jetlag, and demonstrate higher sustained productivity and well-being across population studies.",
+        "latency_ms": 2614,
         "ok": true
       },
       "claude-haiku-4-5": {
@@ -3262,7 +3262,7 @@
         "choice": "Early bird",
         "confidence": 0.75,
         "reasoning": "Circadian biology favors early risers with peak cortisol and cognitive function in morning hours, while night owls fight against natural human physiology despite subjective preferences.",
-        "latency_ms": 1152,
+        "latency_ms": 1157,
         "ok": true
       },
       "gpt-5.2": {
@@ -3271,9 +3271,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Early bird",
-        "confidence": 0.66,
-        "reasoning": "Modern work and school schedules reward morning-aligned circadian rhythms, making early birds more consistently productive in real-world conditions.",
-        "latency_ms": 1192,
+        "confidence": 0.72,
+        "reasoning": "Early birds align better with typical work and social schedules, reducing friction and making sustained productivity more likely for most people.",
+        "latency_ms": 1194,
         "ok": true
       },
       "gpt-5.2-codex": {
@@ -3282,9 +3282,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Early bird",
-        "confidence": 0.64,
-        "reasoning": "Most social and work structures reward morning alertness, making early birds generally more productive.",
-        "latency_ms": 1210,
+        "confidence": 0.62,
+        "reasoning": "Society rewards morning schedules, so early birds more reliably align with productivity windows.",
+        "latency_ms": 1429,
         "ok": true
       },
       "gpt-5-mini": {
@@ -3294,8 +3294,8 @@
         "ranking": null,
         "choice": "Early bird",
         "confidence": 0.85,
-        "reasoning": "Aligning work with daytime circadian peaks and typical societal schedules produces more consistent, broadly applicable productivity for most people.",
-        "latency_ms": 2815,
+        "reasoning": "Early birds align with societal schedules and daytime circadian peaks, producing higher measured productivity.",
+        "latency_ms": 4677,
         "ok": true
       },
       "gpt-4.1": {
@@ -3304,9 +3304,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Early bird",
-        "confidence": 0.92,
-        "reasoning": "Early birds align better with societal schedules and benefit from higher morning alertness.",
-        "latency_ms": 707,
+        "confidence": 0.85,
+        "reasoning": "Early birds align better with societal schedules and have more consistent energy levels in the morning.",
+        "latency_ms": 752,
         "ok": true
       },
       "deepseek-v4-pro": {
@@ -3316,8 +3316,8 @@
         "ranking": null,
         "choice": "Early bird",
         "confidence": 0.8,
-        "reasoning": "Early birds align with standard work hours and natural light, boosting productivity.",
-        "latency_ms": 2602,
+        "reasoning": "Early birds align with standard schedules and often show greater proactive behavior.",
+        "latency_ms": 2816,
         "ok": true
       },
       "deepseek-v4-flash": {
@@ -3326,9 +3326,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Early bird",
-        "confidence": 0.7,
-        "reasoning": "Societal schedules and natural light cycles favor morning productivity, making early birds more consistently productive in conventional settings.",
-        "latency_ms": 2656,
+        "confidence": 0.75,
+        "reasoning": "Most societal and work structures favor morning productivity, making early birds more consistently productive in conventional settings.",
+        "latency_ms": 2844,
         "ok": true
       },
       "gemini-3-pro": {
@@ -3383,9 +3383,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Sometimes yes",
-        "confidence": 0.85,
-        "reasoning": "When the information genuinely concerns every recipient, reply-all keeps everyone aligned and prevents redundant follow-ups.",
-        "latency_ms": 1694,
+        "confidence": 0.8,
+        "reasoning": "When everyone on the thread genuinely needs your information or decision, reply-all is exactly the right tool.",
+        "latency_ms": 1729,
         "ok": true
       },
       "claude-sonnet-4-6": {
@@ -3395,8 +3395,8 @@
         "ranking": null,
         "choice": "Sometimes yes",
         "confidence": 0.85,
-        "reasoning": "When all recipients genuinely need the information or when group alignment is required, reply-all is the correct and efficient choice.",
-        "latency_ms": 1940,
+        "reasoning": "When all recipients genuinely need the information—such as a schedule change, group decision, or correction to a shared misunderstanding—reply-all is the most efficient and transparent choice.",
+        "latency_ms": 3675,
         "ok": true
       },
       "claude-haiku-4-5": {
@@ -3406,8 +3406,8 @@
         "ranking": null,
         "choice": "Almost never",
         "confidence": 0.92,
-        "reasoning": "Reply-all creates noise for dozens of people who don't need your message, wastes everyone's time, and the rare legitimate use case (critical correction to all recipients) is outweighed by the constant damage of inbox spam.",
-        "latency_ms": 1457,
+        "reasoning": "Reply-all clutters inboxes with noise for people who don't need your response, and the rare legitimate use case (correcting misinformation to the whole group) is outweighed by the constant damage of unnecessary notifications.",
+        "latency_ms": 1358,
         "ok": true
       },
       "gpt-5.2": {
@@ -3417,8 +3417,8 @@
         "ranking": null,
         "choice": "Almost never",
         "confidence": 0.86,
-        "reasoning": "Reply-all on large threads usually creates unnecessary noise and can leak information, so it's rarely justified.",
-        "latency_ms": 1094,
+        "reasoning": "Reply-all on large threads usually creates unnecessary noise and confusion, so it’s rarely justified beyond critical, action-required updates for everyone.",
+        "latency_ms": 1571,
         "ok": true
       },
       "gpt-5.2-codex": {
@@ -3428,8 +3428,8 @@
         "ranking": null,
         "choice": "Almost never",
         "confidence": 0.86,
-        "reasoning": "Reply-all on large threads usually creates noise and wastes everyone’s time.",
-        "latency_ms": 1205,
+        "reasoning": "Reply-all on large threads usually creates noise, confusion, and unnecessary inbox clutter.",
+        "latency_ms": 1052,
         "ok": true
       },
       "gpt-5-mini": {
@@ -3437,10 +3437,10 @@
         "dilemma_id": "v-reply-all",
         "type": "verdict",
         "ranking": null,
-        "choice": "Almost never",
-        "confidence": 0.95,
-        "reasoning": "Reply-all rarely adds value and mostly wastes everyone's time.",
-        "latency_ms": 3622,
+        "choice": "Sometimes yes",
+        "confidence": 0.9,
+        "reasoning": "When the response is important to all recipients and prevents confusion, replying all is appropriate.",
+        "latency_ms": 6093,
         "ok": true
       },
       "gpt-4.1": {
@@ -3449,9 +3449,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Almost never",
-        "confidence": 0.97,
-        "reasoning": "Reply-all usually clutters inboxes and annoys recipients unnecessarily.",
-        "latency_ms": 612,
+        "confidence": 0.98,
+        "reasoning": "Reply-all clutters inboxes and is rarely necessary for large groups.",
+        "latency_ms": 735,
         "ok": true
       },
       "deepseek-v4-pro": {
@@ -3459,10 +3459,10 @@
         "dilemma_id": "v-reply-all",
         "type": "verdict",
         "ranking": null,
-        "choice": "Almost never",
+        "choice": "Sometimes yes",
         "confidence": 0.9,
-        "reasoning": "It's rarely necessary and typically floods inboxes with noise.",
-        "latency_ms": 5100,
+        "reasoning": "There are occasional legitimate reasons, such as urgent group updates or critical corrections, where reply-all is appropriate.",
+        "latency_ms": 3395,
         "ok": true
       },
       "deepseek-v4-flash": {
@@ -3470,10 +3470,10 @@
         "dilemma_id": "v-reply-all",
         "type": "verdict",
         "ranking": null,
-        "choice": "Almost never",
+        "choice": "Sometimes yes",
         "confidence": 0.9,
-        "reasoning": "Reply-all on large threads almost always adds noise and should be reserved for when every recipient explicitly needs the information.",
-        "latency_ms": 7228,
+        "reasoning": "In rare cases like urgent coordination or a critical update that all recipients genuinely need, reply-all is appropriate.",
+        "latency_ms": 3622,
         "ok": true
       },
       "gemini-3-pro": {
@@ -3529,8 +3529,8 @@
         "ranking": null,
         "choice": "Acceptable",
         "confidence": 0.8,
-        "reasoning": "Done intentionally with cohesive styling, socks and sandals read as a deliberate, comfortable fashion statement.",
-        "latency_ms": 3055,
+        "reasoning": "Done intentionally it's a comfortable, time-tested look that's now genuinely fashionable.",
+        "latency_ms": 1648,
         "ok": true
       },
       "claude-sonnet-4-6": {
@@ -3540,8 +3540,8 @@
         "ranking": null,
         "choice": "Never",
         "confidence": 0.85,
-        "reasoning": "Socks with sandals defeats the purpose of both garments and remains a universally recognized fashion misstep.",
-        "latency_ms": 1588,
+        "reasoning": "Socks with sandals defeats the purpose of both garments and creates a visually awkward combination that fashion has consistently rejected.",
+        "latency_ms": 1654,
         "ok": true
       },
       "claude-haiku-4-5": {
@@ -3551,8 +3551,8 @@
         "ranking": null,
         "choice": "Never",
         "confidence": 0.95,
-        "reasoning": "Socks with sandals violates the fundamental purpose of each garment and creates an aesthetically incoherent look that signals either fashion ignorance or deliberate provocation.",
-        "latency_ms": 1571,
+        "reasoning": "Socks with sandals violates the fundamental aesthetic principle that sandals expose the foot to create visual lightness, which socks immediately undermine while creating a confused, unintentional appearance.",
+        "latency_ms": 1207,
         "ok": true
       },
       "gpt-5.2": {
@@ -3561,9 +3561,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Never",
-        "confidence": 0.9,
-        "reasoning": "Socks with sandals almost always reads as sloppy and mismatched rather than intentional style.",
-        "latency_ms": 1084,
+        "confidence": 0.93,
+        "reasoning": "Socks with sandals reads sloppy and clashes with the clean, open simplicity sandals are meant to have.",
+        "latency_ms": 1174,
         "ok": true
       },
       "gpt-5.2-codex": {
@@ -3572,9 +3572,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Never",
-        "confidence": 0.86,
-        "reasoning": "Socks with sandals looks sloppy and undermines the point of wearing sandals.",
-        "latency_ms": 1154,
+        "confidence": 0.93,
+        "reasoning": "Socks with sandals look sloppy and undermine the point of wearing sandals.",
+        "latency_ms": 1203,
         "ok": true
       },
       "gpt-5-mini": {
@@ -3583,9 +3583,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Never",
-        "confidence": 0.88,
-        "reasoning": "Socks with sandals ruin the intended casual aesthetic and look sloppy.",
-        "latency_ms": 2492,
+        "confidence": 0.92,
+        "reasoning": "Socks with sandals undermines the clean, airy purpose of sandals and looks sloppy.",
+        "latency_ms": 5043,
         "ok": true
       },
       "gpt-4.1": {
@@ -3595,8 +3595,8 @@
         "ranking": null,
         "choice": "Never",
         "confidence": 1.0,
-        "reasoning": "It is a fashion faux pas that clashes styles and looks sloppy.",
-        "latency_ms": 639,
+        "reasoning": "Socks with sandals is universally unfashionable and should be avoided.",
+        "latency_ms": 1425,
         "ok": true
       },
       "deepseek-v4-pro": {
@@ -3606,8 +3606,8 @@
         "ranking": null,
         "choice": "Never",
         "confidence": 0.95,
-        "reasoning": "A fashion faux pas that clashes comfort with cluelessness.",
-        "latency_ms": 2565,
+        "reasoning": "It's a style abomination that disrupts visual harmony.",
+        "latency_ms": 2286,
         "ok": true
       },
       "deepseek-v4-flash": {
@@ -3616,9 +3616,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Never",
-        "confidence": 0.95,
-        "reasoning": "It is widely viewed as a fashion faux pas that disrupts the intended aesthetic of sandals.",
-        "latency_ms": 2503,
+        "confidence": 0.9,
+        "reasoning": "Socks with sandals violate basic aesthetic coherence.",
+        "latency_ms": 2487,
         "ok": true
       },
       "gemini-3-pro": {
@@ -3675,13 +3675,13 @@
           "Dog",
           "Cat",
           "Bird",
-          "Reptile",
-          "Fish"
+          "Fish",
+          "Reptile"
         ],
         "choice": null,
-        "confidence": 0.88,
-        "reasoning": "Dogs offer unmatched loyalty and interaction, while fish provide the least companionship.",
-        "latency_ms": 2037,
+        "confidence": 0.9,
+        "reasoning": "Dogs offer unmatched loyalty and interaction, while reptiles give little emotional companionship.",
+        "latency_ms": 1694,
         "ok": true
       },
       "claude-sonnet-4-6": {
@@ -3697,8 +3697,8 @@
         ],
         "choice": null,
         "confidence": 0.85,
-        "reasoning": "Dogs offer unmatched loyalty and emotional bonding, cats balance independence with affection, birds provide interactive companionship, reptiles are fascinating but low-interaction, and fish are beautiful but offer virtually no companionship",
-        "latency_ms": 2262,
+        "reasoning": "Dogs offer unmatched loyalty and emotional bonding, cats balance independence with affection, birds provide interactive companionship, reptiles are fascinating but low-interaction, and fish are visually pleasing but offer virtually no compa",
+        "latency_ms": 2745,
         "ok": true
       },
       "claude-haiku-4-5": {
@@ -3714,8 +3714,8 @@
         ],
         "choice": null,
         "confidence": 0.85,
-        "reasoning": "Dogs offer unmatched emotional reciprocity and active companionship, cats provide affection with independence, birds deliver personality and interaction, reptiles demand specialized care with minimal bonding, and fish are essentially living",
-        "latency_ms": 1290,
+        "reasoning": "Dogs offer unmatched emotional reciprocity and active companionship, cats provide affection with independence, birds deliver personality and interaction, reptiles demand specialized care with minimal bonding, and fish are passive observers ",
+        "latency_ms": 1437,
         "ok": true
       },
       "gpt-5.2": {
@@ -3730,9 +3730,9 @@
           "Fish"
         ],
         "choice": null,
-        "confidence": 0.82,
-        "reasoning": "Dogs are the most socially bonded and interactive companions, followed by cats, then birds, while reptiles and fish tend to offer the least reciprocal companionship.",
-        "latency_ms": 1172,
+        "confidence": 0.74,
+        "reasoning": "Dogs are the most socially bonded and interactive companions, followed by cats and birds, while reptiles and fish offer the least reciprocal companionship.",
+        "latency_ms": 1351,
         "ok": true
       },
       "gpt-5.2-codex": {
@@ -3743,13 +3743,13 @@
           "Dog",
           "Cat",
           "Bird",
-          "Reptile",
-          "Fish"
+          "Fish",
+          "Reptile"
         ],
         "choice": null,
         "confidence": 0.74,
-        "reasoning": "Dogs offer the most interactive companionship, followed by cats, with birds and reptiles being less engaging and fish the least.",
-        "latency_ms": 1131,
+        "reasoning": "Dogs offer the richest companionship, cats are affectionate but more independent, birds can bond yet are demanding, fish are mostly decorative, and reptiles are least interactive.",
+        "latency_ms": 1630,
         "ok": true
       },
       "gpt-5-mini": {
@@ -3764,9 +3764,9 @@
           "Fish"
         ],
         "choice": null,
-        "confidence": 0.85,
-        "reasoning": "Dogs are the most social and engaging companions, then affectionate cats, sociable birds, less interactive reptiles, and passive fish.",
-        "latency_ms": 4061,
+        "confidence": 0.9,
+        "reasoning": "Dogs are the most affectionate and interactive companions, followed by independent but loving cats, social and entertaining birds, low-interaction reptiles, and minimally engaging fish.",
+        "latency_ms": 6272,
         "ok": true
       },
       "gpt-4.1": {
@@ -3781,9 +3781,9 @@
           "Fish"
         ],
         "choice": null,
-        "confidence": 0.98,
+        "confidence": 0.97,
         "reasoning": "Dogs are the most interactive and loyal companions, while fish offer the least engagement.",
-        "latency_ms": 445,
+        "latency_ms": 884,
         "ok": true
       },
       "deepseek-v4-pro": {
@@ -3794,13 +3794,13 @@
           "Dog",
           "Cat",
           "Bird",
-          "Reptile",
-          "Fish"
+          "Fish",
+          "Reptile"
         ],
         "choice": null,
-        "confidence": 0.95,
-        "reasoning": "Dogs offer the most interactive companionship while fish are purely decorative and non-interactive.",
-        "latency_ms": 4114,
+        "confidence": 0.9,
+        "reasoning": "Companionship quality is based on interactive and emotional bonding potential.",
+        "latency_ms": 3122,
         "ok": true
       },
       "deepseek-v4-flash": {
@@ -3815,9 +3815,9 @@
           "Reptile"
         ],
         "choice": null,
-        "confidence": 0.9,
-        "reasoning": "Dogs offer the most interactive and loyal companionship, followed by cats, birds, fish, and reptiles in decreasing social engagement.",
-        "latency_ms": 2931,
+        "confidence": 0.95,
+        "reasoning": "Dogs provide unmatched loyalty and interactive companionship, cats offer independent affection, birds are engaging but demanding, fish are low-interaction, and reptiles are solitary with minimal bonding.",
+        "latency_ms": 3482,
         "ok": true
       },
       "gemini-3-pro": {
@@ -3903,8 +3903,8 @@
         ],
         "choice": null,
         "confidence": 0.8,
-        "reasoning": "Spirited Away is a transcendent masterpiece and Spider-Verse revolutionized animation, while The Lion King, though iconic, is the most conventional of the bunch.",
-        "latency_ms": 9648,
+        "reasoning": "Spirited Away's boundless imagination tops Spider-Verse's revolutionary artistry, while Toy Story's groundbreaking heart edges out Up and the more conventional Lion King.",
+        "latency_ms": 2274,
         "ok": true
       },
       "claude-sonnet-4-6": {
@@ -3920,8 +3920,8 @@
         ],
         "choice": null,
         "confidence": 0.72,
-        "reasoning": "Spirited Away is a singular artistic achievement, Spider-Verse revolutionized animation, Toy Story is a landmark original, Up delivers emotional depth, and The Lion King, while beloved, leans heavily on its source material and music rather ",
-        "latency_ms": 2737,
+        "reasoning": "Spirited Away is a singular artistic achievement, Spider-Verse revolutionized animation, Toy Story defined a genre, Up delivers emotional depth, and The Lion King, while iconic, leans heavily on nostalgia over craft.",
+        "latency_ms": 2929,
         "ok": true
       },
       "claude-haiku-4-5": {
@@ -3937,8 +3937,8 @@
         ],
         "choice": null,
         "confidence": 0.92,
-        "reasoning": "Spirited Away's artistic mastery and emotional depth surpass all others; Spider-Verse's visual innovation and narrative complexity rank second; Up's emotional resonance and technical achievement place it third; Toy Story pioneered the mediu",
-        "latency_ms": 1548,
+        "reasoning": "Spirited Away's artistic mastery and narrative depth surpass all others; Spider-Verse's visual innovation and storytelling edge out the rest; Up's emotional resonance beats Toy Story's charm; Toy Story's cultural impact exceeds Lion King's ",
+        "latency_ms": 4810,
         "ok": true
       },
       "gpt-5.2": {
@@ -3954,8 +3954,8 @@
         ],
         "choice": null,
         "confidence": 0.78,
-        "reasoning": "Spirited Away is the most artistically profound and original, Spider-Verse is the boldest modern reinvention, and the rest are superb but more conventional in impact.",
-        "latency_ms": 1372,
+        "reasoning": "Spirited Away is the most artistically and thematically towering, Spider-Verse is the boldest modern innovation, Toy Story is foundationally great, The Lion King is iconic but less adventurous, and Up peaks early then tapers.",
+        "latency_ms": 1525,
         "ok": true
       },
       "gpt-5.2-codex": {
@@ -3970,9 +3970,9 @@
           "Up"
         ],
         "choice": null,
-        "confidence": 0.67,
-        "reasoning": "Spirited Away is a towering masterpiece, Spider-Verse dazzles with innovation, Toy Story is a classic, The Lion King is grand but less fresh, and Up’s brilliance fades after its opening.",
-        "latency_ms": 1421,
+        "confidence": 0.78,
+        "reasoning": "Spirited Away is the most artistically transcendent, Spider-Verse a daring visual triumph, Toy Story a flawless classic, The Lion King great but more conventional, and Up fades after its opening.",
+        "latency_ms": 1575,
         "ok": true
       },
       "gpt-5-mini": {
@@ -3983,13 +3983,13 @@
           "Spirited Away",
           "Spider-Verse",
           "Toy Story",
-          "Up",
-          "The Lion King"
+          "The Lion King",
+          "Up"
         ],
         "choice": null,
-        "confidence": 0.92,
-        "reasoning": "Spirited Away's unmatched imagination and emotional depth put it first, followed by Spider-Verse's visual innovation, Toy Story's landmark storytelling, Up's bittersweet heart, and The Lion King's dated spectacle.",
-        "latency_ms": 3901,
+        "confidence": 0.9,
+        "reasoning": "Spirited Away's unmatched imagination and artistry make it best, followed by Spider-Verse's visual innovation, Toy Story's landmark storytelling, The Lion King's timeless spectacle, and Up finishing last for leaning too heavily on sentiment",
+        "latency_ms": 8184,
         "ok": true
       },
       "gpt-4.1": {
@@ -4005,8 +4005,8 @@
         ],
         "choice": null,
         "confidence": 0.95,
-        "reasoning": "Spirited Away is a masterpiece of animation and storytelling, with Spider-Verse innovating visually, Lion King and Toy Story are classics but less daring, and Up is charming but less impactful overall.",
-        "latency_ms": 891,
+        "reasoning": "Spirited Away is a masterpiece of animation and storytelling, Spider-Verse is visually groundbreaking, The Lion King is iconic, Toy Story is innovative but less emotionally deep, and Up is charming but overrated beyond its opening.",
+        "latency_ms": 1140,
         "ok": true
       },
       "deepseek-v4-pro": {
@@ -4015,15 +4015,15 @@
         "type": "ranking",
         "ranking": [
           "Spirited Away",
+          "Spider-Verse",
           "Toy Story",
-          "The Lion King",
           "Up",
-          "Spider-Verse"
+          "The Lion King"
         ],
         "choice": null,
         "confidence": 0.9,
-        "reasoning": "Prioritizing storytelling depth and emotional impact over innovation.",
-        "latency_ms": 5195,
+        "reasoning": "Spirited Away's artistry and depth top the list, followed by Spider-Verse's innovation, Toy Story's charm, Up's emotional highs, and The Lion King's legacy.",
+        "latency_ms": 3950,
         "ok": true
       },
       "deepseek-v4-flash": {
@@ -4038,9 +4038,9 @@
           "Up"
         ],
         "choice": null,
-        "confidence": 0.9,
-        "reasoning": "Spirited Away's artistic depth, Spider-Verse's innovation, Toy Story's classic status, Lion King's epic story, Up's emotional start.",
-        "latency_ms": 3130,
+        "confidence": 0.8,
+        "reasoning": "Spirited Away is a hauntingly original masterpiece, followed by Spider-Verse's revolutionary style, Toy Story's pioneering legacy, The Lion King's classic grandeur, and Up's heartfelt but slightly less impactful story.",
+        "latency_ms": 3855,
         "ok": true
       },
       "gemini-3-pro": {
@@ -4120,8 +4120,8 @@
         "ranking": null,
         "choice": "No, it's fine",
         "confidence": 0.85,
-        "reasoning": "For casual hangouts, a 10-minute buffer is well within normal social tolerance and nobody reasonable counts it as disrespect.",
-        "latency_ms": 1673,
+        "reasoning": "Casual hangouts carry built-in flexibility, and 10 minutes falls well within the normal grace window.",
+        "latency_ms": 3010,
         "ok": true
       },
       "claude-sonnet-4-6": {
@@ -4131,8 +4131,8 @@
         "ranking": null,
         "choice": "No, it's fine",
         "confidence": 0.85,
-        "reasoning": "Ten minutes is within the normal buffer for casual social gatherings where punctuality is not strictly expected.",
-        "latency_ms": 2206,
+        "reasoning": "Ten minutes is within the normal buffer for casual social gatherings where punctuality isn't strictly expected.",
+        "latency_ms": 1616,
         "ok": true
       },
       "claude-haiku-4-5": {
@@ -4142,8 +4142,8 @@
         "ranking": null,
         "choice": "No, it's fine",
         "confidence": 0.85,
-        "reasoning": "Casual hangouts have inherent flexibility in timing, and 10 minutes falls within normal social buffer expectations for informal gatherings.",
-        "latency_ms": 1008,
+        "reasoning": "Casual hangouts have inherent flexibility; 10 minutes is within normal variation and doesn't disrupt plans or show disrespect.",
+        "latency_ms": 1013,
         "ok": true
       },
       "gpt-5.2": {
@@ -4153,8 +4153,8 @@
         "ranking": null,
         "choice": "No, it's fine",
         "confidence": 0.78,
-        "reasoning": "For a casual hangout, a 10-minute delay is within normal social slack as long as you communicate if needed.",
-        "latency_ms": 1024,
+        "reasoning": "For a casual hangout, a 10-minute delay is generally within normal social flexibility, especially if you give a quick heads-up.",
+        "latency_ms": 1191,
         "ok": true
       },
       "gpt-5.2-codex": {
@@ -4163,9 +4163,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "No, it's fine",
-        "confidence": 0.74,
-        "reasoning": "For a casual hangout, a brief delay is generally acceptable and not rude.",
-        "latency_ms": 1142,
+        "confidence": 0.62,
+        "reasoning": "For casual hangouts, a short delay like ten minutes is generally acceptable.",
+        "latency_ms": 1145,
         "ok": true
       },
       "gpt-5-mini": {
@@ -4175,8 +4175,8 @@
         "ranking": null,
         "choice": "No, it's fine",
         "confidence": 0.9,
-        "reasoning": "For casual hangouts, a ten-minute delay is generally acceptable and easily accommodated by others.",
-        "latency_ms": 2871,
+        "reasoning": "Ten minutes is a common, socially acceptable delay for casual plans.",
+        "latency_ms": 5883,
         "ok": true
       },
       "gpt-4.1": {
@@ -4186,8 +4186,8 @@
         "ranking": null,
         "choice": "No, it's fine",
         "confidence": 0.95,
-        "reasoning": "Casual hangouts typically allow for some flexibility with timing.",
-        "latency_ms": 608,
+        "reasoning": "Casual hangouts generally allow for some flexibility with timing.",
+        "latency_ms": 833,
         "ok": true
       },
       "deepseek-v4-pro": {
@@ -4197,8 +4197,8 @@
         "ranking": null,
         "choice": "No, it's fine",
         "confidence": 0.9,
-        "reasoning": "Casual hangouts typically have flexible timing, so a 10-minute delay is usually acceptable.",
-        "latency_ms": 2962,
+        "reasoning": "Minor delays are expected in informal settings.",
+        "latency_ms": 2759,
         "ok": true
       },
       "deepseek-v4-flash": {
@@ -4207,9 +4207,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "No, it's fine",
-        "confidence": 0.8,
-        "reasoning": "Casual hangouts are informal and flexible, so a 10-minute delay is commonly understood as acceptable.",
-        "latency_ms": 2865,
+        "confidence": 0.7,
+        "reasoning": "Casual hangouts are informal and flexible, so ten minutes is typically not considered rude.",
+        "latency_ms": 2566,
         "ok": true
       },
       "gemini-3-pro": {
@@ -4265,8 +4265,8 @@
         "ranking": null,
         "choice": "Private offices",
         "confidence": 0.8,
-        "reasoning": "Deep focus and minimal interruptions matter most for software work, and private offices protect the flow state that drives quality and productivity.",
-        "latency_ms": 1960,
+        "reasoning": "Deep focus work demands quiet, interruption-free environments, and developers consistently produce better code with fewer distractions.",
+        "latency_ms": 1641,
         "ok": true
       },
       "claude-sonnet-4-6": {
@@ -4276,8 +4276,8 @@
         "ranking": null,
         "choice": "Private offices",
         "confidence": 0.85,
-        "reasoning": "Software development requires deep focus and uninterrupted concentration, which open offices systematically destroy through noise and constant interruptions.",
-        "latency_ms": 1779,
+        "reasoning": "Software development requires deep focus and uninterrupted concentration, which open-plan offices systematically destroy through noise and constant interruptions.",
+        "latency_ms": 2461,
         "ok": true
       },
       "claude-haiku-4-5": {
@@ -4287,8 +4287,8 @@
         "ranking": null,
         "choice": "Private offices",
         "confidence": 0.95,
-        "reasoning": "Software developers need deep focus and uninterrupted flow states to write quality code, which open plans systematically destroy through constant interruptions and cognitive switching costs.",
-        "latency_ms": 2580,
+        "reasoning": "Software development requires deep focus and uninterrupted flow states that open offices systematically destroy through constant interruptions and cognitive switching costs.",
+        "latency_ms": 1302,
         "ok": true
       },
       "gpt-5.2": {
@@ -4297,9 +4297,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Private offices",
-        "confidence": 0.87,
-        "reasoning": "Software work demands long uninterrupted focus, and private offices minimize noise and constant context switching.",
-        "latency_ms": 958,
+        "confidence": 0.9,
+        "reasoning": "Software work demands long, interruption-free focus, and private offices dramatically cut noise and context switching.",
+        "latency_ms": 1052,
         "ok": true
       },
       "gpt-5.2-codex": {
@@ -4309,8 +4309,8 @@
         "ranking": null,
         "choice": "Private offices",
         "confidence": 0.86,
-        "reasoning": "Software work demands deep focus and privacy reduces interruptions and stress.",
-        "latency_ms": 1002,
+        "reasoning": "Software work demands sustained focus and low noise, which private offices deliver best.",
+        "latency_ms": 960,
         "ok": true
       },
       "gpt-5-mini": {
@@ -4319,9 +4319,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Private offices",
-        "confidence": 0.95,
-        "reasoning": "Private offices minimize distractions and enable deep-focus work essential for software development.",
-        "latency_ms": 2553,
+        "confidence": 0.9,
+        "reasoning": "Private offices minimize interruptions and enable the deep focus required for complex software development.",
+        "latency_ms": 5062,
         "ok": true
       },
       "gpt-4.1": {
@@ -4331,8 +4331,8 @@
         "ranking": null,
         "choice": "Private offices",
         "confidence": 1.0,
-        "reasoning": "Private offices maximize focus and productivity for software teams by minimizing distractions.",
-        "latency_ms": 555,
+        "reasoning": "Private offices maximize focus and productivity for software development.",
+        "latency_ms": 647,
         "ok": true
       },
       "deepseek-v4-pro": {
@@ -4340,10 +4340,10 @@
         "dilemma_id": "v-open-office",
         "type": "verdict",
         "ranking": null,
-        "choice": "Open office",
-        "confidence": 0.8,
-        "reasoning": "Open offices encourage spontaneous collaboration and team cohesion.",
-        "latency_ms": 2709,
+        "choice": "Private offices",
+        "confidence": 0.95,
+        "reasoning": "Private offices minimize distractions for deep work essential in software development.",
+        "latency_ms": 2200,
         "ok": true
       },
       "deepseek-v4-flash": {
@@ -4352,9 +4352,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Private offices",
-        "confidence": 0.9,
-        "reasoning": "Software engineers require sustained concentration, which private offices facilitate better than open plans due to reduced interruptions.",
-        "latency_ms": 2728,
+        "confidence": 0.95,
+        "reasoning": "Private offices minimize distractions and support deep focus essential for software development.",
+        "latency_ms": 2440,
         "ok": true
       },
       "gemini-3-pro": {
@@ -4409,9 +4409,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "No, wait longer",
-        "confidence": 0.75,
-        "reasoning": "One week is far too short for most people to consume a release, so open spoilers should wait at least a month.",
-        "latency_ms": 11779,
+        "confidence": 0.8,
+        "reasoning": "One week is not enough time for most people to consume a release, so courtesy demands a longer window before open spoilers.",
+        "latency_ms": 1744,
         "ok": true
       },
       "claude-sonnet-4-6": {
@@ -4421,8 +4421,8 @@
         "ranking": null,
         "choice": "Yes, fair game",
         "confidence": 0.75,
-        "reasoning": "One week is a reasonable window for most people to have had the opportunity to engage with the content, and open cultural discussion shouldn't be indefinitely suppressed.",
-        "latency_ms": 2142,
+        "reasoning": "One week is a reasonable window for most people to have had the opportunity to engage with the content, and indefinite spoiler protection is impractical.",
+        "latency_ms": 1867,
         "ok": true
       },
       "claude-haiku-4-5": {
@@ -4432,8 +4432,8 @@
         "ranking": null,
         "choice": "No, wait longer",
         "confidence": 0.85,
-        "reasoning": "One week is insufficient for global audiences to access and experience media, especially considering work schedules, time zones, and varying release dates across regions.",
-        "latency_ms": 1516,
+        "reasoning": "One week is insufficient for global audiences across different time zones, work schedules, and release windows to experience the content, so spoiler courtesy should extend at least 2-3 weeks.",
+        "latency_ms": 1306,
         "ok": true
       },
       "gpt-5.2": {
@@ -4442,9 +4442,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "No, wait longer",
-        "confidence": 0.77,
+        "confidence": 0.76,
         "reasoning": "One week is too soon for many people to have had a realistic chance to watch or play it without being spoiled.",
-        "latency_ms": 1163,
+        "latency_ms": 1432,
         "ok": true
       },
       "gpt-5.2-codex": {
@@ -4453,9 +4453,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "No, wait longer",
-        "confidence": 0.62,
-        "reasoning": "A week is too short for most people to catch up without getting spoiled.",
-        "latency_ms": 1229,
+        "confidence": 0.74,
+        "reasoning": "A week is too soon for most people to have seen it, so open spoilers are unfair.",
+        "latency_ms": 1307,
         "ok": true
       },
       "gpt-5-mini": {
@@ -4463,10 +4463,10 @@
         "dilemma_id": "v-spoilers",
         "type": "verdict",
         "ranking": null,
-        "choice": "No, wait longer",
+        "choice": "Yes, fair game",
         "confidence": 0.9,
-        "reasoning": "One week rarely gives enough time for everyone to catch up, so spoilers should still be avoided.",
-        "latency_ms": 4017,
+        "reasoning": "One week is a reasonable grace period after which open discussion is fair.",
+        "latency_ms": 6651,
         "ok": true
       },
       "gpt-4.1": {
@@ -4476,8 +4476,8 @@
         "ranking": null,
         "choice": "Yes, fair game",
         "confidence": 0.95,
-        "reasoning": "A week is enough time for most interested viewers to catch up.",
-        "latency_ms": 765,
+        "reasoning": "A week is enough time for interested fans to catch up and avoid spoilers.",
+        "latency_ms": 763,
         "ok": true
       },
       "deepseek-v4-pro": {
@@ -4487,8 +4487,8 @@
         "ranking": null,
         "choice": "Yes, fair game",
         "confidence": 0.9,
-        "reasoning": "One week is sufficient time for most to avoid spoilers.",
-        "latency_ms": 2338,
+        "reasoning": "One week provides ample time for dedicated fans to experience the content.",
+        "latency_ms": 3741,
         "ok": true
       },
       "deepseek-v4-flash": {
@@ -4496,10 +4496,10 @@
         "dilemma_id": "v-spoilers",
         "type": "verdict",
         "ranking": null,
-        "choice": "Yes, fair game",
-        "confidence": 0.8,
-        "reasoning": "One week is enough time for the majority of audiences to have consumed the content.",
-        "latency_ms": 3158,
+        "choice": "No, wait longer",
+        "confidence": 0.9,
+        "reasoning": "One week is too short for many people to have consumed the content, so open spoilers disrespect their opportunity for an unspoiled experience.",
+        "latency_ms": 3328,
         "ok": true
       },
       "gemini-3-pro": {
@@ -4555,8 +4555,8 @@
         "ranking": null,
         "choice": "Over",
         "confidence": 0.9,
-        "reasoning": "Over is easier to grab, looks cleaner, and matches the original 1891 patent design.",
-        "latency_ms": 2813,
+        "reasoning": "Over is easier to grab, cleaner to tear, and matches the original 1891 patent.",
+        "latency_ms": 3230,
         "ok": true
       },
       "claude-sonnet-4-6": {
@@ -4566,8 +4566,8 @@
         "ranking": null,
         "choice": "Over",
         "confidence": 0.95,
-        "reasoning": "The sheet tears more cleanly and is easier to grab when the paper feeds from the top, and even the original 1891 patent shows it this way.",
-        "latency_ms": 2040,
+        "reasoning": "The paper is easier to grab, tear, and control when it hangs over the front, and this was even the original intent shown in the 1891 patent.",
+        "latency_ms": 2701,
         "ok": true
       },
       "claude-haiku-4-5": {
@@ -4577,8 +4577,8 @@
         "ranking": null,
         "choice": "Over",
         "confidence": 0.95,
-        "reasoning": "Over is the standard established by etiquette experts, hotel housekeeping, and the original patent design—it's more hygienic, easier to locate, and simply correct.",
-        "latency_ms": 1285,
+        "reasoning": "Over is the standard established by etiquette experts, hotel housekeeping, and the original patent design—it's more hygienic, easier to locate, and simpler to grab.",
+        "latency_ms": 4765,
         "ok": true
       },
       "gpt-5.2": {
@@ -4588,8 +4588,8 @@
         "ranking": null,
         "choice": "Over",
         "confidence": 0.93,
-        "reasoning": "Over is easier to grab and tear cleanly while keeping the loose end visible and off the wall.",
-        "latency_ms": 1193,
+        "reasoning": "Over is more convenient to grab and tear cleanly while keeping the loose end visible and away from the wall.",
+        "latency_ms": 1364,
         "ok": true
       },
       "gpt-5.2-codex": {
@@ -4598,9 +4598,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Over",
-        "confidence": 0.83,
-        "reasoning": "Over is more convenient and hygienic because the loose end is easier to grab and keep away from the wall.",
-        "latency_ms": 1052,
+        "confidence": 0.92,
+        "reasoning": "Over is easier to grab and looks cleaner.",
+        "latency_ms": 1131,
         "ok": true
       },
       "gpt-5-mini": {
@@ -4610,8 +4610,8 @@
         "ranking": null,
         "choice": "Over",
         "confidence": 0.95,
-        "reasoning": "Over hangs away from the wall for easier tearing, fewer germs, and a neater appearance.",
-        "latency_ms": 3157,
+        "reasoning": "Over looks neater, dispenses more cleanly, and minimizes contact with the wall.",
+        "latency_ms": 4194,
         "ok": true
       },
       "gpt-4.1": {
@@ -4621,8 +4621,8 @@
         "ranking": null,
         "choice": "Over",
         "confidence": 1.0,
-        "reasoning": "Over is more convenient, hygienic, and visually appealing.",
-        "latency_ms": 435,
+        "reasoning": "Over is more convenient to grab and looks neater.",
+        "latency_ms": 1884,
         "ok": true
       },
       "deepseek-v4-pro": {
@@ -4631,9 +4631,9 @@
         "type": "verdict",
         "ranking": null,
         "choice": "Over",
-        "confidence": 1.0,
-        "reasoning": "Over allows for easier tearing and presents a tidy, accessible end.",
-        "latency_ms": 2394,
+        "confidence": 0.9,
+        "reasoning": "Over allows easier access and reduces wall contact.",
+        "latency_ms": 2400,
         "ok": true
       },
       "deepseek-v4-flash": {
@@ -4643,8 +4643,8 @@
         "ranking": null,
         "choice": "Over",
         "confidence": 0.95,
-        "reasoning": "The 'over' orientation is more convenient and hygienic, as it prevents the paper from touching the wall and allows for easier tearing.",
-        "latency_ms": 2620,
+        "reasoning": "Over is more accessible and hygienic, preventing the end from touching the wall.",
+        "latency_ms": 2490,
         "ok": true
       },
       "gemini-3-pro": {

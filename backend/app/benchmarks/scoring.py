@@ -1,7 +1,8 @@
 """Capability scoring + the daily suggestion (宜/忌).
 
-IQ is calibrated so the pass-rate maps cleanly to familiar values:
-  10/12 -> 125.0,  8/12 -> 100.0,  6/12 -> 75.0,  5/12 -> 62.5   (rate * 150).
+IQ is rate-based (pass_rate * 150), so it is independent of how many tasks are in
+the bank. With the current 18-task bank: 18/18 -> 150, 15/18 -> 125, 12/18 -> 100.
+status/suggestion thresholds operate on absolute IQ deltas, also count-independent.
 """
 from __future__ import annotations
 
@@ -16,12 +17,15 @@ def iq_from(pass_count: int, total: int, latency_ms_avg: int = 0) -> float:
     return round(pass_count / total * IQ_SCALE, 1)
 
 
+SPIKE_THRESHOLD = 6.0  # IQ points (~0.7 tasks) above/below recent baseline to flag
+
 def status_from(iq: float, baseline_iq: float) -> str:
-    """Compare today's IQ against a model's recent baseline."""
+    """Compare today's IQ against a model's recent baseline. ~0.7-task moves count
+    as a 'noticeably sharper/duller day' — fitting for a daily almanac reading."""
     delta = iq - baseline_iq
-    if delta >= 12:
+    if delta >= SPIKE_THRESHOLD:
         return "智商夯爆"   # genius spike
-    if delta <= -12:
+    if delta <= -SPIKE_THRESHOLD:
         return "低迷"       # sluggish
     return "稳定"           # stable
 

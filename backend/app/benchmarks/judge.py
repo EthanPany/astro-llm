@@ -62,18 +62,26 @@ def _extract_json(text: str) -> dict | None:
 
 def _match_option(value: str, options: list[str]) -> str | None:
     v = value.strip().lower()
+    if not v:
+        return None
+    # 1) exact (case-insensitive)
     for o in options:
         if o.lower() == v:
             return o
-    for o in options:
-        if o.lower() in v or v in o.lower():
-            return o
-    # first-letter / index fallback for verdicts
-    if v in ("a", "1", "first") and options:
+    # 2) explicit A/B / 1/2 / first/second references (before fuzzy matching, so a
+    #    short token like "b" can't accidentally match inside an option like "Tabs")
+    if v in ("a", "1", "first", "option a", "option 1") and options:
         return options[0]
-    if v in ("b", "2", "second") and len(options) > 1:
+    if v in ("b", "2", "second", "option b", "option 2") and len(options) > 1:
         return options[1]
-    return None
+    # 3) unambiguous containment: the full option text appears in the value, OR the
+    #    value appears as a WHOLE WORD in the option (word boundary avoids "b"⊂"tabs")
+    def matches(o: str) -> bool:
+        ol = o.lower()
+        return ol in v or re.search(rf"\b{re.escape(v)}\b", ol) is not None
+
+    contained = [o for o in options if matches(o)]
+    return contained[0] if len(contained) == 1 else None
 
 
 def _coerce_ranking(raw: list, options: list[str]) -> list[str]:

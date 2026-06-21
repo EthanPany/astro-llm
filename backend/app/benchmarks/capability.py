@@ -30,11 +30,9 @@ def grade(task: CapabilityTask, text: str) -> bool:
     if not text:
         return False
     if gtype == "numeric":
+        # the model's FINAL emitted number is its answer — this defeats
+        # prompt-echo and explanatory-number leakage (e.g. "all but 9 die" traps).
         target = float(ans)
-        for n in _nums(text):
-            if abs(n - target) < 1e-6:
-                return True
-        # fall back: last number equals target
         nums = _nums(text)
         return bool(nums) and abs(nums[-1] - target) < 1e-6
     if gtype == "exact":
@@ -83,7 +81,7 @@ async def run_capability(model_id: str, date: str, tasks: list[CapabilityTask] |
     counted = 0
 
     for task, res in pairs:
-        ok = res.ok and grade(task, res.text)
+        ok = res.ok and not _is_refusal(res.text) and grade(task, res.text)
         per_task.append(TaskResult(task_id=task.id, ok=ok, latency_ms=res.latency_ms))
         if ok:
             passed += 1

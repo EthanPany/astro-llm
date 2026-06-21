@@ -6,7 +6,7 @@ from __future__ import annotations
 
 from typing import Literal, Optional
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, model_validator
 
 # --------------------------------------------------------------------------- #
 #  Providers
@@ -92,6 +92,14 @@ class Dilemma(BaseModel):
     prompt: str
     options: list[str]
     holdout: bool = False
+
+    @model_validator(mode="after")
+    def _check_options(self) -> "Dilemma":
+        if self.type == "verdict" and len(self.options) != 2:
+            raise ValueError("verdict dilemmas must have exactly 2 options")
+        if self.type == "ranking" and len(self.options) < 2:
+            raise ValueError("ranking dilemmas must have at least 2 options")
+        return self
 
 
 class CapabilityTask(BaseModel):

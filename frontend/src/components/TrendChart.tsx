@@ -111,6 +111,8 @@ export function TrendChart({ trend, cards }: { trend: Trend; cards: AlmanacCard[
               key={id}
               className={`legend-chip ${hidden.has(id) ? "off" : ""}`}
               onClick={() => toggle(id)}
+              aria-pressed={!hidden.has(id)}
+              aria-label={`${byId[id].display_name} line ${hidden.has(id) ? "hidden" : "shown"}`}
               style={{ "--accent": byId[id].color } as React.CSSProperties}
             >
               <span className="swatch" />

@@ -101,7 +101,7 @@ function chineseYear(date: string): string {
   const stems = ["庚", "辛", "壬", "癸", "甲", "乙", "丙", "丁", "戊", "己"];
   const animals = ["鼠", "牛", "虎", "兔", "龙", "蛇", "马", "羊", "猴", "鸡", "狗", "猪"];
   const branches = ["子", "丑", "寅", "卯", "辰", "巳", "午", "未", "申", "酉", "戌", "亥"];
-  const stem = stems[y % 10];
-  const bi = (y - 2020) % 12;
+  const stem = stems[((y % 10) + 10) % 10];
+  const bi = (((y - 2020) % 12) + 12) % 12;
   return `${stem}${branches[bi]}年 · 属${animals[bi]}`;
 }

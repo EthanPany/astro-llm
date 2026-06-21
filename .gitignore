@@ -19,6 +19,7 @@ backend/data/*.db-journal
 node_modules/
 frontend/dist/
 frontend/.vite/
+*.tsbuildinfo
 *.local
 
 # ---- os / editor ----

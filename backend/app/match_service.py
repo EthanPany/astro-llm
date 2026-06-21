@@ -6,7 +6,6 @@ from .benchmarks.dilemmas import all_dilemmas
 from .benchmarks.matching import match
 from .schemas import (
     AstroProfile,
-    Birth,
     HQ,
     MatchReport,
     MatchRequest,

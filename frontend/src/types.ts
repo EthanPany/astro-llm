@@ -51,9 +51,11 @@ export interface Trend {
   series: Record<string, number[]>;
 }
 
+export type DilemmaCategory = "cars" | "movies" | "fastfood" | "ethics" | "tech" | "lifestyle";
+
 export interface Dilemma {
   id: string;
-  category: string;
+  category: DilemmaCategory;
   type: "ranking" | "verdict";
   title: string;
   prompt: string;
@@ -113,9 +115,17 @@ export interface MatchReport {
   lines: string[];
 }
 
+export interface HQ {
+  city: string;
+  country: string;
+  lat: number;
+  lon: number;
+}
+
 export interface AstroProfile {
   name?: string | null;
   birth: { date: string; time: string; tz: string };
+  hq?: HQ | null;
   zodiac: Zodiac;
   life_path: number;
   name_number?: number | null;
@@ -153,5 +163,5 @@ export interface MatchRequest {
   answers: HumanAnswer[];
   birth?: Birth;
   name?: string;
-  location?: { city?: string; lat: number; lon: number };
+  location?: { city?: string; lat?: number; lon?: number };
 }

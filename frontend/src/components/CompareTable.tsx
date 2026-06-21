@@ -21,6 +21,7 @@ const ROWS: Row[] = [
 ];
 
 export function CompareTable({ cards }: { cards: AlmanacCard[] }) {
+  if (!cards.length) return null;
   const bestIds: Record<string, string> = {};
   for (const r of ROWS) {
     if (!r.best) continue;

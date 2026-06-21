@@ -8,7 +8,6 @@ Quirks (verified 2026-06-21):
 """
 from __future__ import annotations
 
-import httpx
 
 from ..schemas import ChatResult, ModelMeta
 from .base import Provider
@@ -86,8 +85,11 @@ class OpenAIProvider(Provider):
         )
         resp.raise_for_status()
         data = resp.json()
-        choice = data["choices"][0]
-        text = (choice["message"].get("content") or "").strip()
+        choices = data.get("choices") or []
+        if not choices:
+            return ChatResult(ok=False, error="openai: no choices in response")
+        choice = choices[0]
+        text = (choice.get("message", {}).get("content") or "").strip()
         usage = data.get("usage", {})
         details = usage.get("completion_tokens_details", {}) or {}
         return ChatResult(

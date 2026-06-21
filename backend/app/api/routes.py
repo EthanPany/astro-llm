@@ -6,11 +6,12 @@ from datetime import date
 
 from fastapi import APIRouter, HTTPException, Query
 
-from ..benchmarks.dilemmas import all_dilemmas, get_dilemma, public_dilemmas
+from ..benchmarks.dilemmas import all_dilemmas, public_dilemmas
 from ..benchmarks.judge import judge_one
 from ..config import settings
 from ..loop.harmonize import harmonize
 from ..match_service import build_match
+from ..models_registry import model_ids as registry_model_ids
 from ..providers.registry import configured_providers, provider_configured
 from ..schemas import (
     DashboardPayload,
@@ -98,12 +99,17 @@ async def judge_endpoint(req: JudgeRequest):
         raise HTTPException(403, "Live runs are disabled (ALLOW_LIVE_RUNS=false).")
     d = req.dilemma
     avail = availability()
+    known = set(registry_model_ids())
     ids = req.model_ids or [m.id for m in load_models() if avail.get(m.id)]
-    ids = ids[:LIVE_PANEL_MAX]
+    ids = [i for i in ids if i in known][:LIVE_PANEL_MAX]
     if not ids:
-        raise HTTPException(400, "No available models to judge with.")
-    verdicts = await asyncio.gather(*(judge_one(mid, d) for mid in ids))
-    return JudgeResponse(dilemma=d, verdicts={v.model_id: v for v in verdicts})
+        raise HTTPException(400, "No known models to judge with.")
+    # one bad/dead model must not sink the whole batch
+    results = await asyncio.gather(*(judge_one(mid, d) for mid in ids), return_exceptions=True)
+    verdicts = {r.model_id: r for r in results if not isinstance(r, Exception)}
+    if not verdicts:
+        raise HTTPException(502, "All models failed to produce a verdict.")
+    return JudgeResponse(dilemma=d, verdicts=verdicts)
 
 
 async def _live_dashboard() -> DashboardPayload:
@@ -129,9 +135,11 @@ async def _live_dashboard() -> DashboardPayload:
         vlist = await run_judgement(meta.id, dilemmas_all)
         return meta.id, run, vlist
 
-    results = await asyncio.gather(*(per_model(m) for m in all_models()))
+    results = await asyncio.gather(
+        *(per_model(m) for m in all_models()), return_exceptions=True
+    )
     for r in results:
-        if r:
+        if r and not isinstance(r, Exception):
             mid, run, vlist = r
             runs[mid] = run
             for v in vlist:

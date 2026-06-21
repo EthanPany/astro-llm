@@ -16,10 +16,10 @@ from datetime import date, datetime, timedelta, timezone
 from ..benchmarks.capability import run_capability
 from ..benchmarks.capability_tasks import all_tasks
 from ..benchmarks.dilemmas import all_dilemmas
-from ..benchmarks.judge import judge_one, run_judgement
+from ..benchmarks.judge import run_judgement
 from ..benchmarks.scoring import iq_from
 from ..config import SEED_DIR
-from ..models_registry import all_models, get_meta
+from ..models_registry import all_models
 from ..providers.registry import probe_availability
 from ..schemas import CapabilityRun, Dilemma, ModelMeta, ModelVerdict, TaskResult
 from ..service import assemble_dashboard, model_profile
@@ -61,9 +61,10 @@ def _synth_run(meta: ModelMeta, on: str, passed: int | None = None) -> Capabilit
 
 
 def _history_pass(meta: ModelMeta, on: str, anchor: int) -> int:
-    """A day of synthetic history anchored near `anchor` (today's real pass count),
-    biased slightly downward so 'today' reads as a small, believable uptick."""
-    wob = (_seed_int(meta.id, on, "hist") % 5) - 3  # -3..+1
+    """A day of synthetic history wobbling symmetrically around `anchor` (today's
+    real pass count), so most days read 稳定 with the occasional spike/dip — not a
+    permanent upward bias that makes every model look like it spiked today."""
+    wob = (_seed_int(meta.id, on, "hist") % 5) - 2  # -2..+2, centered
     return max(0, min(TASK_COUNT, anchor + wob))
 
 
@@ -97,7 +98,7 @@ async def generate_seed(today: str | None = None) -> dict:
     generated_at = datetime.now(timezone.utc).isoformat()
     SEED_DIR.mkdir(parents=True, exist_ok=True)
 
-    print(f"[seed] probing availability ...")
+    print("[seed] probing availability ...")
     availability = await probe_availability()
     live = [mid for mid, ok in availability.items() if ok]
     print(f"[seed] available models: {live or '(none — all synthesized)'}")
@@ -164,10 +165,37 @@ async def generate_seed(today: str | None = None) -> dict:
     return {"date": today, "available": availability, "live": live}
 
 
+def reassemble() -> None:
+    """Recompute dashboard.json from the already-committed capability/verdict seed,
+    WITHOUT calling any provider. Use after tweaking scoring/astrology so you don't
+    re-spend tokens just to re-render."""
+    cap = json.loads((SEED_DIR / "capability.json").read_text())
+    verd_raw = json.loads((SEED_DIR / "verdicts.json").read_text())
+    meta = json.loads((SEED_DIR / "meta.json").read_text())
+    runs_today = {mid: CapabilityRun.model_validate(hist[-1]) for mid, hist in cap.items()}
+    trend_series = {mid: [r["iq"] for r in hist] for mid, hist in cap.items()}
+    verdicts = {
+        did: {m: ModelVerdict.model_validate(v) for m, v in mv.items()}
+        for did, mv in verd_raw.items()
+    }
+    dash = assemble_dashboard(
+        date=meta["date"], generated_at=meta["generated_at"], runs=runs_today,
+        verdicts=verdicts, trend_dates=meta["trend_dates"], trend_series=trend_series,
+        availability=meta["available"], source="seed",
+    )
+    _write("dashboard.json", dash.model_dump())
+    print("[seed] reassembled dashboard.json from existing data (no API calls)")
+
+
 def _write(name: str, obj) -> None:
     path = SEED_DIR / name
     path.write_text(json.dumps(obj, indent=2, ensure_ascii=False))
 
 
 if __name__ == "__main__":
-    asyncio.run(generate_seed())
+    import sys
+
+    if "--reassemble" in sys.argv:
+        reassemble()
+    else:
+        asyncio.run(generate_seed())

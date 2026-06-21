@@ -65,10 +65,13 @@ async def judge_dilemma(prompt: str, options: list[str], dilemma_type: str = "ve
     dilemma_type is 'verdict' (exactly 2 options) or 'ranking' (3-6 options).
     """
     dtype = "ranking" if dilemma_type == "ranking" else "verdict"
-    d = Dilemma(
-        id="custom", category="ethics", type=dtype,
-        title=prompt[:48], prompt=prompt, options=options,
-    )
+    try:
+        d = Dilemma(
+            id="custom", category="ethics", type=dtype,
+            title=prompt[:48], prompt=prompt, options=options,
+        )
+    except Exception as exc:
+        return {"error": f"invalid dilemma: {exc}"}
     avail = availability()
     ids = [m.id for m in load_models() if avail.get(m.id)][:6]
     verdicts = {}
