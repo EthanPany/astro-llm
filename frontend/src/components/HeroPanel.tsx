@@ -2,23 +2,18 @@ import { motion } from "framer-motion";
 import { Sparkles, Wand2 } from "lucide-react";
 import type { DashboardPayload } from "../types";
 import { useI18n } from "../i18n/I18nProvider";
+import { doDont, localizedSummary } from "../layouts/shared";
 import { AnimatedNumber } from "./ui/AnimatedNumber";
 import { ProviderIcon } from "./ui/ProviderIcon";
 import "./HeroPanel.css";
 
-const DO_DONT: Record<string, { yi: string[]; ji: string[] }> = {
-  speed_up: { yi: ["大胆重构", "啃硬骨头", "梭哈难题"], ji: ["畏首畏尾", "拖延"] },
-  hold: { yi: ["常规迭代", "补测试", "写文档"], ji: ["豪赌", "深夜上线"] },
-  conserve: { yi: ["反复核对", "留存额度", "明日再战"], ji: ["一把梭哈", "盲信首答"] },
-};
-
 export function HeroPanel({ dash, onOpenMatch }: { dash: DashboardPayload; onOpenMatch: () => void }) {
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
   const h = dash.headline;
   const action = h.suggestion.action;
-  const dd = DO_DONT[action] ?? DO_DONT.hold;
+  const dd = doDont(action, lang);
   const top = dash.cards.find((c) => c.model_id === h.top_model_id) ?? dash.cards[0];
-  const { zh, en } = splitSummary(h.summary);
+  const summary = localizedSummary(h.summary, lang);
 
   return (
     <section className="hero panel">
@@ -26,8 +21,7 @@ export function HeroPanel({ dash, onOpenMatch }: { dash: DashboardPayload; onOpe
         <div className="hero-kicker">
           <Sparkles size={13} /> {t("hero.kicker")} · {chineseYear(dash.date)}
         </div>
-        <h1 className="hero-headline">{zh || en}</h1>
-        {zh && en && <p className="hero-sub">{en}</p>}
+        <h1 className="hero-headline">{summary}</h1>
 
         <div className="hero-almanac">
           <div className="ya">
@@ -75,12 +69,6 @@ export function HeroPanel({ dash, onOpenMatch }: { dash: DashboardPayload; onOpe
       </div>
     </section>
   );
-}
-
-function splitSummary(s: string): { zh: string; en: string } {
-  const i = s.indexOf("。");
-  if (i >= 0) return { zh: s.slice(0, i + 1).trim(), en: s.slice(i + 1).trim() };
-  return { zh: s, en: "" };
 }
 
 function chineseYear(date: string): string {

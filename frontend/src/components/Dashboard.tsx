@@ -8,19 +8,17 @@ import "./Dashboard.css";
 
 export function Dashboard({
   dash,
-  onRefresh,
-  refreshing,
   onOpenMatch,
 }: {
   dash: DashboardPayload;
-  onRefresh: () => void;
-  refreshing: boolean;
+  onRefresh?: () => void;
+  refreshing?: boolean;
   onOpenMatch: () => void;
 }) {
   const { t } = useI18n();
   return (
     <div className="dash">
-      <TopBar dash={dash} onRefresh={onRefresh} refreshing={refreshing} />
+      <TopBar dash={dash} />
 
       <div className="dash-grid">
         <div className="dash-hero">

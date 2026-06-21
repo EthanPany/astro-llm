@@ -8,7 +8,7 @@ export interface BirthForm {
 }
 
 export const CITIES: Record<string, { label: string; lat: number; lon: number }> = {
-  "": { label: "— 不填 / skip —", lat: 0, lon: 0 },
+  "": { label: "—", lat: 0, lon: 0 },
   sf: { label: "San Francisco", lat: 37.7749, lon: -122.4194 },
   nyc: { label: "New York", lat: 40.7128, lon: -74.006 },
   london: { label: "London", lat: 51.5074, lon: -0.1278 },

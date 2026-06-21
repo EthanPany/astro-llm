@@ -1,4 +1,4 @@
-import { RefreshCw, Sparkles } from "lucide-react";
+import { Sparkles } from "lucide-react";
 import type { DashboardPayload } from "../types";
 import { useI18n } from "../i18n/I18nProvider";
 import "./TopBar.css";
@@ -10,15 +10,7 @@ function statusClass(s: string) {
   return "";
 }
 
-export function TopBar({
-  dash,
-  onRefresh,
-  refreshing,
-}: {
-  dash: DashboardPayload;
-  onRefresh: () => void;
-  refreshing: boolean;
-}) {
+export function TopBar({ dash }: { dash: DashboardPayload }) {
   const { t } = useI18n();
   const updated = new Date(dash.generated_at).toLocaleTimeString(undefined, {
     hour: "2-digit",
@@ -40,13 +32,9 @@ export function TopBar({
           {t(`status.${dash.headline.status}` as never)}
         </span>
         <span className={`tb-src ${dash.source}`}>{dash.source === "live" ? t("header.live") : t("header.seed")}</span>
-        <span className="tb-upd mono">
-          {dash.date} · {t("header.updated")} {updated}
+        <span className="tb-upd mono" title={t("header.autoUpdate")}>
+          {dash.date} · {t("header.updated")} {updated} · {t("header.autoUpdate")}
         </span>
-        <button className="btn ghost small" onClick={onRefresh} disabled={refreshing} title={t("header.autoUpdate")}>
-          <RefreshCw size={13} className={refreshing ? "spin" : ""} />
-          {refreshing ? t("header.running") : t("header.refresh")}
-        </button>
       </div>
     </header>
   );

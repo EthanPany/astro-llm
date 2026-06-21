@@ -1,15 +1,14 @@
-import { RefreshCw, Scale } from "lucide-react";
+import { Scale } from "lucide-react";
 import { AnimatedNumber } from "../components/ui/AnimatedNumber";
 import { ProviderIcon } from "../components/ui/ProviderIcon";
 import { useI18n } from "../i18n/I18nProvider";
-import { LayoutProps, splitSummary, statusVerdict, topCard } from "./shared";
+import { LayoutProps, localizedSummary, statusVerdict, topCard } from "./shared";
 import "./CourtLayout.css";
 
-export function CourtLayout({ dash, onRefresh, refreshing, onOpenMatch }: LayoutProps) {
+export function CourtLayout({ dash, onOpenMatch }: LayoutProps) {
   const { t } = useI18n();
   const h = dash.headline;
   const top = topCard(dash.cards, h.top_model_id);
-  const { en, zh } = splitSummary(h.summary);
   const forN = dash.cards.filter((c) => c.status.includes("夯爆")).length;
   const agN = dash.cards.filter((c) => c.status.includes("低迷")).length;
   const hung = dash.cards.length - forN - agN;
@@ -21,12 +20,7 @@ export function CourtLayout({ dash, onRefresh, refreshing, onOpenMatch }: Layout
           <div className="crt-title">THE LLM DOCKET</div>
           <div className="crt-docket">DOCKET № JE-{dash.date.replace(/-/g, "")} · CAPABILITY DIVISION</div>
         </div>
-        <div className="crt-head-r">
-          <span className="crt-stamp">IN SESSION</span>
-          <button className="crt-refresh" onClick={onRefresh} disabled={refreshing}>
-            <RefreshCw size={11} className={refreshing ? "spin" : ""} /> {t("header.refresh")}
-          </button>
-        </div>
+        <span className="crt-stamp">IN SESSION</span>
       </div>
 
       <div className="crt-case">
@@ -36,8 +30,7 @@ export function CourtLayout({ dash, onRefresh, refreshing, onOpenMatch }: Layout
         </div>
         <div className="crt-q">
           <div className="crt-q-lab">FINDING OF THE PANEL</div>
-          <div className="crt-q-text">{zh}</div>
-          <div className="crt-q-en">{en}</div>
+          <div className="crt-q-text">{localizedSummary(h.summary, "en")}</div>
         </div>
         <div className="crt-split">
           <div className="crt-split-lab">PANEL SPLIT</div>

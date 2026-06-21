@@ -1,15 +1,15 @@
-import { RefreshCw, Sparkles } from "lucide-react";
+import { Sparkles } from "lucide-react";
 import { AnimatedNumber } from "../components/ui/AnimatedNumber";
 import { ProviderIcon } from "../components/ui/ProviderIcon";
 import { useI18n } from "../i18n/I18nProvider";
-import { chineseYear, iqGrade, LayoutProps, splitSummary, statusClass, topCard } from "./shared";
+import { chineseYear, iqGrade, LayoutProps, localizedSummary, pick, statusClass, topCard } from "./shared";
 import "./OracleLayout.css";
 
-export function OracleLayout({ dash, onRefresh, refreshing, onOpenMatch }: LayoutProps) {
-  const { t } = useI18n();
+export function OracleLayout({ dash, onOpenMatch }: LayoutProps) {
+  const { t, lang } = useI18n();
+  const L = (en: string, zh: string) => pick(lang, en, zh);
   const h = dash.headline;
   const top = topCard(dash.cards, h.top_model_id);
-  const { zh } = splitSummary(h.summary);
 
   return (
     <div className="ora">
@@ -28,9 +28,6 @@ export function OracleLayout({ dash, onRefresh, refreshing, onOpenMatch }: Layou
         <div className="ora-mast-r">
           <div className="ora-asc-lab">ASCENDANT</div>
           <div className="ora-asc">{top.display_name} ☉</div>
-          <button className="ora-refresh" onClick={onRefresh} disabled={refreshing}>
-            <RefreshCw size={11} className={refreshing ? "spin" : ""} /> {t("header.refresh")}
-          </button>
         </div>
       </div>
 
@@ -45,7 +42,7 @@ export function OracleLayout({ dash, onRefresh, refreshing, onOpenMatch }: Layou
             <span className="ora-node n-star">✦</span>
             <div className="ora-grade">
               <span className="ora-grade-v">{iqGrade(h.overall_iq)}</span>
-              <span className="ora-grade-lab mono">今日运势 <AnimatedNumber value={h.overall_iq} decimals={0} /></span>
+              <span className="ora-grade-lab mono">{L("FORTUNE", "今日运势")} <AnimatedNumber value={h.overall_iq} decimals={0} /></span>
             </div>
           </div>
           <div className="ora-wheel-stats mono">
@@ -56,10 +53,10 @@ export function OracleLayout({ dash, onRefresh, refreshing, onOpenMatch }: Layou
         </div>
 
         <div className="ora-reading">
-          <div className="ora-reading-lab">今日星象 · CELESTIAL READING</div>
-          <div className="ora-reading-text">{zh}</div>
+          <div className="ora-reading-lab">{L("CELESTIAL READING", "今日星象 · CELESTIAL READING")}</div>
+          <div className="ora-reading-text">{localizedSummary(h.summary, lang)}</div>
 
-          <div className="ora-const-lab">星宿 · MODELS AS STARS</div>
+          <div className="ora-const-lab">{L("MODELS AS STARS", "星宿 · MODELS AS STARS")}</div>
           <div className="ora-const">
             {dash.cards.map((c) => (
               <div className="ora-star-row" key={c.model_id}>
@@ -75,7 +72,7 @@ export function OracleLayout({ dash, onRefresh, refreshing, onOpenMatch }: Layou
           </div>
 
           <button className="ora-cta" onClick={onOpenMatch}>
-            <Sparkles size={16} /> {t("cta.findMatch")} · 排盘合婚
+            <Sparkles size={16} /> {t("cta.findMatch")} · {L("cast the chart", "排盘合婚")}
           </button>
         </div>
       </div>

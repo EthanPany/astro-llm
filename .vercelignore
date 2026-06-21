@@ -1,0 +1,15 @@
+backend/.venv
+**/__pycache__
+**/*.pyc
+backend/.pytest_cache
+backend/.ruff_cache
+backend/data/*.db
+backend/data/*.db-journal
+node_modules
+frontend/node_modules
+frontend/dist
+.git
+.env
+*.env
+!.env.example
+.DS_Store
