@@ -109,7 +109,7 @@ export const THEMES: ThemeDef[] = [
 ];
 
 export const THEME_KEYS = THEMES.map((t) => t.key);
-export const DEFAULT_THEME = "oracle";
+export const DEFAULT_THEME = "almanac";
 
 export function getTheme(key: string): ThemeDef {
   return THEMES.find((t) => t.key === key) ?? THEMES[0];
