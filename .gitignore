@@ -30,3 +30,4 @@ frontend/.vite/
 
 # ---- runtime data (seed JSON is committed, live runs are not) ----
 backend/data/runs/
+.vercel
