@@ -1,0 +1,21 @@
+services:
+  app:
+    build: .
+    image: astro-llm:latest
+    ports:
+      - "8000:8000"
+    # API keys are optional — without them the committed seed data is served.
+    # Drop a .env next to this file (see .env.example) to enable live runs.
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      # let the container fall back gracefully if .env is absent
+      ENABLE_SCHEDULER: "false"
+    volumes:
+      # persist the SQLite DB of live runs across restarts
+      - astro_data:/app/backend/data
+    restart: unless-stopped
+
+volumes:
+  astro_data:
