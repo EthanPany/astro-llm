@@ -1,0 +1,59 @@
+.mcp {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 24px;
+  padding: 24px;
+}
+.mcp-desc {
+  font-size: 13.5px;
+  color: var(--ink-soft);
+  line-height: 1.55;
+  margin: 0 0 14px;
+}
+.mcp-code {
+  margin: 0;
+  background: var(--ink);
+  color: #e9e2d2;
+  padding: 16px;
+  border-radius: var(--r-md);
+  font-family: var(--mono);
+  font-size: 12px;
+  line-height: 1.6;
+  overflow-x: auto;
+}
+.mcp-tools {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.mcp-tool {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 13px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--card-2);
+}
+.mt-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.mt-desc {
+  font-size: 12px;
+  color: var(--ink-faint);
+}
+.honesty {
+  margin: 18px 0 0;
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  line-height: 1.6;
+  padding: 14px 16px;
+  border-left: 3px solid var(--gold);
+  background: color-mix(in srgb, var(--gold) 6%, transparent);
+  border-radius: 0 var(--r-md) var(--r-md) 0;
+}
+@media (max-width: 760px) {
+  .mcp { grid-template-columns: 1fr; }
+}

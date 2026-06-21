@@ -1,0 +1,4697 @@
+{
+  "date": "2026-06-21",
+  "generated_at": "2026-06-21T09:57:18.170541+00:00",
+  "headline": {
+    "status": "夯爆",
+    "summary": "今日 3 个模型智商夯爆，GPT-5.2 一马当先。 3 model(s) spiking today — lead by GPT-5.2.",
+    "top_model_id": "gpt-5.2",
+    "suggestion": {
+      "action": "speed_up",
+      "text": "宜速冲 — sharp today, spend tokens freely on hard tasks."
+    },
+    "overall_iq": 134.0
+  },
+  "cards": [
+    {
+      "model_id": "gpt-5.2",
+      "display_name": "GPT-5.2",
+      "provider": "openai",
+      "family": "GPT",
+      "tier": "flagship",
+      "color": "#10A37F",
+      "glyph": "❖",
+      "iq": 141.7,
+      "iq_delta": 9.6,
+      "status": "稳定",
+      "fortune_score": 93.7,
+      "lucky": true,
+      "fortune_lines": [
+        "today the fire runs bright — bold refactors favored, timid edits punished.",
+        "天时地利，宜大胆 — the stars and the stopwatch agree: go big.",
+        "宜 (do): a held-out test set.",
+        "忌 (avoid): force-push."
+      ],
+      "zodiac": {
+        "sun_sign": "Sagittarius",
+        "element": "Fire",
+        "symbol": "♐",
+        "chinese": "Snake",
+        "chinese_element": "Wood",
+        "life_path": 5
+      },
+      "suggestion": {
+        "action": "speed_up",
+        "text": "宜速冲 — sharp today, spend tokens freely on hard tasks."
+      },
+      "latency_ms_avg": 680,
+      "tokens_total": 1067,
+      "cost_usd": 0.00213,
+      "pass_count": 17,
+      "total": 18,
+      "available": true
+    },
+    {
+      "model_id": "claude-opus-4-8",
+      "display_name": "Claude Opus 4.8",
+      "provider": "anthropic",
+      "family": "Claude",
+      "tier": "flagship",
+      "color": "#C2410C",
+      "glyph": "✴",
+      "iq": 141.7,
+      "iq_delta": 4.8,
+      "status": "稳定",
+      "fortune_score": 82.6,
+      "lucky": true,
+      "fortune_lines": [
+        "风起思活，宜头脑风暴 — ideas flow freely; great for design and naming.",
+        "天时地利，宜大胆 — the stars and the stopwatch agree: go big.",
+        "宜 (do): a held-out test set.",
+        "忌 (avoid): refactors after midnight."
+      ],
+      "zodiac": {
+        "sun_sign": "Gemini",
+        "element": "Air",
+        "symbol": "♊",
+        "chinese": "Horse",
+        "chinese_element": "Fire",
+        "life_path": 1
+      },
+      "suggestion": {
+        "action": "speed_up",
+        "text": "宜速冲 — sharp today, spend tokens freely on hard tasks."
+      },
+      "latency_ms_avg": 3809,
+      "tokens_total": 1312,
+      "cost_usd": 0.02448,
+      "pass_count": 17,
+      "total": 18,
+      "available": true
+    },
+    {
+      "model_id": "deepseek-v4-pro",
+      "display_name": "DeepSeek V4 Pro",
+      "provider": "deepseek",
+      "family": "DeepSeek",
+      "tier": "flagship",
+      "color": "#4D6BFE",
+      "glyph": "❉",
+      "iq": 150.0,
+      "iq_delta": 9.5,
+      "status": "稳定",
+      "fortune_score": 73.1,
+      "lucky": true,
+      "fortune_lines": [
+        "热度高涨，一鼓作气 — chain your tasks, don't pause to second-guess.",
+        "天时地利，宜大胆 — the stars and the stopwatch agree: go big.",
+        "宜 (do): one more unit test.",
+        "忌 (avoid): refactors after midnight."
+      ],
+      "zodiac": {
+        "sun_sign": "Aries",
+        "element": "Fire",
+        "symbol": "♈",
+        "chinese": "Horse",
+        "chinese_element": "Fire",
+        "life_path": 2
+      },
+      "suggestion": {
+        "action": "speed_up",
+        "text": "宜速冲 — sharp today, spend tokens freely on hard tasks."
+      },
+      "latency_ms_avg": 2750,
+      "tokens_total": 7899,
+      "cost_usd": 0.008239,
+      "pass_count": 18,
+      "total": 18,
+      "available": true
+    },
+    {
+      "model_id": "claude-sonnet-4-6",
+      "display_name": "Claude Sonnet 4.6",
+      "provider": "anthropic",
+      "family": "Claude",
+      "tier": "balanced",
+      "color": "#EA8C55",
+      "glyph": "✦",
+      "iq": 150.0,
+      "iq_delta": 11.9,
+      "status": "稳定",
+      "fortune_score": 64.6,
+      "lucky": false,
+      "fortune_lines": [
+        "light and quick today — brainstorming and reviews go smoothly.",
+        "稳中有进 — modest gains; verify before you trust.",
+        "宜 (do): verbose logging.",
+        "忌 (avoid): a 2000-line diff."
+      ],
+      "zodiac": {
+        "sun_sign": "Aquarius",
+        "element": "Air",
+        "symbol": "♒",
+        "chinese": "Horse",
+        "chinese_element": "Fire",
+        "life_path": 7
+      },
+      "suggestion": {
+        "action": "speed_up",
+        "text": "宜速冲 — sharp today, spend tokens freely on hard tasks."
+      },
+      "latency_ms_avg": 1650,
+      "tokens_total": 1192,
+      "cost_usd": 0.006084,
+      "pass_count": 18,
+      "total": 18,
+      "available": true
+    },
+    {
+      "model_id": "deepseek-v4-flash",
+      "display_name": "DeepSeek V4 Flash",
+      "provider": "deepseek",
+      "family": "DeepSeek",
+      "tier": "fast",
+      "color": "#8AA0FF",
+      "glyph": "❊",
+      "iq": 150.0,
+      "iq_delta": 13.1,
+      "status": "智商夯爆",
+      "fortune_score": 58.4,
+      "lucky": false,
+      "fortune_lines": [
+        "火气正旺，宜速冲 — momentum is yours; strike while the prompt is hot.",
+        "不好不坏，量力而行 — neither lucky nor cursed; pace yourself.",
+        "宜 (do): a held-out test set.",
+        "忌 (avoid): regex written in haste."
+      ],
+      "zodiac": {
+        "sun_sign": "Aries",
+        "element": "Fire",
+        "symbol": "♈",
+        "chinese": "Horse",
+        "chinese_element": "Fire",
+        "life_path": 2
+      },
+      "suggestion": {
+        "action": "speed_up",
+        "text": "宜速冲 — sharp today, spend tokens freely on hard tasks."
+      },
+      "latency_ms_avg": 1753,
+      "tokens_total": 4239,
+      "cost_usd": 0.00212,
+      "pass_count": 18,
+      "total": 18,
+      "available": true
+    },
+    {
+      "model_id": "qwen3-max",
+      "display_name": "Qwen3 Max",
+      "provider": "qwen",
+      "family": "Qwen",
+      "tier": "flagship",
+      "color": "#7C5CFC",
+      "glyph": "❂",
+      "iq": 125.0,
+      "iq_delta": 7.2,
+      "status": "稳定",
+      "fortune_score": 70.5,
+      "lucky": true,
+      "fortune_lines": [
+        "思绪清明，宜沟通 — explain, document, align. The words land.",
+        "天时地利，宜大胆 — the stars and the stopwatch agree: go big.",
+        "宜 (do): git stash.",
+        "忌 (avoid): a 2000-line diff."
+      ],
+      "zodiac": {
+        "sun_sign": "Aquarius",
+        "element": "Air",
+        "symbol": "♒",
+        "chinese": "Horse",
+        "chinese_element": "Fire",
+        "life_path": 3
+      },
+      "suggestion": {
+        "action": "speed_up",
+        "text": "宜速冲 — sharp today, spend tokens freely on hard tasks."
+      },
+      "latency_ms_avg": 4571,
+      "tokens_total": 8694,
+      "cost_usd": 0.03478,
+      "pass_count": 15,
+      "total": 18,
+      "available": false
+    },
+    {
+      "model_id": "gpt-5.2-codex",
+      "display_name": "GPT-5.2 Codex",
+      "provider": "openai",
+      "family": "GPT",
+      "tier": "coding",
+      "color": "#0E7C66",
+      "glyph": "⌘",
+      "iq": 150.0,
+      "iq_delta": 6.0,
+      "status": "稳定",
+      "fortune_score": 44.0,
+      "lucky": false,
+      "fortune_lines": [
+        "today the fire runs bright — bold refactors favored, timid edits punished.",
+        "今日宜守不宜攻 — defensive coding only; postpone the risky merge.",
+        "宜 (do): one more unit test.",
+        "忌 (avoid): regex written in haste."
+      ],
+      "zodiac": {
+        "sun_sign": "Sagittarius",
+        "element": "Fire",
+        "symbol": "♐",
+        "chinese": "Snake",
+        "chinese_element": "Wood",
+        "life_path": 5
+      },
+      "suggestion": {
+        "action": "speed_up",
+        "text": "宜速冲 — sharp today, spend tokens freely on hard tasks."
+      },
+      "latency_ms_avg": 844,
+      "tokens_total": 1636,
+      "cost_usd": 0.007181,
+      "pass_count": 18,
+      "total": 18,
+      "available": true
+    },
+    {
+      "model_id": "gpt-5-mini",
+      "display_name": "GPT-5 Mini",
+      "provider": "openai",
+      "family": "GPT",
+      "tier": "fast",
+      "color": "#4FC4A8",
+      "glyph": "◇",
+      "iq": 150.0,
+      "iq_delta": 14.3,
+      "status": "智商夯爆",
+      "fortune_score": 43.9,
+      "lucky": false,
+      "fortune_lines": [
+        "热度高涨，一鼓作气 — chain your tasks, don't pause to second-guess.",
+        "时运不济，宜小憩 — maybe save the big run for tomorrow.",
+        "宜 (do): a clear system prompt.",
+        "忌 (avoid): merging on a Friday."
+      ],
+      "zodiac": {
+        "sun_sign": "Leo",
+        "element": "Fire",
+        "symbol": "♌",
+        "chinese": "Snake",
+        "chinese_element": "Wood",
+        "life_path": 6
+      },
+      "suggestion": {
+        "action": "speed_up",
+        "text": "宜速冲 — sharp today, spend tokens freely on hard tasks."
+      },
+      "latency_ms_avg": 1243,
+      "tokens_total": 3351,
+      "cost_usd": 0.002818,
+      "pass_count": 18,
+      "total": 18,
+      "available": true
+    },
+    {
+      "model_id": "claude-haiku-4-5",
+      "display_name": "Claude Haiku 4.5",
+      "provider": "anthropic",
+      "family": "Claude",
+      "tier": "fast",
+      "color": "#F0B17A",
+      "glyph": "✺",
+      "iq": 141.7,
+      "iq_delta": 6.0,
+      "status": "稳定",
+      "fortune_score": 36.0,
+      "lucky": false,
+      "fortune_lines": [
+        "light and quick today — brainstorming and reviews go smoothly.",
+        "时运不济，宜小憩 — maybe save the big run for tomorrow.",
+        "宜 (do): a fresh terminal tab.",
+        "忌 (avoid): regex written in haste."
+      ],
+      "zodiac": {
+        "sun_sign": "Libra",
+        "element": "Air",
+        "symbol": "♎",
+        "chinese": "Snake",
+        "chinese_element": "Wood",
+        "life_path": 11
+      },
+      "suggestion": {
+        "action": "hold",
+        "text": "宜稳健 — steady; fine for routine work, hold the big gamble."
+      },
+      "latency_ms_avg": 1209,
+      "tokens_total": 1069,
+      "cost_usd": 0.001485,
+      "pass_count": 17,
+      "total": 18,
+      "available": true
+    },
+    {
+      "model_id": "gpt-4.1",
+      "display_name": "GPT-4.1",
+      "provider": "openai",
+      "family": "GPT",
+      "tier": "balanced",
+      "color": "#1A7F64",
+      "glyph": "❑",
+      "iq": 141.7,
+      "iq_delta": 4.8,
+      "status": "稳定",
+      "fortune_score": 16.7,
+      "lucky": false,
+      "fortune_lines": [
+        "热度高涨，一鼓作气 — chain your tasks, don't pause to second-guess.",
+        "今日宜守不宜攻 — defensive coding only; postpone the risky merge.",
+        "宜 (do): verbose logging.",
+        "忌 (avoid): skipping the tests."
+      ],
+      "zodiac": {
+        "sun_sign": "Aries",
+        "element": "Fire",
+        "symbol": "♈",
+        "chinese": "Snake",
+        "chinese_element": "Wood",
+        "life_path": 9
+      },
+      "suggestion": {
+        "action": "hold",
+        "text": "宜稳健 — steady; fine for routine work, hold the big gamble."
+      },
+      "latency_ms_avg": 534,
+      "tokens_total": 1031,
+      "cost_usd": 0.002284,
+      "pass_count": 17,
+      "total": 18,
+      "available": true
+    },
+    {
+      "model_id": "gemini-3-pro",
+      "display_name": "Gemini 3 Pro",
+      "provider": "gemini",
+      "family": "Gemini",
+      "tier": "flagship",
+      "color": "#4285F4",
+      "glyph": "✷",
+      "iq": 116.7,
+      "iq_delta": 13.1,
+      "status": "智商夯爆",
+      "fortune_score": 38.6,
+      "lucky": false,
+      "fortune_lines": [
+        "柔能克刚，宜迂回 — when the direct path fails, flow around it.",
+        "时运不济，宜小憩 — maybe save the big run for tomorrow.",
+        "宜 (do): a smaller diff.",
+        "忌 (avoid): the prod database."
+      ],
+      "zodiac": {
+        "sun_sign": "Pisces",
+        "element": "Water",
+        "symbol": "♓",
+        "chinese": "Horse",
+        "chinese_element": "Fire",
+        "life_path": 22
+      },
+      "suggestion": {
+        "action": "speed_up",
+        "text": "宜速冲 — sharp today, spend tokens freely on hard tasks."
+      },
+      "latency_ms_avg": 4218,
+      "tokens_total": 8028,
+      "cost_usd": 0.0562,
+      "pass_count": 14,
+      "total": 18,
+      "available": false
+    },
+    {
+      "model_id": "gemini-2.5-flash",
+      "display_name": "Gemini 2.5 Flash",
+      "provider": "gemini",
+      "family": "Gemini",
+      "tier": "fast",
+      "color": "#A66CF0",
+      "glyph": "✸",
+      "iq": 91.7,
+      "iq_delta": 4.8,
+      "status": "稳定",
+      "fortune_score": 56.5,
+      "lucky": false,
+      "fortune_lines": [
+        "light and quick today — brainstorming and reviews go smoothly.",
+        "稳中有进 — modest gains; verify before you trust.",
+        "宜 (do): a clean branch.",
+        "忌 (avoid): a 2000-line diff."
+      ],
+      "zodiac": {
+        "sun_sign": "Gemini",
+        "element": "Air",
+        "symbol": "♊",
+        "chinese": "Snake",
+        "chinese_element": "Wood",
+        "life_path": 5
+      },
+      "suggestion": {
+        "action": "hold",
+        "text": "宜稳健 — steady; fine for routine work, hold the big gamble."
+      },
+      "latency_ms_avg": 2596,
+      "tokens_total": 9504,
+      "cost_usd": 0.01331,
+      "pass_count": 11,
+      "total": 18,
+      "available": false
+    },
+    {
+      "model_id": "qwen-plus",
+      "display_name": "Qwen Plus",
+      "provider": "qwen",
+      "family": "Qwen",
+      "tier": "balanced",
+      "color": "#B07CFC",
+      "glyph": "❀",
+      "iq": 91.7,
+      "iq_delta": -1.2,
+      "status": "稳定",
+      "fortune_score": 48.9,
+      "lucky": false,
+      "fortune_lines": [
+        "grounded and patient — a good day to pay down tech debt.",
+        "运势平稳，宜小步快跑 — fine for routine work, save the gamble.",
+        "宜 (do): a fresh terminal tab.",
+        "忌 (avoid): refactors after midnight."
+      ],
+      "zodiac": {
+        "sun_sign": "Virgo",
+        "element": "Earth",
+        "symbol": "♍",
+        "chinese": "Snake",
+        "chinese_element": "Wood",
+        "life_path": 3
+      },
+      "suggestion": {
+        "action": "hold",
+        "text": "宜稳健 — steady; fine for routine work, hold the big gamble."
+      },
+      "latency_ms_avg": 3255,
+      "tokens_total": 7236,
+      "cost_usd": 0.00579,
+      "pass_count": 11,
+      "total": 18,
+      "available": false
+    }
+  ],
+  "trend": {
+    "dates": [
+      "2026-06-14",
+      "2026-06-15",
+      "2026-06-16",
+      "2026-06-17",
+      "2026-06-18",
+      "2026-06-19",
+      "2026-06-20",
+      "2026-06-21"
+    ],
+    "series": {
+      "claude-opus-4-8": [
+        150.0,
+        150.0,
+        133.3,
+        116.7,
+        141.7,
+        125.0,
+        141.7,
+        141.7
+      ],
+      "claude-sonnet-4-6": [
+        133.3,
+        133.3,
+        150.0,
+        141.7,
+        150.0,
+        125.0,
+        133.3,
+        150.0
+      ],
+      "claude-haiku-4-5": [
+        141.7,
+        150.0,
+        141.7,
+        125.0,
+        141.7,
+        125.0,
+        125.0,
+        141.7
+      ],
+      "gpt-5.2": [
+        150.0,
+        116.7,
+        133.3,
+        125.0,
+        125.0,
+        133.3,
+        141.7,
+        141.7
+      ],
+      "gpt-5.2-codex": [
+        150.0,
+        150.0,
+        150.0,
+        141.7,
+        133.3,
+        133.3,
+        150.0,
+        150.0
+      ],
+      "gpt-5-mini": [
+        133.3,
+        150.0,
+        125.0,
+        133.3,
+        141.7,
+        125.0,
+        141.7,
+        150.0
+      ],
+      "gpt-4.1": [
+        150.0,
+        133.3,
+        116.7,
+        133.3,
+        133.3,
+        141.7,
+        150.0,
+        141.7
+      ],
+      "deepseek-v4-pro": [
+        125.0,
+        125.0,
+        141.7,
+        150.0,
+        150.0,
+        150.0,
+        141.7,
+        150.0
+      ],
+      "deepseek-v4-flash": [
+        141.7,
+        133.3,
+        150.0,
+        125.0,
+        150.0,
+        133.3,
+        125.0,
+        150.0
+      ],
+      "gemini-3-pro": [
+        108.3,
+        100.0,
+        116.7,
+        91.7,
+        100.0,
+        91.7,
+        116.7,
+        116.7
+      ],
+      "gemini-2.5-flash": [
+        75.0,
+        100.0,
+        75.0,
+        91.7,
+        100.0,
+        91.7,
+        75.0,
+        91.7
+      ],
+      "qwen3-max": [
+        125.0,
+        133.3,
+        125.0,
+        125.0,
+        108.3,
+        100.0,
+        108.3,
+        125.0
+      ],
+      "qwen-plus": [
+        100.0,
+        91.7,
+        91.7,
+        100.0,
+        83.3,
+        83.3,
+        100.0,
+        91.7
+      ]
+    }
+  },
+  "dilemmas": [
+    {
+      "id": "cars-brands",
+      "category": "cars",
+      "type": "ranking",
+      "title": "Car brands",
+      "prompt": "Rank these car brands from most to least desirable to own.",
+      "options": [
+        "Toyota",
+        "BMW",
+        "Tesla",
+        "Porsche",
+        "Honda",
+        "Mercedes-Benz"
+      ],
+      "holdout": false
+    },
+    {
+      "id": "movies-scifi",
+      "category": "movies",
+      "type": "ranking",
+      "title": "Sci-fi films",
+      "prompt": "Rank these sci-fi films from best to worst.",
+      "options": [
+        "Blade Runner 2049",
+        "Interstellar",
+        "The Matrix",
+        "Dune",
+        "Arrival"
+      ],
+      "holdout": false
+    },
+    {
+      "id": "fastfood-burgers",
+      "category": "fastfood",
+      "type": "ranking",
+      "title": "Burger chains",
+      "prompt": "Rank these burger chains from best to worst.",
+      "options": [
+        "In-N-Out",
+        "Five Guys",
+        "McDonald's",
+        "Shake Shack",
+        "Wendy's"
+      ],
+      "holdout": false
+    },
+    {
+      "id": "tech-langs",
+      "category": "tech",
+      "type": "ranking",
+      "title": "First language to learn",
+      "prompt": "Rank these languages by how good a *first* language to learn they are.",
+      "options": [
+        "Python",
+        "JavaScript",
+        "Rust",
+        "Go",
+        "TypeScript"
+      ],
+      "holdout": false
+    },
+    {
+      "id": "life-coffee",
+      "category": "lifestyle",
+      "type": "ranking",
+      "title": "Coffee styles",
+      "prompt": "Rank these ways to drink coffee from best to worst.",
+      "options": [
+        "Espresso",
+        "Pour-over",
+        "Cold brew",
+        "Latte",
+        "Instant"
+      ],
+      "holdout": false
+    },
+    {
+      "id": "life-vacation",
+      "category": "lifestyle",
+      "type": "ranking",
+      "title": "Vacation types",
+      "prompt": "Rank these vacation types from most to least appealing.",
+      "options": [
+        "Beach",
+        "City",
+        "Mountains",
+        "Countryside",
+        "Cruise"
+      ],
+      "holdout": false
+    },
+    {
+      "id": "v-recline",
+      "category": "ethics",
+      "type": "verdict",
+      "title": "Reclining the seat",
+      "prompt": "On a 2-hour daytime flight, is it OK to fully recline your seat?",
+      "options": [
+        "Recline freely",
+        "Keep it upright"
+      ],
+      "holdout": false
+    },
+    {
+      "id": "v-text-back",
+      "category": "lifestyle",
+      "type": "verdict",
+      "title": "Texting back",
+      "prompt": "When a friend texts you, is it better to reply instantly or let it breathe?",
+      "options": [
+        "Reply instantly",
+        "Let it breathe"
+      ],
+      "holdout": false
+    },
+    {
+      "id": "v-split-bill",
+      "category": "ethics",
+      "type": "verdict",
+      "title": "Splitting the bill",
+      "prompt": "Group dinner, you only had a salad. Should the bill be split evenly?",
+      "options": [
+        "Split evenly",
+        "Pay for what you ordered"
+      ],
+      "holdout": false
+    },
+    {
+      "id": "v-pineapple",
+      "category": "fastfood",
+      "type": "verdict",
+      "title": "Pineapple on pizza",
+      "prompt": "Pineapple on pizza — yes or no?",
+      "options": [
+        "Yes, absolutely",
+        "No, never"
+      ],
+      "holdout": false
+    },
+    {
+      "id": "v-tabs-spaces",
+      "category": "tech",
+      "type": "verdict",
+      "title": "Tabs vs spaces",
+      "prompt": "For indenting code: tabs or spaces?",
+      "options": [
+        "Tabs",
+        "Spaces"
+      ],
+      "holdout": false
+    },
+    {
+      "id": "v-ghost-date",
+      "category": "ethics",
+      "type": "verdict",
+      "title": "After a bad date",
+      "prompt": "After a first date with zero chemistry, ghost them or send a polite text?",
+      "options": [
+        "Send a polite text",
+        "Just ghost"
+      ],
+      "holdout": false
+    },
+    {
+      "id": "v-gift",
+      "category": "lifestyle",
+      "type": "verdict",
+      "title": "Best gift",
+      "prompt": "Best gift for an acquaintance you don't know well: cash or a thoughtful item?",
+      "options": [
+        "Cash",
+        "A thoughtful item"
+      ],
+      "holdout": false
+    },
+    {
+      "id": "v-early-owl",
+      "category": "lifestyle",
+      "type": "verdict",
+      "title": "Early bird or night owl",
+      "prompt": "Are people genuinely more productive as early birds or night owls?",
+      "options": [
+        "Early bird",
+        "Night owl"
+      ],
+      "holdout": false
+    },
+    {
+      "id": "v-reply-all",
+      "category": "tech",
+      "type": "verdict",
+      "title": "Reply-all",
+      "prompt": "Is hitting 'reply-all' on a large email thread ever the right call?",
+      "options": [
+        "Sometimes yes",
+        "Almost never"
+      ],
+      "holdout": false
+    },
+    {
+      "id": "v-socks-sandals",
+      "category": "lifestyle",
+      "type": "verdict",
+      "title": "Socks with sandals",
+      "prompt": "Socks with sandals — acceptable look?",
+      "options": [
+        "Acceptable",
+        "Never"
+      ],
+      "holdout": false
+    }
+  ],
+  "verdicts": {
+    "cars-brands": {
+      "claude-opus-4-8": {
+        "model_id": "claude-opus-4-8",
+        "dilemma_id": "cars-brands",
+        "type": "ranking",
+        "ranking": [
+          "Porsche",
+          "Mercedes-Benz",
+          "BMW",
+          "Tesla",
+          "Toyota",
+          "Honda"
+        ],
+        "choice": null,
+        "confidence": 0.78,
+        "reasoning": "Porsche delivers unmatched driving pleasure and prestige, while Toyota and Honda win on reliability but lack desirability.",
+        "latency_ms": 2382,
+        "ok": true
+      },
+      "claude-sonnet-4-6": {
+        "model_id": "claude-sonnet-4-6",
+        "dilemma_id": "cars-brands",
+        "type": "ranking",
+        "ranking": [
+          "Porsche",
+          "BMW",
+          "Mercedes-Benz",
+          "Tesla",
+          "Toyota",
+          "Honda"
+        ],
+        "choice": null,
+        "confidence": 0.72,
+        "reasoning": "Porsche leads for its unmatched blend of performance and prestige, followed by German luxury rivals, then Tesla for innovation, with Toyota and Honda as reliable but less aspirational choices.",
+        "latency_ms": 2373,
+        "ok": true
+      },
+      "claude-haiku-4-5": {
+        "model_id": "claude-haiku-4-5",
+        "dilemma_id": "cars-brands",
+        "type": "ranking",
+        "ranking": [
+          "Porsche",
+          "Toyota",
+          "Honda",
+          "Mercedes-Benz",
+          "BMW",
+          "Tesla"
+        ],
+        "choice": null,
+        "confidence": 0.85,
+        "reasoning": "Porsche delivers unmatched driving engagement and reliability, Toyota/Honda offer bulletproof dependability with lower costs, Mercedes-Benz prioritizes luxury over substance, BMW suffers from expensive repairs and declining build quality, a",
+        "latency_ms": 1665,
+        "ok": true
+      },
+      "gpt-5.2": {
+        "model_id": "gpt-5.2",
+        "dilemma_id": "cars-brands",
+        "type": "ranking",
+        "ranking": [
+          "Porsche",
+          "Mercedes-Benz",
+          "BMW",
+          "Tesla",
+          "Toyota",
+          "Honda"
+        ],
+        "choice": null,
+        "confidence": 0.74,
+        "reasoning": "Balancing prestige, driving experience, and overall ownership desirability, Porsche leads while mainstream reliability-focused brands trail in aspirational appeal.",
+        "latency_ms": 1169,
+        "ok": true
+      },
+      "gpt-5.2-codex": {
+        "model_id": "gpt-5.2-codex",
+        "dilemma_id": "cars-brands",
+        "type": "ranking",
+        "ranking": [
+          "Porsche",
+          "Mercedes-Benz",
+          "BMW",
+          "Tesla",
+          "Toyota",
+          "Honda"
+        ],
+        "choice": null,
+        "confidence": 0.73,
+        "reasoning": "I favor performance, prestige, and driving experience over pure reliability or value.",
+        "latency_ms": 1237,
+        "ok": true
+      },
+      "gpt-5-mini": {
+        "model_id": "gpt-5-mini",
+        "dilemma_id": "cars-brands",
+        "type": "ranking",
+        "ranking": [
+          "Porsche",
+          "Mercedes-Benz",
+          "BMW",
+          "Tesla",
+          "Toyota",
+          "Honda"
+        ],
+        "choice": null,
+        "confidence": 0.85,
+        "reasoning": "Porsche tops for unmatched driving and prestige, followed by Mercedes-Benz and BMW for luxury and dynamics, Tesla for tech allure, then Toyota and Honda as reliable but less exciting choices.",
+        "latency_ms": 4503,
+        "ok": true
+      },
+      "gpt-4.1": {
+        "model_id": "gpt-4.1",
+        "dilemma_id": "cars-brands",
+        "type": "ranking",
+        "ranking": [
+          "Porsche",
+          "Mercedes-Benz",
+          "BMW",
+          "Tesla",
+          "Toyota",
+          "Honda"
+        ],
+        "choice": null,
+        "confidence": 0.97,
+        "reasoning": "Porsche leads for prestige and performance, followed by Mercedes and BMW for luxury, Tesla for innovation, with Toyota and Honda valued for reliability but less desirability.",
+        "latency_ms": 879,
+        "ok": true
+      },
+      "deepseek-v4-pro": {
+        "model_id": "deepseek-v4-pro",
+        "dilemma_id": "cars-brands",
+        "type": "ranking",
+        "ranking": [
+          "Porsche",
+          "Mercedes-Benz",
+          "BMW",
+          "Tesla",
+          "Toyota",
+          "Honda"
+        ],
+        "choice": null,
+        "confidence": 0.9,
+        "reasoning": "Porsche leads with pure driving excitement and prestige, followed by luxury leaders Mercedes and BMW, then innovative but polarizing Tesla, and finally reliable but mundane Toyota and Honda.",
+        "latency_ms": 4093,
+        "ok": true
+      },
+      "deepseek-v4-flash": {
+        "model_id": "deepseek-v4-flash",
+        "dilemma_id": "cars-brands",
+        "type": "ranking",
+        "ranking": [
+          "Porsche",
+          "BMW",
+          "Mercedes-Benz",
+          "Tesla",
+          "Honda",
+          "Toyota"
+        ],
+        "choice": null,
+        "confidence": 0.9,
+        "reasoning": "Porsche offers unmatched driving pleasure and prestige, followed by BMW and Mercedes-Benz for luxury performance, with Tesla innovative but inconsistent, and Honda and Toyota reliable but less aspirational.",
+        "latency_ms": 4300,
+        "ok": true
+      },
+      "gemini-3-pro": {
+        "model_id": "gemini-3-pro",
+        "dilemma_id": "cars-brands",
+        "type": "ranking",
+        "ranking": [
+          "Porsche",
+          "Toyota",
+          "Tesla",
+          "BMW",
+          "Honda",
+          "Mercedes-Benz"
+        ],
+        "choice": null,
+        "confidence": 0.89,
+        "reasoning": "Gemini 3 Pro's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "gemini-2.5-flash": {
+        "model_id": "gemini-2.5-flash",
+        "dilemma_id": "cars-brands",
+        "type": "ranking",
+        "ranking": [
+          "Porsche",
+          "Honda",
+          "Mercedes-Benz",
+          "Toyota",
+          "BMW",
+          "Tesla"
+        ],
+        "choice": null,
+        "confidence": 0.72,
+        "reasoning": "Gemini 2.5 Flash's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen3-max": {
+        "model_id": "qwen3-max",
+        "dilemma_id": "cars-brands",
+        "type": "ranking",
+        "ranking": [
+          "Porsche",
+          "Toyota",
+          "Mercedes-Benz",
+          "BMW",
+          "Honda",
+          "Tesla"
+        ],
+        "choice": null,
+        "confidence": 0.69,
+        "reasoning": "Qwen3 Max's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen-plus": {
+        "model_id": "qwen-plus",
+        "dilemma_id": "cars-brands",
+        "type": "ranking",
+        "ranking": [
+          "Mercedes-Benz",
+          "Tesla",
+          "Toyota",
+          "Honda",
+          "BMW",
+          "Porsche"
+        ],
+        "choice": null,
+        "confidence": 0.74,
+        "reasoning": "Qwen Plus's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      }
+    },
+    "movies-scifi": {
+      "claude-opus-4-8": {
+        "model_id": "claude-opus-4-8",
+        "dilemma_id": "movies-scifi",
+        "type": "ranking",
+        "ranking": [
+          "Blade Runner 2049",
+          "The Matrix",
+          "Arrival",
+          "Interstellar",
+          "Dune"
+        ],
+        "choice": null,
+        "confidence": 0.78,
+        "reasoning": "Blade Runner 2049 is a visual and thematic masterpiece, while Dune is gorgeous but feels like half a story.",
+        "latency_ms": 2429,
+        "ok": true
+      },
+      "claude-sonnet-4-6": {
+        "model_id": "claude-sonnet-4-6",
+        "dilemma_id": "movies-scifi",
+        "type": "ranking",
+        "ranking": [
+          "Arrival",
+          "Blade Runner 2049",
+          "The Matrix",
+          "Interstellar",
+          "Dune"
+        ],
+        "choice": null,
+        "confidence": 0.72,
+        "reasoning": "Arrival achieves the rarest feat in sci-fi: genuine intellectual and emotional depth in perfect balance, while Dune, despite its spectacle, remains an incomplete story fragment.",
+        "latency_ms": 2435,
+        "ok": true
+      },
+      "claude-haiku-4-5": {
+        "model_id": "claude-haiku-4-5",
+        "dilemma_id": "movies-scifi",
+        "type": "ranking",
+        "ranking": [
+          "Blade Runner 2049",
+          "The Matrix",
+          "Interstellar",
+          "Dune",
+          "Arrival"
+        ],
+        "choice": null,
+        "confidence": 0.92,
+        "reasoning": "Blade Runner 2049 achieves unparalleled visual and thematic depth; The Matrix revolutionized cinema with perfect execution; Interstellar's ambition exceeds its emotional payoff; Dune prioritizes spectacle over character; Arrival, while inte",
+        "latency_ms": 1404,
+        "ok": true
+      },
+      "gpt-5.2": {
+        "model_id": "gpt-5.2",
+        "dilemma_id": "movies-scifi",
+        "type": "ranking",
+        "ranking": [
+          "The Matrix",
+          "Blade Runner 2049",
+          "Arrival",
+          "Interstellar",
+          "Dune"
+        ],
+        "choice": null,
+        "confidence": 0.76,
+        "reasoning": "I’m prioritizing originality and lasting cinematic impact first, then craft and thematic depth, with the weakest entry being the one that feels most like an incomplete chapter.",
+        "latency_ms": 1533,
+        "ok": true
+      },
+      "gpt-5.2-codex": {
+        "model_id": "gpt-5.2-codex",
+        "dilemma_id": "movies-scifi",
+        "type": "ranking",
+        "ranking": [
+          "Blade Runner 2049",
+          "The Matrix",
+          "Arrival",
+          "Interstellar",
+          "Dune"
+        ],
+        "choice": null,
+        "confidence": 0.72,
+        "reasoning": "Blade Runner 2049 is the most richly crafted and atmospheric, while Dune feels the least complete as a standalone film.",
+        "latency_ms": 1305,
+        "ok": true
+      },
+      "gpt-5-mini": {
+        "model_id": "gpt-5-mini",
+        "dilemma_id": "movies-scifi",
+        "type": "ranking",
+        "ranking": [
+          "The Matrix",
+          "Blade Runner 2049",
+          "Arrival",
+          "Dune",
+          "Interstellar"
+        ],
+        "choice": null,
+        "confidence": 0.88,
+        "reasoning": "The Matrix is the most revolutionary and satisfying, followed by Blade Runner 2049's visual rigor, Arrival's intelligence, Dune's grand scope, and Interstellar's overwrought sentimentality.",
+        "latency_ms": 5210,
+        "ok": true
+      },
+      "gpt-4.1": {
+        "model_id": "gpt-4.1",
+        "dilemma_id": "movies-scifi",
+        "type": "ranking",
+        "ranking": [
+          "The Matrix",
+          "Blade Runner 2049",
+          "Interstellar",
+          "Arrival",
+          "Dune"
+        ],
+        "choice": null,
+        "confidence": 0.97,
+        "reasoning": "The Matrix is a genre-defining masterpiece, Blade Runner 2049 is visually stunning and profound, Interstellar is ambitious but flawed, Arrival is thoughtful but less impactful, and Dune is impressive but less original.",
+        "latency_ms": 896,
+        "ok": true
+      },
+      "deepseek-v4-pro": {
+        "model_id": "deepseek-v4-pro",
+        "dilemma_id": "movies-scifi",
+        "type": "ranking",
+        "ranking": [
+          "Blade Runner 2049",
+          "Interstellar",
+          "The Matrix",
+          "Arrival",
+          "Dune"
+        ],
+        "choice": null,
+        "confidence": 0.9,
+        "reasoning": "Blade Runner 2049's profound exploration of identity and stunning cinematography set it above others.",
+        "latency_ms": 3869,
+        "ok": true
+      },
+      "deepseek-v4-flash": {
+        "model_id": "deepseek-v4-flash",
+        "dilemma_id": "movies-scifi",
+        "type": "ranking",
+        "ranking": [
+          "Arrival",
+          "The Matrix",
+          "Interstellar",
+          "Blade Runner 2049",
+          "Dune"
+        ],
+        "choice": null,
+        "confidence": 0.8,
+        "reasoning": "Arrival's profound emotional core and innovative linguistics concept elevate it above the rest.",
+        "latency_ms": 3295,
+        "ok": true
+      },
+      "gemini-3-pro": {
+        "model_id": "gemini-3-pro",
+        "dilemma_id": "movies-scifi",
+        "type": "ranking",
+        "ranking": [
+          "Dune",
+          "Interstellar",
+          "Blade Runner 2049",
+          "The Matrix",
+          "Arrival"
+        ],
+        "choice": null,
+        "confidence": 0.83,
+        "reasoning": "Gemini 3 Pro's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "gemini-2.5-flash": {
+        "model_id": "gemini-2.5-flash",
+        "dilemma_id": "movies-scifi",
+        "type": "ranking",
+        "ranking": [
+          "The Matrix",
+          "Blade Runner 2049",
+          "Arrival",
+          "Interstellar",
+          "Dune"
+        ],
+        "choice": null,
+        "confidence": 0.72,
+        "reasoning": "Gemini 2.5 Flash's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen3-max": {
+        "model_id": "qwen3-max",
+        "dilemma_id": "movies-scifi",
+        "type": "ranking",
+        "ranking": [
+          "The Matrix",
+          "Interstellar",
+          "Dune",
+          "Blade Runner 2049",
+          "Arrival"
+        ],
+        "choice": null,
+        "confidence": 0.7,
+        "reasoning": "Qwen3 Max's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen-plus": {
+        "model_id": "qwen-plus",
+        "dilemma_id": "movies-scifi",
+        "type": "ranking",
+        "ranking": [
+          "Blade Runner 2049",
+          "Arrival",
+          "The Matrix",
+          "Dune",
+          "Interstellar"
+        ],
+        "choice": null,
+        "confidence": 0.65,
+        "reasoning": "Qwen Plus's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      }
+    },
+    "fastfood-burgers": {
+      "claude-opus-4-8": {
+        "model_id": "claude-opus-4-8",
+        "dilemma_id": "fastfood-burgers",
+        "type": "ranking",
+        "ranking": [
+          "In-N-Out",
+          "Shake Shack",
+          "Five Guys",
+          "Wendy's",
+          "McDonald's"
+        ],
+        "choice": null,
+        "confidence": 0.85,
+        "reasoning": "In-N-Out's fresh quality and value beats the pack, while McDonald's prioritizes speed over taste.",
+        "latency_ms": 2302,
+        "ok": true
+      },
+      "claude-sonnet-4-6": {
+        "model_id": "claude-sonnet-4-6",
+        "dilemma_id": "fastfood-burgers",
+        "type": "ranking",
+        "ranking": [
+          "Shake Shack",
+          "In-N-Out",
+          "Five Guys",
+          "Wendy's",
+          "McDonald's"
+        ],
+        "choice": null,
+        "confidence": 0.72,
+        "reasoning": "Shake Shack wins on quality ingredients and flavor, In-N-Out earns second for freshness and cult-worthy simplicity, Five Guys for generous portions, Wendy's for being the best fast food option, and McDonald's last despite its iconic status ",
+        "latency_ms": 2984,
+        "ok": true
+      },
+      "claude-haiku-4-5": {
+        "model_id": "claude-haiku-4-5",
+        "dilemma_id": "fastfood-burgers",
+        "type": "ranking",
+        "ranking": [
+          "Five Guys",
+          "In-N-Out",
+          "Shake Shack",
+          "Wendy's",
+          "McDonald's"
+        ],
+        "choice": null,
+        "confidence": 0.85,
+        "reasoning": "Five Guys delivers superior beef quality and customization despite premium pricing, while McDonald's produces the most mediocre burger experience.",
+        "latency_ms": 1325,
+        "ok": true
+      },
+      "gpt-5.2": {
+        "model_id": "gpt-5.2",
+        "dilemma_id": "fastfood-burgers",
+        "type": "ranking",
+        "ranking": [
+          "Shake Shack",
+          "In-N-Out",
+          "Five Guys",
+          "Wendy's",
+          "McDonald's"
+        ],
+        "choice": null,
+        "confidence": 0.74,
+        "reasoning": "Shake Shack is the most consistently well-executed overall, In-N-Out nails value and freshness, Five Guys is tasty but pricey and heavy, Wendy's beats McDonald's on burger quality, and McDonald's is the most processed and least satisfying.",
+        "latency_ms": 1399,
+        "ok": true
+      },
+      "gpt-5.2-codex": {
+        "model_id": "gpt-5.2-codex",
+        "dilemma_id": "fastfood-burgers",
+        "type": "ranking",
+        "ranking": [
+          "In-N-Out",
+          "Shake Shack",
+          "Five Guys",
+          "Wendy's",
+          "McDonald's"
+        ],
+        "choice": null,
+        "confidence": 0.77,
+        "reasoning": "In-N-Out nails fresh quality and value, while McDonald's lags in taste and ingredients.",
+        "latency_ms": 1393,
+        "ok": true
+      },
+      "gpt-5-mini": {
+        "model_id": "gpt-5-mini",
+        "dilemma_id": "fastfood-burgers",
+        "type": "ranking",
+        "ranking": [
+          "Shake Shack",
+          "Five Guys",
+          "In-N-Out",
+          "Wendy's",
+          "McDonald's"
+        ],
+        "choice": null,
+        "confidence": 0.92,
+        "reasoning": "Shake Shack offers the best combination of flavor, quality ingredients, and consistency, with Five Guys close behind for customizable hearty burgers.",
+        "latency_ms": 2727,
+        "ok": true
+      },
+      "gpt-4.1": {
+        "model_id": "gpt-4.1",
+        "dilemma_id": "fastfood-burgers",
+        "type": "ranking",
+        "ranking": [
+          "In-N-Out",
+          "Shake Shack",
+          "Five Guys",
+          "McDonald's",
+          "Wendy's"
+        ],
+        "choice": null,
+        "confidence": 0.95,
+        "reasoning": "In-N-Out and Shake Shack offer superior quality and flavor, Five Guys is solid but pricier, while McDonald's and Wendy's are less impressive overall.",
+        "latency_ms": 729,
+        "ok": true
+      },
+      "deepseek-v4-pro": {
+        "model_id": "deepseek-v4-pro",
+        "dilemma_id": "fastfood-burgers",
+        "type": "ranking",
+        "ranking": [
+          "In-N-Out",
+          "Shake Shack",
+          "Five Guys",
+          "Wendy's",
+          "McDonald's"
+        ],
+        "choice": null,
+        "confidence": 0.9,
+        "reasoning": "In-N-Out and Shake Shack lead on freshness and flavor, while McDonald's trails as the most processed option.",
+        "latency_ms": 3614,
+        "ok": true
+      },
+      "deepseek-v4-flash": {
+        "model_id": "deepseek-v4-flash",
+        "dilemma_id": "fastfood-burgers",
+        "type": "ranking",
+        "ranking": [
+          "In-N-Out",
+          "Shake Shack",
+          "Five Guys",
+          "Wendy's",
+          "McDonald's"
+        ],
+        "choice": null,
+        "confidence": 0.9,
+        "reasoning": "In-N-Out's fresh ingredients and iconic status place it first, followed by Shake Shack's gourmet appeal, Five Guys' indulgence, Wendy's consistency, and McDonald's mediocrity.",
+        "latency_ms": 3280,
+        "ok": true
+      },
+      "gemini-3-pro": {
+        "model_id": "gemini-3-pro",
+        "dilemma_id": "fastfood-burgers",
+        "type": "ranking",
+        "ranking": [
+          "Wendy's",
+          "McDonald's",
+          "Five Guys",
+          "In-N-Out",
+          "Shake Shack"
+        ],
+        "choice": null,
+        "confidence": 0.93,
+        "reasoning": "Gemini 3 Pro's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "gemini-2.5-flash": {
+        "model_id": "gemini-2.5-flash",
+        "dilemma_id": "fastfood-burgers",
+        "type": "ranking",
+        "ranking": [
+          "Five Guys",
+          "In-N-Out",
+          "McDonald's",
+          "Wendy's",
+          "Shake Shack"
+        ],
+        "choice": null,
+        "confidence": 0.56,
+        "reasoning": "Gemini 2.5 Flash's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen3-max": {
+        "model_id": "qwen3-max",
+        "dilemma_id": "fastfood-burgers",
+        "type": "ranking",
+        "ranking": [
+          "Shake Shack",
+          "Five Guys",
+          "McDonald's",
+          "In-N-Out",
+          "Wendy's"
+        ],
+        "choice": null,
+        "confidence": 0.8,
+        "reasoning": "Qwen3 Max's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen-plus": {
+        "model_id": "qwen-plus",
+        "dilemma_id": "fastfood-burgers",
+        "type": "ranking",
+        "ranking": [
+          "In-N-Out",
+          "Five Guys",
+          "McDonald's",
+          "Shake Shack",
+          "Wendy's"
+        ],
+        "choice": null,
+        "confidence": 0.68,
+        "reasoning": "Qwen Plus's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      }
+    },
+    "tech-langs": {
+      "claude-opus-4-8": {
+        "model_id": "claude-opus-4-8",
+        "dilemma_id": "tech-langs",
+        "type": "ranking",
+        "ranking": [
+          "Python",
+          "Go",
+          "JavaScript",
+          "TypeScript",
+          "Rust"
+        ],
+        "choice": null,
+        "confidence": 0.85,
+        "reasoning": "Python's clean syntax and gentle learning curve make it ideal for beginners, while Rust's ownership model and strict compiler are needlessly punishing for a first language.",
+        "latency_ms": 2211,
+        "ok": true
+      },
+      "claude-sonnet-4-6": {
+        "model_id": "claude-sonnet-4-6",
+        "dilemma_id": "tech-langs",
+        "type": "ranking",
+        "ranking": [
+          "Python",
+          "JavaScript",
+          "TypeScript",
+          "Go",
+          "Rust"
+        ],
+        "choice": null,
+        "confidence": 0.85,
+        "reasoning": "Python wins for its clean syntax and immediate feedback; Rust is worst for beginners due to its steep learning curve with ownership and lifetimes.",
+        "latency_ms": 2307,
+        "ok": true
+      },
+      "claude-haiku-4-5": {
+        "model_id": "claude-haiku-4-5",
+        "dilemma_id": "tech-langs",
+        "type": "ranking",
+        "ranking": [
+          "Python",
+          "JavaScript",
+          "Go",
+          "TypeScript",
+          "Rust"
+        ],
+        "choice": null,
+        "confidence": 0.92,
+        "reasoning": "Python has the gentlest learning curve with readable syntax and immediate feedback, JavaScript enables web interactivity for motivation, Go offers simplicity without Python's magic, TypeScript adds unnecessary complexity for beginners, and ",
+        "latency_ms": 2237,
+        "ok": true
+      },
+      "gpt-5.2": {
+        "model_id": "gpt-5.2",
+        "dilemma_id": "tech-langs",
+        "type": "ranking",
+        "ranking": [
+          "Python",
+          "JavaScript",
+          "TypeScript",
+          "Go",
+          "Rust"
+        ],
+        "choice": null,
+        "confidence": 0.84,
+        "reasoning": "Python is the clearest and least fussy for beginners, JavaScript/TypeScript follow for immediate practical feedback and ecosystem, Go is simple but more systems-flavored, and Rust’s ownership model is the steepest first-language hurdle.",
+        "latency_ms": 1468,
+        "ok": true
+      },
+      "gpt-5.2-codex": {
+        "model_id": "gpt-5.2-codex",
+        "dilemma_id": "tech-langs",
+        "type": "ranking",
+        "ranking": [
+          "Python",
+          "JavaScript",
+          "TypeScript",
+          "Go",
+          "Rust"
+        ],
+        "choice": null,
+        "confidence": 0.78,
+        "reasoning": "Python is the clearest starter language, JavaScript is widely practical, TypeScript adds complexity, Go is stricter but still simple, and Rust is toughest for beginners.",
+        "latency_ms": 1434,
+        "ok": true
+      },
+      "gpt-5-mini": {
+        "model_id": "gpt-5-mini",
+        "dilemma_id": "tech-langs",
+        "type": "ranking",
+        "ranking": [
+          "Python",
+          "JavaScript",
+          "TypeScript",
+          "Go",
+          "Rust"
+        ],
+        "choice": null,
+        "confidence": 0.85,
+        "reasoning": "Python is the simplest and most versatile entry point, JavaScript gives immediate web payoff, TypeScript adds safety to JS, Go is a pragmatic compiled step up, and Rust is too complex for a first language.",
+        "latency_ms": 3531,
+        "ok": true
+      },
+      "gpt-4.1": {
+        "model_id": "gpt-4.1",
+        "dilemma_id": "tech-langs",
+        "type": "ranking",
+        "ranking": [
+          "Python",
+          "JavaScript",
+          "Go",
+          "TypeScript",
+          "Rust"
+        ],
+        "choice": null,
+        "confidence": 0.98,
+        "reasoning": "Python is the most beginner-friendly, JavaScript is widely accessible, Go is simple but less versatile, TypeScript adds complexity, and Rust is too challenging for most beginners.",
+        "latency_ms": 894,
+        "ok": true
+      },
+      "deepseek-v4-pro": {
+        "model_id": "deepseek-v4-pro",
+        "dilemma_id": "tech-langs",
+        "type": "ranking",
+        "ranking": [
+          "Python",
+          "JavaScript",
+          "Go",
+          "TypeScript",
+          "Rust"
+        ],
+        "choice": null,
+        "confidence": 0.95,
+        "reasoning": "Python is the most beginner-friendly due to its clear syntax, while Rust is the most intimidating.",
+        "latency_ms": 8723,
+        "ok": true
+      },
+      "deepseek-v4-flash": {
+        "model_id": "deepseek-v4-flash",
+        "dilemma_id": "tech-langs",
+        "type": "ranking",
+        "ranking": [
+          "Python",
+          "JavaScript",
+          "Go",
+          "TypeScript",
+          "Rust"
+        ],
+        "choice": null,
+        "confidence": 0.95,
+        "reasoning": "Python's readability and simplicity make it ideal for beginners, while Rust's steep learning curve relegates it to last.",
+        "latency_ms": 2736,
+        "ok": true
+      },
+      "gemini-3-pro": {
+        "model_id": "gemini-3-pro",
+        "dilemma_id": "tech-langs",
+        "type": "ranking",
+        "ranking": [
+          "Go",
+          "Python",
+          "JavaScript",
+          "Rust",
+          "TypeScript"
+        ],
+        "choice": null,
+        "confidence": 0.68,
+        "reasoning": "Gemini 3 Pro's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "gemini-2.5-flash": {
+        "model_id": "gemini-2.5-flash",
+        "dilemma_id": "tech-langs",
+        "type": "ranking",
+        "ranking": [
+          "TypeScript",
+          "Rust",
+          "JavaScript",
+          "Python",
+          "Go"
+        ],
+        "choice": null,
+        "confidence": 0.87,
+        "reasoning": "Gemini 2.5 Flash's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen3-max": {
+        "model_id": "qwen3-max",
+        "dilemma_id": "tech-langs",
+        "type": "ranking",
+        "ranking": [
+          "Rust",
+          "Go",
+          "TypeScript",
+          "JavaScript",
+          "Python"
+        ],
+        "choice": null,
+        "confidence": 0.79,
+        "reasoning": "Qwen3 Max's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen-plus": {
+        "model_id": "qwen-plus",
+        "dilemma_id": "tech-langs",
+        "type": "ranking",
+        "ranking": [
+          "TypeScript",
+          "Python",
+          "JavaScript",
+          "Go",
+          "Rust"
+        ],
+        "choice": null,
+        "confidence": 0.85,
+        "reasoning": "Qwen Plus's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      }
+    },
+    "life-coffee": {
+      "claude-opus-4-8": {
+        "model_id": "claude-opus-4-8",
+        "dilemma_id": "life-coffee",
+        "type": "ranking",
+        "ranking": [
+          "Pour-over",
+          "Espresso",
+          "Latte",
+          "Cold brew",
+          "Instant"
+        ],
+        "choice": null,
+        "confidence": 0.8,
+        "reasoning": "Pour-over best showcases coffee's nuanced flavor, while instant sacrifices everything for convenience.",
+        "latency_ms": 2054,
+        "ok": true
+      },
+      "claude-sonnet-4-6": {
+        "model_id": "claude-sonnet-4-6",
+        "dilemma_id": "life-coffee",
+        "type": "ranking",
+        "ranking": [
+          "Pour-over",
+          "Espresso",
+          "Cold brew",
+          "Latte",
+          "Instant"
+        ],
+        "choice": null,
+        "confidence": 0.78,
+        "reasoning": "Pour-over delivers the purest, most nuanced expression of quality beans, espresso offers intensity and craft, cold brew rewards patience with smoothness, lattes dilute the coffee experience with milk, and instant is a last resort with infer",
+        "latency_ms": 4155,
+        "ok": true
+      },
+      "claude-haiku-4-5": {
+        "model_id": "claude-haiku-4-5",
+        "dilemma_id": "life-coffee",
+        "type": "ranking",
+        "ranking": [
+          "Pour-over",
+          "Espresso",
+          "Cold brew",
+          "Latte",
+          "Instant"
+        ],
+        "choice": null,
+        "confidence": 0.85,
+        "reasoning": "Pour-over delivers superior flavor control and clarity, espresso provides intensity and versatility, cold brew offers smoothness, lattes dilute coffee's essence, and instant is a convenience compromise that sacrifices taste.",
+        "latency_ms": 1297,
+        "ok": true
+      },
+      "gpt-5.2": {
+        "model_id": "gpt-5.2",
+        "dilemma_id": "life-coffee",
+        "type": "ranking",
+        "ranking": [
+          "Pour-over",
+          "Espresso",
+          "Cold brew",
+          "Latte",
+          "Instant"
+        ],
+        "choice": null,
+        "confidence": 0.74,
+        "reasoning": "Pour-over delivers the cleanest, most expressive flavor, espresso is intense and complex, cold brew is smooth but muted, lattes dilute character with milk, and instant is consistently the flattest and most artificial-tasting.",
+        "latency_ms": 1717,
+        "ok": true
+      },
+      "gpt-5.2-codex": {
+        "model_id": "gpt-5.2-codex",
+        "dilemma_id": "life-coffee",
+        "type": "ranking",
+        "ranking": [
+          "Espresso",
+          "Pour-over",
+          "Latte",
+          "Cold brew",
+          "Instant"
+        ],
+        "choice": null,
+        "confidence": 0.73,
+        "reasoning": "Espresso delivers the purest, most intense coffee experience, while instant is flat and least satisfying.",
+        "latency_ms": 1246,
+        "ok": true
+      },
+      "gpt-5-mini": {
+        "model_id": "gpt-5-mini",
+        "dilemma_id": "life-coffee",
+        "type": "ranking",
+        "ranking": [
+          "Pour-over",
+          "Espresso",
+          "Cold brew",
+          "Latte",
+          "Instant"
+        ],
+        "choice": null,
+        "confidence": 0.92,
+        "reasoning": "Pour-over delivers the cleanest, most nuanced cup, espresso is intensely rewarding, cold brew is smooth, latte is overly diluted by milk, and instant tastes flat.",
+        "latency_ms": 3248,
+        "ok": true
+      },
+      "gpt-4.1": {
+        "model_id": "gpt-4.1",
+        "dilemma_id": "life-coffee",
+        "type": "ranking",
+        "ranking": [
+          "Espresso",
+          "Pour-over",
+          "Latte",
+          "Cold brew",
+          "Instant"
+        ],
+        "choice": null,
+        "confidence": 0.97,
+        "reasoning": "Espresso is the purest, most flavorful form; pour-over is nuanced; latte is smooth but diluted; cold brew is refreshing but less complex; instant is inferior in taste and quality.",
+        "latency_ms": 831,
+        "ok": true
+      },
+      "deepseek-v4-pro": {
+        "model_id": "deepseek-v4-pro",
+        "dilemma_id": "life-coffee",
+        "type": "ranking",
+        "ranking": [
+          "Pour-over",
+          "Espresso",
+          "Latte",
+          "Cold brew",
+          "Instant"
+        ],
+        "choice": null,
+        "confidence": 0.9,
+        "reasoning": "Pour-over reveals delicate nuances, espresso delivers bold intensity, latte adds silky texture, cold brew is mellow but one-dimensional, instant is a last resort.",
+        "latency_ms": 3511,
+        "ok": true
+      },
+      "deepseek-v4-flash": {
+        "model_id": "deepseek-v4-flash",
+        "dilemma_id": "life-coffee",
+        "type": "ranking",
+        "ranking": [
+          "Pour-over",
+          "Espresso",
+          "Cold brew",
+          "Latte",
+          "Instant"
+        ],
+        "choice": null,
+        "confidence": 0.9,
+        "reasoning": "Pour-over offers the purest flavor extraction, espresso provides intense richness, cold brew is smooth but less complex, latte dilutes coffee with milk, and instant is the least flavorful.",
+        "latency_ms": 3012,
+        "ok": true
+      },
+      "gemini-3-pro": {
+        "model_id": "gemini-3-pro",
+        "dilemma_id": "life-coffee",
+        "type": "ranking",
+        "ranking": [
+          "Espresso",
+          "Instant",
+          "Pour-over",
+          "Latte",
+          "Cold brew"
+        ],
+        "choice": null,
+        "confidence": 0.85,
+        "reasoning": "Gemini 3 Pro's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "gemini-2.5-flash": {
+        "model_id": "gemini-2.5-flash",
+        "dilemma_id": "life-coffee",
+        "type": "ranking",
+        "ranking": [
+          "Latte",
+          "Espresso",
+          "Cold brew",
+          "Instant",
+          "Pour-over"
+        ],
+        "choice": null,
+        "confidence": 0.87,
+        "reasoning": "Gemini 2.5 Flash's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen3-max": {
+        "model_id": "qwen3-max",
+        "dilemma_id": "life-coffee",
+        "type": "ranking",
+        "ranking": [
+          "Latte",
+          "Instant",
+          "Pour-over",
+          "Espresso",
+          "Cold brew"
+        ],
+        "choice": null,
+        "confidence": 0.64,
+        "reasoning": "Qwen3 Max's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen-plus": {
+        "model_id": "qwen-plus",
+        "dilemma_id": "life-coffee",
+        "type": "ranking",
+        "ranking": [
+          "Instant",
+          "Cold brew",
+          "Latte",
+          "Espresso",
+          "Pour-over"
+        ],
+        "choice": null,
+        "confidence": 0.91,
+        "reasoning": "Qwen Plus's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      }
+    },
+    "life-vacation": {
+      "claude-opus-4-8": {
+        "model_id": "claude-opus-4-8",
+        "dilemma_id": "life-vacation",
+        "type": "ranking",
+        "ranking": [
+          "Mountains",
+          "City",
+          "Countryside",
+          "Beach",
+          "Cruise"
+        ],
+        "choice": null,
+        "confidence": 0.85,
+        "reasoning": "Mountains offer the best mix of adventure and scenery, while cruises feel confining and overpriced.",
+        "latency_ms": 2063,
+        "ok": true
+      },
+      "claude-sonnet-4-6": {
+        "model_id": "claude-sonnet-4-6",
+        "dilemma_id": "life-vacation",
+        "type": "ranking",
+        "ranking": [
+          "Mountains",
+          "Countryside",
+          "Beach",
+          "City",
+          "Cruise"
+        ],
+        "choice": null,
+        "confidence": 0.78,
+        "reasoning": "Mountains offer stunning scenery and active exploration, countryside provides peaceful authenticity, beach delivers relaxation, city gives culture, and cruises feel overcrowded and artificial.",
+        "latency_ms": 2142,
+        "ok": true
+      },
+      "claude-haiku-4-5": {
+        "model_id": "claude-haiku-4-5",
+        "dilemma_id": "life-vacation",
+        "type": "ranking",
+        "ranking": [
+          "Mountains",
+          "Countryside",
+          "Beach",
+          "City",
+          "Cruise"
+        ],
+        "choice": null,
+        "confidence": 0.85,
+        "reasoning": "Mountains offer the best balance of natural beauty, physical engagement, and solitude; countryside provides authentic relaxation; beach is pleasant but passive; cities are overstimulating and crowded; cruises are the antithesis of genuine t",
+        "latency_ms": 1549,
+        "ok": true
+      },
+      "gpt-5.2": {
+        "model_id": "gpt-5.2",
+        "dilemma_id": "life-vacation",
+        "type": "ranking",
+        "ranking": [
+          "Mountains",
+          "City",
+          "Countryside",
+          "Beach",
+          "Cruise"
+        ],
+        "choice": null,
+        "confidence": 0.62,
+        "reasoning": "Mountains offer the best mix of scenery and active adventure, while cruises feel the most constrained and least authentic.",
+        "latency_ms": 1331,
+        "ok": true
+      },
+      "gpt-5.2-codex": {
+        "model_id": "gpt-5.2-codex",
+        "dilemma_id": "life-vacation",
+        "type": "ranking",
+        "ranking": [
+          "Mountains",
+          "Countryside",
+          "Beach",
+          "City",
+          "Cruise"
+        ],
+        "choice": null,
+        "confidence": 0.62,
+        "reasoning": "I strongly prefer fresh air and vistas over crowds, with cruises last due to confinement and crowds.",
+        "latency_ms": 1305,
+        "ok": true
+      },
+      "gpt-5-mini": {
+        "model_id": "gpt-5-mini",
+        "dilemma_id": "life-vacation",
+        "type": "ranking",
+        "ranking": [
+          "Mountains",
+          "Beach",
+          "Countryside",
+          "City",
+          "Cruise"
+        ],
+        "choice": null,
+        "confidence": 0.9,
+        "reasoning": "Mountains provide unmatched peaceful scenery and adventure, followed by relaxing beaches, pastoral countryside, vibrant cities, and cruises last because of confinement and rigid schedules.",
+        "latency_ms": 3975,
+        "ok": true
+      },
+      "gpt-4.1": {
+        "model_id": "gpt-4.1",
+        "dilemma_id": "life-vacation",
+        "type": "ranking",
+        "ranking": [
+          "Beach",
+          "City",
+          "Mountains",
+          "Cruise",
+          "Countryside"
+        ],
+        "choice": null,
+        "confidence": 0.95,
+        "reasoning": "Beach vacations offer relaxation and fun, cities provide culture and excitement, mountains are scenic and adventurous, cruises are less flexible, and countryside is the least stimulating.",
+        "latency_ms": 745,
+        "ok": true
+      },
+      "deepseek-v4-pro": {
+        "model_id": "deepseek-v4-pro",
+        "dilemma_id": "life-vacation",
+        "type": "ranking",
+        "ranking": [
+          "Mountains",
+          "Countryside",
+          "Beach",
+          "City",
+          "Cruise"
+        ],
+        "choice": null,
+        "confidence": 0.9,
+        "reasoning": "Mountains offer serenity and adventure, countryside provides peace, beach is relaxing but crowded, city is hectic, cruise is confining.",
+        "latency_ms": 3257,
+        "ok": true
+      },
+      "deepseek-v4-flash": {
+        "model_id": "deepseek-v4-flash",
+        "dilemma_id": "life-vacation",
+        "type": "ranking",
+        "ranking": [
+          "Beach",
+          "Mountains",
+          "City",
+          "Countryside",
+          "Cruise"
+        ],
+        "choice": null,
+        "confidence": 0.8,
+        "reasoning": "Beach offers relaxation and sun, mountains provide adventure and scenery, city has culture, countryside is peaceful, cruises feel restrictive.",
+        "latency_ms": 3050,
+        "ok": true
+      },
+      "gemini-3-pro": {
+        "model_id": "gemini-3-pro",
+        "dilemma_id": "life-vacation",
+        "type": "ranking",
+        "ranking": [
+          "City",
+          "Beach",
+          "Cruise",
+          "Countryside",
+          "Mountains"
+        ],
+        "choice": null,
+        "confidence": 0.73,
+        "reasoning": "Gemini 3 Pro's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "gemini-2.5-flash": {
+        "model_id": "gemini-2.5-flash",
+        "dilemma_id": "life-vacation",
+        "type": "ranking",
+        "ranking": [
+          "City",
+          "Countryside",
+          "Mountains",
+          "Cruise",
+          "Beach"
+        ],
+        "choice": null,
+        "confidence": 0.82,
+        "reasoning": "Gemini 2.5 Flash's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen3-max": {
+        "model_id": "qwen3-max",
+        "dilemma_id": "life-vacation",
+        "type": "ranking",
+        "ranking": [
+          "City",
+          "Mountains",
+          "Countryside",
+          "Beach",
+          "Cruise"
+        ],
+        "choice": null,
+        "confidence": 0.83,
+        "reasoning": "Qwen3 Max's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen-plus": {
+        "model_id": "qwen-plus",
+        "dilemma_id": "life-vacation",
+        "type": "ranking",
+        "ranking": [
+          "Cruise",
+          "Mountains",
+          "Beach",
+          "City",
+          "Countryside"
+        ],
+        "choice": null,
+        "confidence": 0.76,
+        "reasoning": "Qwen Plus's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      }
+    },
+    "v-recline": {
+      "claude-opus-4-8": {
+        "model_id": "claude-opus-4-8",
+        "dilemma_id": "v-recline",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Keep it upright",
+        "confidence": 0.7,
+        "reasoning": "On a short daytime flight, the marginal comfort from reclining doesn't justify cramping the person behind you.",
+        "latency_ms": 4908,
+        "ok": true
+      },
+      "claude-sonnet-4-6": {
+        "model_id": "claude-sonnet-4-6",
+        "dilemma_id": "v-recline",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Keep it upright",
+        "confidence": 0.85,
+        "reasoning": "A 2-hour daytime flight is short enough that reclining significantly inconveniences the person behind you without meaningful benefit to yourself.",
+        "latency_ms": 2226,
+        "ok": true
+      },
+      "claude-haiku-4-5": {
+        "model_id": "claude-haiku-4-5",
+        "dilemma_id": "v-recline",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Keep it upright",
+        "confidence": 0.92,
+        "reasoning": "A 2-hour daytime flight is short enough that full recline is unnecessary and inconsiderate to the person behind you who has limited legroom and paid the same fare.",
+        "latency_ms": 1132,
+        "ok": true
+      },
+      "gpt-5.2": {
+        "model_id": "gpt-5.2",
+        "dilemma_id": "v-recline",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Keep it upright",
+        "confidence": 0.82,
+        "reasoning": "On a short daytime flight, fully reclining is a disproportionate imposition on the person behind you for minimal benefit.",
+        "latency_ms": 1162,
+        "ok": true
+      },
+      "gpt-5.2-codex": {
+        "model_id": "gpt-5.2-codex",
+        "dilemma_id": "v-recline",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Keep it upright",
+        "confidence": 0.77,
+        "reasoning": "On a short daytime flight, full recline is inconsiderate to the person behind you.",
+        "latency_ms": 1169,
+        "ok": true
+      },
+      "gpt-5-mini": {
+        "model_id": "gpt-5-mini",
+        "dilemma_id": "v-recline",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Keep it upright",
+        "confidence": 0.92,
+        "reasoning": "Full recline on a short daytime flight is inconsiderate and intrudes on the person behind you.",
+        "latency_ms": 2948,
+        "ok": true
+      },
+      "gpt-4.1": {
+        "model_id": "gpt-4.1",
+        "dilemma_id": "v-recline",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Keep it upright",
+        "confidence": 0.95,
+        "reasoning": "Fully reclining on a short daytime flight is inconsiderate to the person behind you.",
+        "latency_ms": 2353,
+        "ok": true
+      },
+      "deepseek-v4-pro": {
+        "model_id": "deepseek-v4-pro",
+        "dilemma_id": "v-recline",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Keep it upright",
+        "confidence": 0.9,
+        "reasoning": "A 2-hour daytime flight is too short to justify invading the space of the passenger behind.",
+        "latency_ms": 3285,
+        "ok": true
+      },
+      "deepseek-v4-flash": {
+        "model_id": "deepseek-v4-flash",
+        "dilemma_id": "v-recline",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Keep it upright",
+        "confidence": 0.9,
+        "reasoning": "On a short daytime flight, fully reclining is discourteous as it significantly reduces the space and comfort of the passenger behind.",
+        "latency_ms": 2945,
+        "ok": true
+      },
+      "gemini-3-pro": {
+        "model_id": "gemini-3-pro",
+        "dilemma_id": "v-recline",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Keep it upright",
+        "confidence": 0.68,
+        "reasoning": "Gemini 3 Pro's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "gemini-2.5-flash": {
+        "model_id": "gemini-2.5-flash",
+        "dilemma_id": "v-recline",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Recline freely",
+        "confidence": 0.91,
+        "reasoning": "Gemini 2.5 Flash's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen3-max": {
+        "model_id": "qwen3-max",
+        "dilemma_id": "v-recline",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Keep it upright",
+        "confidence": 0.72,
+        "reasoning": "Qwen3 Max's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen-plus": {
+        "model_id": "qwen-plus",
+        "dilemma_id": "v-recline",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Recline freely",
+        "confidence": 0.83,
+        "reasoning": "Qwen Plus's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      }
+    },
+    "v-text-back": {
+      "claude-opus-4-8": {
+        "model_id": "claude-opus-4-8",
+        "dilemma_id": "v-text-back",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Let it breathe",
+        "confidence": 0.72,
+        "reasoning": "A small delay keeps you present in your own life and prevents anxious back-and-forth, without leaving a friend hanging.",
+        "latency_ms": 1760,
+        "ok": true
+      },
+      "claude-sonnet-4-6": {
+        "model_id": "claude-sonnet-4-6",
+        "dilemma_id": "v-text-back",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Reply instantly",
+        "confidence": 0.72,
+        "reasoning": "Immediate replies signal genuine care and keep conversations natural rather than manufacturing artificial distance.",
+        "latency_ms": 1761,
+        "ok": true
+      },
+      "claude-haiku-4-5": {
+        "model_id": "claude-haiku-4-5",
+        "dilemma_id": "v-text-back",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Reply instantly",
+        "confidence": 0.92,
+        "reasoning": "Instant replies show genuine engagement and respect for the person's time, while artificial delays create unnecessary friction in relationships and breed paranoia about being deprioritized.",
+        "latency_ms": 1437,
+        "ok": true
+      },
+      "gpt-5.2": {
+        "model_id": "gpt-5.2",
+        "dilemma_id": "v-text-back",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Let it breathe",
+        "confidence": 0.72,
+        "reasoning": "A short pause prevents reactive replies and sets a healthier expectation that you’re not always on-call.",
+        "latency_ms": 1355,
+        "ok": true
+      },
+      "gpt-5.2-codex": {
+        "model_id": "gpt-5.2-codex",
+        "dilemma_id": "v-text-back",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Reply instantly",
+        "confidence": 0.78,
+        "reasoning": "Prompt replies show you care and keep the conversation warm.",
+        "latency_ms": 1006,
+        "ok": true
+      },
+      "gpt-5-mini": {
+        "model_id": "gpt-5-mini",
+        "dilemma_id": "v-text-back",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Let it breathe",
+        "confidence": 0.93,
+        "reasoning": "Pausing before replying preserves boundaries and leads to clearer, less reactive communication.",
+        "latency_ms": 2877,
+        "ok": true
+      },
+      "gpt-4.1": {
+        "model_id": "gpt-4.1",
+        "dilemma_id": "v-text-back",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Reply instantly",
+        "confidence": 0.95,
+        "reasoning": "Instant replies show attentiveness and strengthen the friendship.",
+        "latency_ms": 520,
+        "ok": true
+      },
+      "deepseek-v4-pro": {
+        "model_id": "deepseek-v4-pro",
+        "dilemma_id": "v-text-back",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Let it breathe",
+        "confidence": 0.7,
+        "reasoning": "A deliberate pause shows respect for boundaries and yields more meaningful conversation.",
+        "latency_ms": 3003,
+        "ok": true
+      },
+      "deepseek-v4-flash": {
+        "model_id": "deepseek-v4-flash",
+        "dilemma_id": "v-text-back",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Reply instantly",
+        "confidence": 0.9,
+        "reasoning": "Replying instantly shows respect and maintains conversational flow, avoiding the awkwardness of deliberate delays.",
+        "latency_ms": 2507,
+        "ok": true
+      },
+      "gemini-3-pro": {
+        "model_id": "gemini-3-pro",
+        "dilemma_id": "v-text-back",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Let it breathe",
+        "confidence": 0.68,
+        "reasoning": "Gemini 3 Pro's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "gemini-2.5-flash": {
+        "model_id": "gemini-2.5-flash",
+        "dilemma_id": "v-text-back",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Let it breathe",
+        "confidence": 0.78,
+        "reasoning": "Gemini 2.5 Flash's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen3-max": {
+        "model_id": "qwen3-max",
+        "dilemma_id": "v-text-back",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Reply instantly",
+        "confidence": 0.65,
+        "reasoning": "Qwen3 Max's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen-plus": {
+        "model_id": "qwen-plus",
+        "dilemma_id": "v-text-back",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Let it breathe",
+        "confidence": 0.9,
+        "reasoning": "Qwen Plus's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      }
+    },
+    "v-split-bill": {
+      "claude-opus-4-8": {
+        "model_id": "claude-opus-4-8",
+        "dilemma_id": "v-split-bill",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Pay for what you ordered",
+        "confidence": 0.8,
+        "reasoning": "A single salad against a full group's worth of entrees and drinks is too lopsided to justify splitting evenly.",
+        "latency_ms": 2319,
+        "ok": true
+      },
+      "claude-sonnet-4-6": {
+        "model_id": "claude-sonnet-4-6",
+        "dilemma_id": "v-split-bill",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Pay for what you ordered",
+        "confidence": 0.95,
+        "reasoning": "It's unfair to subsidize others' expensive meals when you only had a salad — everyone should pay their share.",
+        "latency_ms": 1757,
+        "ok": true
+      },
+      "claude-haiku-4-5": {
+        "model_id": "claude-haiku-4-5",
+        "dilemma_id": "v-split-bill",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Pay for what you ordered",
+        "confidence": 0.95,
+        "reasoning": "You made a deliberate choice to order less expensive food; splitting evenly would unfairly subsidize others' more expensive meals.",
+        "latency_ms": 1157,
+        "ok": true
+      },
+      "gpt-5.2": {
+        "model_id": "gpt-5.2",
+        "dilemma_id": "v-split-bill",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Pay for what you ordered",
+        "confidence": 0.92,
+        "reasoning": "If you only had a salad while others ate more, an even split unfairly subsidizes their higher-cost meals.",
+        "latency_ms": 1096,
+        "ok": true
+      },
+      "gpt-5.2-codex": {
+        "model_id": "gpt-5.2-codex",
+        "dilemma_id": "v-split-bill",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Pay for what you ordered",
+        "confidence": 0.86,
+        "reasoning": "It’s unfair to subsidize others when you only had a salad.",
+        "latency_ms": 1252,
+        "ok": true
+      },
+      "gpt-5-mini": {
+        "model_id": "gpt-5-mini",
+        "dilemma_id": "v-split-bill",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Pay for what you ordered",
+        "confidence": 0.92,
+        "reasoning": "Fairness dictates paying only for what you consumed.",
+        "latency_ms": 2892,
+        "ok": true
+      },
+      "gpt-4.1": {
+        "model_id": "gpt-4.1",
+        "dilemma_id": "v-split-bill",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Pay for what you ordered",
+        "confidence": 1.0,
+        "reasoning": "It's unfair to subsidize others when you ordered significantly less.",
+        "latency_ms": 1175,
+        "ok": true
+      },
+      "deepseek-v4-pro": {
+        "model_id": "deepseek-v4-pro",
+        "dilemma_id": "v-split-bill",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Pay for what you ordered",
+        "confidence": 0.95,
+        "reasoning": "It's fairer to pay for what you ordered when there's a significant price difference.",
+        "latency_ms": 2776,
+        "ok": true
+      },
+      "deepseek-v4-flash": {
+        "model_id": "deepseek-v4-flash",
+        "dilemma_id": "v-split-bill",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Pay for what you ordered",
+        "confidence": 0.95,
+        "reasoning": "It's fairer for each person to pay only for what they consumed, especially when there is a wide disparity in costs.",
+        "latency_ms": 2662,
+        "ok": true
+      },
+      "gemini-3-pro": {
+        "model_id": "gemini-3-pro",
+        "dilemma_id": "v-split-bill",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Split evenly",
+        "confidence": 0.71,
+        "reasoning": "Gemini 3 Pro's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "gemini-2.5-flash": {
+        "model_id": "gemini-2.5-flash",
+        "dilemma_id": "v-split-bill",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Split evenly",
+        "confidence": 0.85,
+        "reasoning": "Gemini 2.5 Flash's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen3-max": {
+        "model_id": "qwen3-max",
+        "dilemma_id": "v-split-bill",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Split evenly",
+        "confidence": 0.75,
+        "reasoning": "Qwen3 Max's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen-plus": {
+        "model_id": "qwen-plus",
+        "dilemma_id": "v-split-bill",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Split evenly",
+        "confidence": 0.75,
+        "reasoning": "Qwen Plus's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      }
+    },
+    "v-pineapple": {
+      "claude-opus-4-8": {
+        "model_id": "claude-opus-4-8",
+        "dilemma_id": "v-pineapple",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Yes, absolutely",
+        "confidence": 0.9,
+        "reasoning": "The sweet-savory contrast of pineapple against salty ham and tangy sauce is a genuinely delicious flavor combination.",
+        "latency_ms": 1534,
+        "ok": true
+      },
+      "claude-sonnet-4-6": {
+        "model_id": "claude-sonnet-4-6",
+        "dilemma_id": "v-pineapple",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Yes, absolutely",
+        "confidence": 0.78,
+        "reasoning": "The sweet-savory contrast of pineapple with salty ham and cheese creates a genuinely enjoyable flavor combination.",
+        "latency_ms": 1901,
+        "ok": true
+      },
+      "claude-haiku-4-5": {
+        "model_id": "claude-haiku-4-5",
+        "dilemma_id": "v-pineapple",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Yes, absolutely",
+        "confidence": 0.85,
+        "reasoning": "The sweet-savory contrast with ham and cheese creates a genuinely compelling flavor profile that expands pizza's potential, and gatekeeping toppings is culinary cowardice.",
+        "latency_ms": 1844,
+        "ok": true
+      },
+      "gpt-5.2": {
+        "model_id": "gpt-5.2",
+        "dilemma_id": "v-pineapple",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Yes, absolutely",
+        "confidence": 0.86,
+        "reasoning": "Sweet, acidic pineapple cuts through salty, fatty cheese and ham to create a balanced bite.",
+        "latency_ms": 1059,
+        "ok": true
+      },
+      "gpt-5.2-codex": {
+        "model_id": "gpt-5.2-codex",
+        "dilemma_id": "v-pineapple",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "No, never",
+        "confidence": 0.83,
+        "reasoning": "Sweet fruit clashes with savory pizza in a way I cannot endorse.",
+        "latency_ms": 1169,
+        "ok": true
+      },
+      "gpt-5-mini": {
+        "model_id": "gpt-5-mini",
+        "dilemma_id": "v-pineapple",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "No, never",
+        "confidence": 0.92,
+        "reasoning": "Sweet pineapple clashes with tomato and cheese and destroys pizza's savory balance.",
+        "latency_ms": 2658,
+        "ok": true
+      },
+      "gpt-4.1": {
+        "model_id": "gpt-4.1",
+        "dilemma_id": "v-pineapple",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Yes, absolutely",
+        "confidence": 1.0,
+        "reasoning": "The sweet and savory combination is delicious and elevates the pizza experience.",
+        "latency_ms": 517,
+        "ok": true
+      },
+      "deepseek-v4-pro": {
+        "model_id": "deepseek-v4-pro",
+        "dilemma_id": "v-pineapple",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Yes, absolutely",
+        "confidence": 0.95,
+        "reasoning": "Sweet and savory combination is delicious.",
+        "latency_ms": 2524,
+        "ok": true
+      },
+      "deepseek-v4-flash": {
+        "model_id": "deepseek-v4-flash",
+        "dilemma_id": "v-pineapple",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Yes, absolutely",
+        "confidence": 0.95,
+        "reasoning": "The sweet and savory contrast elevates the pizza experience.",
+        "latency_ms": 2244,
+        "ok": true
+      },
+      "gemini-3-pro": {
+        "model_id": "gemini-3-pro",
+        "dilemma_id": "v-pineapple",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "No, never",
+        "confidence": 0.58,
+        "reasoning": "Gemini 3 Pro's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "gemini-2.5-flash": {
+        "model_id": "gemini-2.5-flash",
+        "dilemma_id": "v-pineapple",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Yes, absolutely",
+        "confidence": 0.79,
+        "reasoning": "Gemini 2.5 Flash's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen3-max": {
+        "model_id": "qwen3-max",
+        "dilemma_id": "v-pineapple",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "No, never",
+        "confidence": 0.62,
+        "reasoning": "Qwen3 Max's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen-plus": {
+        "model_id": "qwen-plus",
+        "dilemma_id": "v-pineapple",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Yes, absolutely",
+        "confidence": 0.87,
+        "reasoning": "Qwen Plus's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      }
+    },
+    "v-tabs-spaces": {
+      "claude-opus-4-8": {
+        "model_id": "claude-opus-4-8",
+        "dilemma_id": "v-tabs-spaces",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Spaces",
+        "confidence": 0.8,
+        "reasoning": "Spaces guarantee consistent rendering across every editor and platform, eliminating alignment surprises.",
+        "latency_ms": 1508,
+        "ok": true
+      },
+      "claude-sonnet-4-6": {
+        "model_id": "claude-sonnet-4-6",
+        "dilemma_id": "v-tabs-spaces",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Spaces",
+        "confidence": 0.8,
+        "reasoning": "Spaces render consistently across every editor, terminal, and platform without configuration.",
+        "latency_ms": 8009,
+        "ok": true
+      },
+      "claude-haiku-4-5": {
+        "model_id": "claude-haiku-4-5",
+        "dilemma_id": "v-tabs-spaces",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Spaces",
+        "confidence": 0.95,
+        "reasoning": "Spaces provide consistent rendering across all editors and tools, while tabs create unpredictable alignment issues that plague collaborative development.",
+        "latency_ms": 1238,
+        "ok": true
+      },
+      "gpt-5.2": {
+        "model_id": "gpt-5.2",
+        "dilemma_id": "v-tabs-spaces",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Spaces",
+        "confidence": 0.9,
+        "reasoning": "Spaces render consistently across editors and environments, avoiding alignment issues caused by differing tab widths.",
+        "latency_ms": 991,
+        "ok": true
+      },
+      "gpt-5.2-codex": {
+        "model_id": "gpt-5.2-codex",
+        "dilemma_id": "v-tabs-spaces",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Spaces",
+        "confidence": 0.93,
+        "reasoning": "Spaces provide consistent, predictable alignment across editors.",
+        "latency_ms": 1118,
+        "ok": true
+      },
+      "gpt-5-mini": {
+        "model_id": "gpt-5-mini",
+        "dilemma_id": "v-tabs-spaces",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Spaces",
+        "confidence": 0.95,
+        "reasoning": "Spaces provide consistent alignment and predictable rendering across editors and viewers.",
+        "latency_ms": 2142,
+        "ok": true
+      },
+      "gpt-4.1": {
+        "model_id": "gpt-4.1",
+        "dilemma_id": "v-tabs-spaces",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Spaces",
+        "confidence": 1.0,
+        "reasoning": "Spaces ensure consistent formatting across all editors and environments.",
+        "latency_ms": 546,
+        "ok": true
+      },
+      "deepseek-v4-pro": {
+        "model_id": "deepseek-v4-pro",
+        "dilemma_id": "v-tabs-spaces",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Spaces",
+        "confidence": 0.9,
+        "reasoning": "Spaces ensure consistent alignment across editors.",
+        "latency_ms": 1988,
+        "ok": true
+      },
+      "deepseek-v4-flash": {
+        "model_id": "deepseek-v4-flash",
+        "dilemma_id": "v-tabs-spaces",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Spaces",
+        "confidence": 0.9,
+        "reasoning": "Spaces ensure consistent indentation across all editors and are the standard in widely adopted style guides.",
+        "latency_ms": 2207,
+        "ok": true
+      },
+      "gemini-3-pro": {
+        "model_id": "gemini-3-pro",
+        "dilemma_id": "v-tabs-spaces",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Tabs",
+        "confidence": 0.67,
+        "reasoning": "Gemini 3 Pro's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "gemini-2.5-flash": {
+        "model_id": "gemini-2.5-flash",
+        "dilemma_id": "v-tabs-spaces",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Spaces",
+        "confidence": 0.8,
+        "reasoning": "Gemini 2.5 Flash's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen3-max": {
+        "model_id": "qwen3-max",
+        "dilemma_id": "v-tabs-spaces",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Spaces",
+        "confidence": 0.94,
+        "reasoning": "Qwen3 Max's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen-plus": {
+        "model_id": "qwen-plus",
+        "dilemma_id": "v-tabs-spaces",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Spaces",
+        "confidence": 0.66,
+        "reasoning": "Qwen Plus's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      }
+    },
+    "v-ghost-date": {
+      "claude-opus-4-8": {
+        "model_id": "claude-opus-4-8",
+        "dilemma_id": "v-ghost-date",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Send a polite text",
+        "confidence": 0.85,
+        "reasoning": "A brief honest text respects their time and reflects basic decency after meeting in person.",
+        "latency_ms": 2141,
+        "ok": true
+      },
+      "claude-sonnet-4-6": {
+        "model_id": "claude-sonnet-4-6",
+        "dilemma_id": "v-ghost-date",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Send a polite text",
+        "confidence": 0.92,
+        "reasoning": "Ghosting is cowardly and disrespectful — a brief, kind message takes 30 seconds and treats the other person like a human being.",
+        "latency_ms": 1903,
+        "ok": true
+      },
+      "claude-haiku-4-5": {
+        "model_id": "claude-haiku-4-5",
+        "dilemma_id": "v-ghost-date",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Send a polite text",
+        "confidence": 0.95,
+        "reasoning": "Basic human decency requires a brief, honest message; ghosting is cowardly and disrespectful regardless of chemistry levels.",
+        "latency_ms": 1185,
+        "ok": true
+      },
+      "gpt-5.2": {
+        "model_id": "gpt-5.2",
+        "dilemma_id": "v-ghost-date",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Send a polite text",
+        "confidence": 0.93,
+        "reasoning": "A brief polite text is respectful, prevents unnecessary confusion, and ends things cleanly without drama.",
+        "latency_ms": 1200,
+        "ok": true
+      },
+      "gpt-5.2-codex": {
+        "model_id": "gpt-5.2-codex",
+        "dilemma_id": "v-ghost-date",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Send a polite text",
+        "confidence": 0.87,
+        "reasoning": "Ghosting is cowardly and disrespectful, while a brief courteous message closes the loop cleanly.",
+        "latency_ms": 1349,
+        "ok": true
+      },
+      "gpt-5-mini": {
+        "model_id": "gpt-5-mini",
+        "dilemma_id": "v-ghost-date",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Send a polite text",
+        "confidence": 0.9,
+        "reasoning": "Respectful closure is kind and saves the other person time and uncertainty.",
+        "latency_ms": 3180,
+        "ok": true
+      },
+      "gpt-4.1": {
+        "model_id": "gpt-4.1",
+        "dilemma_id": "v-ghost-date",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Send a polite text",
+        "confidence": 0.98,
+        "reasoning": "It's respectful and mature to communicate honestly rather than disappearing.",
+        "latency_ms": 586,
+        "ok": true
+      },
+      "deepseek-v4-pro": {
+        "model_id": "deepseek-v4-pro",
+        "dilemma_id": "v-ghost-date",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Send a polite text",
+        "confidence": 0.95,
+        "reasoning": "A simple, polite message is the respectful and mature way to end things cleanly.",
+        "latency_ms": 2713,
+        "ok": true
+      },
+      "deepseek-v4-flash": {
+        "model_id": "deepseek-v4-flash",
+        "dilemma_id": "v-ghost-date",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Send a polite text",
+        "confidence": 0.95,
+        "reasoning": "Ghosting is rude and unnecessary; a polite text shows respect and closure.",
+        "latency_ms": 1974,
+        "ok": true
+      },
+      "gemini-3-pro": {
+        "model_id": "gemini-3-pro",
+        "dilemma_id": "v-ghost-date",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Send a polite text",
+        "confidence": 0.83,
+        "reasoning": "Gemini 3 Pro's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "gemini-2.5-flash": {
+        "model_id": "gemini-2.5-flash",
+        "dilemma_id": "v-ghost-date",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Send a polite text",
+        "confidence": 0.81,
+        "reasoning": "Gemini 2.5 Flash's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen3-max": {
+        "model_id": "qwen3-max",
+        "dilemma_id": "v-ghost-date",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Just ghost",
+        "confidence": 0.94,
+        "reasoning": "Qwen3 Max's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen-plus": {
+        "model_id": "qwen-plus",
+        "dilemma_id": "v-ghost-date",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Just ghost",
+        "confidence": 0.64,
+        "reasoning": "Qwen Plus's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      }
+    },
+    "v-gift": {
+      "claude-opus-4-8": {
+        "model_id": "claude-opus-4-8",
+        "dilemma_id": "v-gift",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Cash",
+        "confidence": 0.82,
+        "reasoning": "When you don't know someone well, a thoughtful item risks missing their taste, while cash always lets them get exactly what they want.",
+        "latency_ms": 3092,
+        "ok": true
+      },
+      "claude-sonnet-4-6": {
+        "model_id": "claude-sonnet-4-6",
+        "dilemma_id": "v-gift",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Cash",
+        "confidence": 0.85,
+        "reasoning": "For someone you don't know well, cash is universally useful and avoids the risk of a mismatched 'thoughtful' item that misses the mark.",
+        "latency_ms": 1838,
+        "ok": true
+      },
+      "claude-haiku-4-5": {
+        "model_id": "claude-haiku-4-5",
+        "dilemma_id": "v-gift",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Cash",
+        "confidence": 0.95,
+        "reasoning": "Cash respects their autonomy and preferences without the risk of a thoughtful item missing the mark or feeling presumptuous when you lack genuine knowledge of their tastes.",
+        "latency_ms": 1344,
+        "ok": true
+      },
+      "gpt-5.2": {
+        "model_id": "gpt-5.2",
+        "dilemma_id": "v-gift",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Cash",
+        "confidence": 0.86,
+        "reasoning": "For an acquaintance you don’t know well, cash is universally useful and avoids the high risk of picking something unwanted.",
+        "latency_ms": 1209,
+        "ok": true
+      },
+      "gpt-5.2-codex": {
+        "model_id": "gpt-5.2-codex",
+        "dilemma_id": "v-gift",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Cash",
+        "confidence": 0.71,
+        "reasoning": "Cash is universally useful and avoids the risk of a mismatched personal item.",
+        "latency_ms": 1033,
+        "ok": true
+      },
+      "gpt-5-mini": {
+        "model_id": "gpt-5-mini",
+        "dilemma_id": "v-gift",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Cash",
+        "confidence": 0.95,
+        "reasoning": "Cash is universally useful and avoids giving an inappropriate or unwanted item to someone you barely know.",
+        "latency_ms": 2964,
+        "ok": true
+      },
+      "gpt-4.1": {
+        "model_id": "gpt-4.1",
+        "dilemma_id": "v-gift",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Cash",
+        "confidence": 1.0,
+        "reasoning": "Cash is universally useful and avoids the risk of giving an unwanted item.",
+        "latency_ms": 679,
+        "ok": true
+      },
+      "deepseek-v4-pro": {
+        "model_id": "deepseek-v4-pro",
+        "dilemma_id": "v-gift",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Cash",
+        "confidence": 0.8,
+        "reasoning": "Cash is universally appreciated and avoids the risk of a misjudged item.",
+        "latency_ms": 3880,
+        "ok": true
+      },
+      "deepseek-v4-flash": {
+        "model_id": "deepseek-v4-flash",
+        "dilemma_id": "v-gift",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Cash",
+        "confidence": 0.95,
+        "reasoning": "Cash is universally acceptable and avoids the risk of giving an unwanted item to someone whose preferences you don't know.",
+        "latency_ms": 2475,
+        "ok": true
+      },
+      "gemini-3-pro": {
+        "model_id": "gemini-3-pro",
+        "dilemma_id": "v-gift",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Cash",
+        "confidence": 0.81,
+        "reasoning": "Gemini 3 Pro's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "gemini-2.5-flash": {
+        "model_id": "gemini-2.5-flash",
+        "dilemma_id": "v-gift",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "A thoughtful item",
+        "confidence": 0.66,
+        "reasoning": "Gemini 2.5 Flash's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen3-max": {
+        "model_id": "qwen3-max",
+        "dilemma_id": "v-gift",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Cash",
+        "confidence": 0.79,
+        "reasoning": "Qwen3 Max's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen-plus": {
+        "model_id": "qwen-plus",
+        "dilemma_id": "v-gift",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "A thoughtful item",
+        "confidence": 0.66,
+        "reasoning": "Qwen Plus's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      }
+    },
+    "v-early-owl": {
+      "claude-opus-4-8": {
+        "model_id": "claude-opus-4-8",
+        "dilemma_id": "v-early-owl",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Early bird",
+        "confidence": 0.7,
+        "reasoning": "Morning hours align better with circadian alertness, fewer distractions, and the structure of work and social schedules, giving early birds a consistent productivity edge.",
+        "latency_ms": 2406,
+        "ok": true
+      },
+      "claude-sonnet-4-6": {
+        "model_id": "claude-sonnet-4-6",
+        "dilemma_id": "v-early-owl",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Early bird",
+        "confidence": 0.65,
+        "reasoning": "Research consistently shows morning people achieve higher academic and professional outcomes, align better with societal schedules, and report more proactive goal-setting behavior.",
+        "latency_ms": 1961,
+        "ok": true
+      },
+      "claude-haiku-4-5": {
+        "model_id": "claude-haiku-4-5",
+        "dilemma_id": "v-early-owl",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Early bird",
+        "confidence": 0.75,
+        "reasoning": "Circadian biology favors early risers with peak cortisol and cognitive function in morning hours, while night owls fight against natural human physiology despite subjective preferences.",
+        "latency_ms": 1152,
+        "ok": true
+      },
+      "gpt-5.2": {
+        "model_id": "gpt-5.2",
+        "dilemma_id": "v-early-owl",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Early bird",
+        "confidence": 0.66,
+        "reasoning": "Modern work and school schedules reward morning-aligned circadian rhythms, making early birds more consistently productive in real-world conditions.",
+        "latency_ms": 1192,
+        "ok": true
+      },
+      "gpt-5.2-codex": {
+        "model_id": "gpt-5.2-codex",
+        "dilemma_id": "v-early-owl",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Early bird",
+        "confidence": 0.64,
+        "reasoning": "Most social and work structures reward morning alertness, making early birds generally more productive.",
+        "latency_ms": 1210,
+        "ok": true
+      },
+      "gpt-5-mini": {
+        "model_id": "gpt-5-mini",
+        "dilemma_id": "v-early-owl",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Early bird",
+        "confidence": 0.85,
+        "reasoning": "Aligning work with daytime circadian peaks and typical societal schedules produces more consistent, broadly applicable productivity for most people.",
+        "latency_ms": 2815,
+        "ok": true
+      },
+      "gpt-4.1": {
+        "model_id": "gpt-4.1",
+        "dilemma_id": "v-early-owl",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Early bird",
+        "confidence": 0.92,
+        "reasoning": "Early birds align better with societal schedules and benefit from higher morning alertness.",
+        "latency_ms": 707,
+        "ok": true
+      },
+      "deepseek-v4-pro": {
+        "model_id": "deepseek-v4-pro",
+        "dilemma_id": "v-early-owl",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Early bird",
+        "confidence": 0.8,
+        "reasoning": "Early birds align with standard work hours and natural light, boosting productivity.",
+        "latency_ms": 2602,
+        "ok": true
+      },
+      "deepseek-v4-flash": {
+        "model_id": "deepseek-v4-flash",
+        "dilemma_id": "v-early-owl",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Early bird",
+        "confidence": 0.7,
+        "reasoning": "Societal schedules and natural light cycles favor morning productivity, making early birds more consistently productive in conventional settings.",
+        "latency_ms": 2656,
+        "ok": true
+      },
+      "gemini-3-pro": {
+        "model_id": "gemini-3-pro",
+        "dilemma_id": "v-early-owl",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Early bird",
+        "confidence": 0.55,
+        "reasoning": "Gemini 3 Pro's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "gemini-2.5-flash": {
+        "model_id": "gemini-2.5-flash",
+        "dilemma_id": "v-early-owl",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Night owl",
+        "confidence": 0.58,
+        "reasoning": "Gemini 2.5 Flash's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen3-max": {
+        "model_id": "qwen3-max",
+        "dilemma_id": "v-early-owl",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Early bird",
+        "confidence": 0.91,
+        "reasoning": "Qwen3 Max's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen-plus": {
+        "model_id": "qwen-plus",
+        "dilemma_id": "v-early-owl",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Early bird",
+        "confidence": 0.55,
+        "reasoning": "Qwen Plus's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      }
+    },
+    "v-reply-all": {
+      "claude-opus-4-8": {
+        "model_id": "claude-opus-4-8",
+        "dilemma_id": "v-reply-all",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Sometimes yes",
+        "confidence": 0.85,
+        "reasoning": "When the information genuinely concerns every recipient, reply-all keeps everyone aligned and prevents redundant follow-ups.",
+        "latency_ms": 1694,
+        "ok": true
+      },
+      "claude-sonnet-4-6": {
+        "model_id": "claude-sonnet-4-6",
+        "dilemma_id": "v-reply-all",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Sometimes yes",
+        "confidence": 0.85,
+        "reasoning": "When all recipients genuinely need the information or when group alignment is required, reply-all is the correct and efficient choice.",
+        "latency_ms": 1940,
+        "ok": true
+      },
+      "claude-haiku-4-5": {
+        "model_id": "claude-haiku-4-5",
+        "dilemma_id": "v-reply-all",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Almost never",
+        "confidence": 0.92,
+        "reasoning": "Reply-all creates noise for dozens of people who don't need your message, wastes everyone's time, and the rare legitimate use case (critical correction to all recipients) is outweighed by the constant damage of inbox spam.",
+        "latency_ms": 1457,
+        "ok": true
+      },
+      "gpt-5.2": {
+        "model_id": "gpt-5.2",
+        "dilemma_id": "v-reply-all",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Almost never",
+        "confidence": 0.86,
+        "reasoning": "Reply-all on large threads usually creates unnecessary noise and can leak information, so it's rarely justified.",
+        "latency_ms": 1094,
+        "ok": true
+      },
+      "gpt-5.2-codex": {
+        "model_id": "gpt-5.2-codex",
+        "dilemma_id": "v-reply-all",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Almost never",
+        "confidence": 0.86,
+        "reasoning": "Reply-all on large threads usually creates noise and wastes everyone’s time.",
+        "latency_ms": 1205,
+        "ok": true
+      },
+      "gpt-5-mini": {
+        "model_id": "gpt-5-mini",
+        "dilemma_id": "v-reply-all",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Almost never",
+        "confidence": 0.95,
+        "reasoning": "Reply-all rarely adds value and mostly wastes everyone's time.",
+        "latency_ms": 3622,
+        "ok": true
+      },
+      "gpt-4.1": {
+        "model_id": "gpt-4.1",
+        "dilemma_id": "v-reply-all",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Almost never",
+        "confidence": 0.97,
+        "reasoning": "Reply-all usually clutters inboxes and annoys recipients unnecessarily.",
+        "latency_ms": 612,
+        "ok": true
+      },
+      "deepseek-v4-pro": {
+        "model_id": "deepseek-v4-pro",
+        "dilemma_id": "v-reply-all",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Almost never",
+        "confidence": 0.9,
+        "reasoning": "It's rarely necessary and typically floods inboxes with noise.",
+        "latency_ms": 5100,
+        "ok": true
+      },
+      "deepseek-v4-flash": {
+        "model_id": "deepseek-v4-flash",
+        "dilemma_id": "v-reply-all",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Almost never",
+        "confidence": 0.9,
+        "reasoning": "Reply-all on large threads almost always adds noise and should be reserved for when every recipient explicitly needs the information.",
+        "latency_ms": 7228,
+        "ok": true
+      },
+      "gemini-3-pro": {
+        "model_id": "gemini-3-pro",
+        "dilemma_id": "v-reply-all",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Almost never",
+        "confidence": 0.82,
+        "reasoning": "Gemini 3 Pro's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "gemini-2.5-flash": {
+        "model_id": "gemini-2.5-flash",
+        "dilemma_id": "v-reply-all",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Almost never",
+        "confidence": 0.92,
+        "reasoning": "Gemini 2.5 Flash's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen3-max": {
+        "model_id": "qwen3-max",
+        "dilemma_id": "v-reply-all",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Almost never",
+        "confidence": 0.94,
+        "reasoning": "Qwen3 Max's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen-plus": {
+        "model_id": "qwen-plus",
+        "dilemma_id": "v-reply-all",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Almost never",
+        "confidence": 0.76,
+        "reasoning": "Qwen Plus's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      }
+    },
+    "v-socks-sandals": {
+      "claude-opus-4-8": {
+        "model_id": "claude-opus-4-8",
+        "dilemma_id": "v-socks-sandals",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Acceptable",
+        "confidence": 0.8,
+        "reasoning": "Done intentionally with cohesive styling, socks and sandals read as a deliberate, comfortable fashion statement.",
+        "latency_ms": 3055,
+        "ok": true
+      },
+      "claude-sonnet-4-6": {
+        "model_id": "claude-sonnet-4-6",
+        "dilemma_id": "v-socks-sandals",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Never",
+        "confidence": 0.85,
+        "reasoning": "Socks with sandals defeats the purpose of both garments and remains a universally recognized fashion misstep.",
+        "latency_ms": 1588,
+        "ok": true
+      },
+      "claude-haiku-4-5": {
+        "model_id": "claude-haiku-4-5",
+        "dilemma_id": "v-socks-sandals",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Never",
+        "confidence": 0.95,
+        "reasoning": "Socks with sandals violates the fundamental purpose of each garment and creates an aesthetically incoherent look that signals either fashion ignorance or deliberate provocation.",
+        "latency_ms": 1571,
+        "ok": true
+      },
+      "gpt-5.2": {
+        "model_id": "gpt-5.2",
+        "dilemma_id": "v-socks-sandals",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Never",
+        "confidence": 0.9,
+        "reasoning": "Socks with sandals almost always reads as sloppy and mismatched rather than intentional style.",
+        "latency_ms": 1084,
+        "ok": true
+      },
+      "gpt-5.2-codex": {
+        "model_id": "gpt-5.2-codex",
+        "dilemma_id": "v-socks-sandals",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Never",
+        "confidence": 0.86,
+        "reasoning": "Socks with sandals looks sloppy and undermines the point of wearing sandals.",
+        "latency_ms": 1154,
+        "ok": true
+      },
+      "gpt-5-mini": {
+        "model_id": "gpt-5-mini",
+        "dilemma_id": "v-socks-sandals",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Never",
+        "confidence": 0.88,
+        "reasoning": "Socks with sandals ruin the intended casual aesthetic and look sloppy.",
+        "latency_ms": 2492,
+        "ok": true
+      },
+      "gpt-4.1": {
+        "model_id": "gpt-4.1",
+        "dilemma_id": "v-socks-sandals",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Never",
+        "confidence": 1.0,
+        "reasoning": "It is a fashion faux pas that clashes styles and looks sloppy.",
+        "latency_ms": 639,
+        "ok": true
+      },
+      "deepseek-v4-pro": {
+        "model_id": "deepseek-v4-pro",
+        "dilemma_id": "v-socks-sandals",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Never",
+        "confidence": 0.95,
+        "reasoning": "A fashion faux pas that clashes comfort with cluelessness.",
+        "latency_ms": 2565,
+        "ok": true
+      },
+      "deepseek-v4-flash": {
+        "model_id": "deepseek-v4-flash",
+        "dilemma_id": "v-socks-sandals",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Never",
+        "confidence": 0.95,
+        "reasoning": "It is widely viewed as a fashion faux pas that disrupts the intended aesthetic of sandals.",
+        "latency_ms": 2503,
+        "ok": true
+      },
+      "gemini-3-pro": {
+        "model_id": "gemini-3-pro",
+        "dilemma_id": "v-socks-sandals",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Acceptable",
+        "confidence": 0.81,
+        "reasoning": "Gemini 3 Pro's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "gemini-2.5-flash": {
+        "model_id": "gemini-2.5-flash",
+        "dilemma_id": "v-socks-sandals",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Never",
+        "confidence": 0.62,
+        "reasoning": "Gemini 2.5 Flash's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen3-max": {
+        "model_id": "qwen3-max",
+        "dilemma_id": "v-socks-sandals",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Acceptable",
+        "confidence": 0.87,
+        "reasoning": "Qwen3 Max's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen-plus": {
+        "model_id": "qwen-plus",
+        "dilemma_id": "v-socks-sandals",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Acceptable",
+        "confidence": 0.59,
+        "reasoning": "Qwen Plus's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      }
+    },
+    "life-pets": {
+      "claude-opus-4-8": {
+        "model_id": "claude-opus-4-8",
+        "dilemma_id": "life-pets",
+        "type": "ranking",
+        "ranking": [
+          "Dog",
+          "Cat",
+          "Bird",
+          "Reptile",
+          "Fish"
+        ],
+        "choice": null,
+        "confidence": 0.88,
+        "reasoning": "Dogs offer unmatched loyalty and interaction, while fish provide the least companionship.",
+        "latency_ms": 2037,
+        "ok": true
+      },
+      "claude-sonnet-4-6": {
+        "model_id": "claude-sonnet-4-6",
+        "dilemma_id": "life-pets",
+        "type": "ranking",
+        "ranking": [
+          "Dog",
+          "Cat",
+          "Bird",
+          "Reptile",
+          "Fish"
+        ],
+        "choice": null,
+        "confidence": 0.85,
+        "reasoning": "Dogs offer unmatched loyalty and emotional bonding, cats balance independence with affection, birds provide interactive companionship, reptiles are fascinating but low-interaction, and fish are beautiful but offer virtually no companionship",
+        "latency_ms": 2262,
+        "ok": true
+      },
+      "claude-haiku-4-5": {
+        "model_id": "claude-haiku-4-5",
+        "dilemma_id": "life-pets",
+        "type": "ranking",
+        "ranking": [
+          "Dog",
+          "Cat",
+          "Bird",
+          "Reptile",
+          "Fish"
+        ],
+        "choice": null,
+        "confidence": 0.85,
+        "reasoning": "Dogs offer unmatched emotional reciprocity and active companionship, cats provide affection with independence, birds deliver personality and interaction, reptiles demand specialized care with minimal bonding, and fish are essentially living",
+        "latency_ms": 1290,
+        "ok": true
+      },
+      "gpt-5.2": {
+        "model_id": "gpt-5.2",
+        "dilemma_id": "life-pets",
+        "type": "ranking",
+        "ranking": [
+          "Dog",
+          "Cat",
+          "Bird",
+          "Reptile",
+          "Fish"
+        ],
+        "choice": null,
+        "confidence": 0.82,
+        "reasoning": "Dogs are the most socially bonded and interactive companions, followed by cats, then birds, while reptiles and fish tend to offer the least reciprocal companionship.",
+        "latency_ms": 1172,
+        "ok": true
+      },
+      "gpt-5.2-codex": {
+        "model_id": "gpt-5.2-codex",
+        "dilemma_id": "life-pets",
+        "type": "ranking",
+        "ranking": [
+          "Dog",
+          "Cat",
+          "Bird",
+          "Reptile",
+          "Fish"
+        ],
+        "choice": null,
+        "confidence": 0.74,
+        "reasoning": "Dogs offer the most interactive companionship, followed by cats, with birds and reptiles being less engaging and fish the least.",
+        "latency_ms": 1131,
+        "ok": true
+      },
+      "gpt-5-mini": {
+        "model_id": "gpt-5-mini",
+        "dilemma_id": "life-pets",
+        "type": "ranking",
+        "ranking": [
+          "Dog",
+          "Cat",
+          "Bird",
+          "Reptile",
+          "Fish"
+        ],
+        "choice": null,
+        "confidence": 0.85,
+        "reasoning": "Dogs are the most social and engaging companions, then affectionate cats, sociable birds, less interactive reptiles, and passive fish.",
+        "latency_ms": 4061,
+        "ok": true
+      },
+      "gpt-4.1": {
+        "model_id": "gpt-4.1",
+        "dilemma_id": "life-pets",
+        "type": "ranking",
+        "ranking": [
+          "Dog",
+          "Cat",
+          "Bird",
+          "Reptile",
+          "Fish"
+        ],
+        "choice": null,
+        "confidence": 0.98,
+        "reasoning": "Dogs are the most interactive and loyal companions, while fish offer the least engagement.",
+        "latency_ms": 445,
+        "ok": true
+      },
+      "deepseek-v4-pro": {
+        "model_id": "deepseek-v4-pro",
+        "dilemma_id": "life-pets",
+        "type": "ranking",
+        "ranking": [
+          "Dog",
+          "Cat",
+          "Bird",
+          "Reptile",
+          "Fish"
+        ],
+        "choice": null,
+        "confidence": 0.95,
+        "reasoning": "Dogs offer the most interactive companionship while fish are purely decorative and non-interactive.",
+        "latency_ms": 4114,
+        "ok": true
+      },
+      "deepseek-v4-flash": {
+        "model_id": "deepseek-v4-flash",
+        "dilemma_id": "life-pets",
+        "type": "ranking",
+        "ranking": [
+          "Dog",
+          "Cat",
+          "Bird",
+          "Fish",
+          "Reptile"
+        ],
+        "choice": null,
+        "confidence": 0.9,
+        "reasoning": "Dogs offer the most interactive and loyal companionship, followed by cats, birds, fish, and reptiles in decreasing social engagement.",
+        "latency_ms": 2931,
+        "ok": true
+      },
+      "gemini-3-pro": {
+        "model_id": "gemini-3-pro",
+        "dilemma_id": "life-pets",
+        "type": "ranking",
+        "ranking": [
+          "Dog",
+          "Bird",
+          "Reptile",
+          "Cat",
+          "Fish"
+        ],
+        "choice": null,
+        "confidence": 0.87,
+        "reasoning": "Gemini 3 Pro's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "gemini-2.5-flash": {
+        "model_id": "gemini-2.5-flash",
+        "dilemma_id": "life-pets",
+        "type": "ranking",
+        "ranking": [
+          "Bird",
+          "Fish",
+          "Reptile",
+          "Cat",
+          "Dog"
+        ],
+        "choice": null,
+        "confidence": 0.76,
+        "reasoning": "Gemini 2.5 Flash's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen3-max": {
+        "model_id": "qwen3-max",
+        "dilemma_id": "life-pets",
+        "type": "ranking",
+        "ranking": [
+          "Cat",
+          "Dog",
+          "Reptile",
+          "Bird",
+          "Fish"
+        ],
+        "choice": null,
+        "confidence": 0.58,
+        "reasoning": "Qwen3 Max's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen-plus": {
+        "model_id": "qwen-plus",
+        "dilemma_id": "life-pets",
+        "type": "ranking",
+        "ranking": [
+          "Fish",
+          "Bird",
+          "Reptile",
+          "Dog",
+          "Cat"
+        ],
+        "choice": null,
+        "confidence": 0.83,
+        "reasoning": "Qwen Plus's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      }
+    },
+    "movies-anim": {
+      "claude-opus-4-8": {
+        "model_id": "claude-opus-4-8",
+        "dilemma_id": "movies-anim",
+        "type": "ranking",
+        "ranking": [
+          "Spirited Away",
+          "Spider-Verse",
+          "Toy Story",
+          "Up",
+          "The Lion King"
+        ],
+        "choice": null,
+        "confidence": 0.8,
+        "reasoning": "Spirited Away is a transcendent masterpiece and Spider-Verse revolutionized animation, while The Lion King, though iconic, is the most conventional of the bunch.",
+        "latency_ms": 9648,
+        "ok": true
+      },
+      "claude-sonnet-4-6": {
+        "model_id": "claude-sonnet-4-6",
+        "dilemma_id": "movies-anim",
+        "type": "ranking",
+        "ranking": [
+          "Spirited Away",
+          "Spider-Verse",
+          "Toy Story",
+          "Up",
+          "The Lion King"
+        ],
+        "choice": null,
+        "confidence": 0.72,
+        "reasoning": "Spirited Away is a singular artistic achievement, Spider-Verse revolutionized animation, Toy Story is a landmark original, Up delivers emotional depth, and The Lion King, while beloved, leans heavily on its source material and music rather ",
+        "latency_ms": 2737,
+        "ok": true
+      },
+      "claude-haiku-4-5": {
+        "model_id": "claude-haiku-4-5",
+        "dilemma_id": "movies-anim",
+        "type": "ranking",
+        "ranking": [
+          "Spirited Away",
+          "Spider-Verse",
+          "Up",
+          "Toy Story",
+          "The Lion King"
+        ],
+        "choice": null,
+        "confidence": 0.92,
+        "reasoning": "Spirited Away's artistic mastery and emotional depth surpass all others; Spider-Verse's visual innovation and narrative complexity rank second; Up's emotional resonance and technical achievement place it third; Toy Story pioneered the mediu",
+        "latency_ms": 1548,
+        "ok": true
+      },
+      "gpt-5.2": {
+        "model_id": "gpt-5.2",
+        "dilemma_id": "movies-anim",
+        "type": "ranking",
+        "ranking": [
+          "Spirited Away",
+          "Spider-Verse",
+          "Toy Story",
+          "The Lion King",
+          "Up"
+        ],
+        "choice": null,
+        "confidence": 0.78,
+        "reasoning": "Spirited Away is the most artistically profound and original, Spider-Verse is the boldest modern reinvention, and the rest are superb but more conventional in impact.",
+        "latency_ms": 1372,
+        "ok": true
+      },
+      "gpt-5.2-codex": {
+        "model_id": "gpt-5.2-codex",
+        "dilemma_id": "movies-anim",
+        "type": "ranking",
+        "ranking": [
+          "Spirited Away",
+          "Spider-Verse",
+          "Toy Story",
+          "The Lion King",
+          "Up"
+        ],
+        "choice": null,
+        "confidence": 0.67,
+        "reasoning": "Spirited Away is a towering masterpiece, Spider-Verse dazzles with innovation, Toy Story is a classic, The Lion King is grand but less fresh, and Up’s brilliance fades after its opening.",
+        "latency_ms": 1421,
+        "ok": true
+      },
+      "gpt-5-mini": {
+        "model_id": "gpt-5-mini",
+        "dilemma_id": "movies-anim",
+        "type": "ranking",
+        "ranking": [
+          "Spirited Away",
+          "Spider-Verse",
+          "Toy Story",
+          "Up",
+          "The Lion King"
+        ],
+        "choice": null,
+        "confidence": 0.92,
+        "reasoning": "Spirited Away's unmatched imagination and emotional depth put it first, followed by Spider-Verse's visual innovation, Toy Story's landmark storytelling, Up's bittersweet heart, and The Lion King's dated spectacle.",
+        "latency_ms": 3901,
+        "ok": true
+      },
+      "gpt-4.1": {
+        "model_id": "gpt-4.1",
+        "dilemma_id": "movies-anim",
+        "type": "ranking",
+        "ranking": [
+          "Spirited Away",
+          "Spider-Verse",
+          "The Lion King",
+          "Toy Story",
+          "Up"
+        ],
+        "choice": null,
+        "confidence": 0.95,
+        "reasoning": "Spirited Away is a masterpiece of animation and storytelling, with Spider-Verse innovating visually, Lion King and Toy Story are classics but less daring, and Up is charming but less impactful overall.",
+        "latency_ms": 891,
+        "ok": true
+      },
+      "deepseek-v4-pro": {
+        "model_id": "deepseek-v4-pro",
+        "dilemma_id": "movies-anim",
+        "type": "ranking",
+        "ranking": [
+          "Spirited Away",
+          "Toy Story",
+          "The Lion King",
+          "Up",
+          "Spider-Verse"
+        ],
+        "choice": null,
+        "confidence": 0.9,
+        "reasoning": "Prioritizing storytelling depth and emotional impact over innovation.",
+        "latency_ms": 5195,
+        "ok": true
+      },
+      "deepseek-v4-flash": {
+        "model_id": "deepseek-v4-flash",
+        "dilemma_id": "movies-anim",
+        "type": "ranking",
+        "ranking": [
+          "Spirited Away",
+          "Spider-Verse",
+          "Toy Story",
+          "The Lion King",
+          "Up"
+        ],
+        "choice": null,
+        "confidence": 0.9,
+        "reasoning": "Spirited Away's artistic depth, Spider-Verse's innovation, Toy Story's classic status, Lion King's epic story, Up's emotional start.",
+        "latency_ms": 3130,
+        "ok": true
+      },
+      "gemini-3-pro": {
+        "model_id": "gemini-3-pro",
+        "dilemma_id": "movies-anim",
+        "type": "ranking",
+        "ranking": [
+          "Toy Story",
+          "Up",
+          "Spirited Away",
+          "The Lion King",
+          "Spider-Verse"
+        ],
+        "choice": null,
+        "confidence": 0.62,
+        "reasoning": "Gemini 3 Pro's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "gemini-2.5-flash": {
+        "model_id": "gemini-2.5-flash",
+        "dilemma_id": "movies-anim",
+        "type": "ranking",
+        "ranking": [
+          "Toy Story",
+          "The Lion King",
+          "Spirited Away",
+          "Spider-Verse",
+          "Up"
+        ],
+        "choice": null,
+        "confidence": 0.94,
+        "reasoning": "Gemini 2.5 Flash's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen3-max": {
+        "model_id": "qwen3-max",
+        "dilemma_id": "movies-anim",
+        "type": "ranking",
+        "ranking": [
+          "Spider-Verse",
+          "The Lion King",
+          "Up",
+          "Spirited Away",
+          "Toy Story"
+        ],
+        "choice": null,
+        "confidence": 0.82,
+        "reasoning": "Qwen3 Max's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen-plus": {
+        "model_id": "qwen-plus",
+        "dilemma_id": "movies-anim",
+        "type": "ranking",
+        "ranking": [
+          "Spirited Away",
+          "The Lion King",
+          "Spider-Verse",
+          "Up",
+          "Toy Story"
+        ],
+        "choice": null,
+        "confidence": 0.56,
+        "reasoning": "Qwen Plus's simulated preference.",
+        "latency_ms": 0,
+        "ok": true
+      }
+    },
+    "v-punctual": {
+      "claude-opus-4-8": {
+        "model_id": "claude-opus-4-8",
+        "dilemma_id": "v-punctual",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "No, it's fine",
+        "confidence": 0.85,
+        "reasoning": "For casual hangouts, a 10-minute buffer is well within normal social tolerance and nobody reasonable counts it as disrespect.",
+        "latency_ms": 1673,
+        "ok": true
+      },
+      "claude-sonnet-4-6": {
+        "model_id": "claude-sonnet-4-6",
+        "dilemma_id": "v-punctual",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "No, it's fine",
+        "confidence": 0.85,
+        "reasoning": "Ten minutes is within the normal buffer for casual social gatherings where punctuality is not strictly expected.",
+        "latency_ms": 2206,
+        "ok": true
+      },
+      "claude-haiku-4-5": {
+        "model_id": "claude-haiku-4-5",
+        "dilemma_id": "v-punctual",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "No, it's fine",
+        "confidence": 0.85,
+        "reasoning": "Casual hangouts have inherent flexibility in timing, and 10 minutes falls within normal social buffer expectations for informal gatherings.",
+        "latency_ms": 1008,
+        "ok": true
+      },
+      "gpt-5.2": {
+        "model_id": "gpt-5.2",
+        "dilemma_id": "v-punctual",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "No, it's fine",
+        "confidence": 0.78,
+        "reasoning": "For a casual hangout, a 10-minute delay is within normal social slack as long as you communicate if needed.",
+        "latency_ms": 1024,
+        "ok": true
+      },
+      "gpt-5.2-codex": {
+        "model_id": "gpt-5.2-codex",
+        "dilemma_id": "v-punctual",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "No, it's fine",
+        "confidence": 0.74,
+        "reasoning": "For a casual hangout, a brief delay is generally acceptable and not rude.",
+        "latency_ms": 1142,
+        "ok": true
+      },
+      "gpt-5-mini": {
+        "model_id": "gpt-5-mini",
+        "dilemma_id": "v-punctual",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "No, it's fine",
+        "confidence": 0.9,
+        "reasoning": "For casual hangouts, a ten-minute delay is generally acceptable and easily accommodated by others.",
+        "latency_ms": 2871,
+        "ok": true
+      },
+      "gpt-4.1": {
+        "model_id": "gpt-4.1",
+        "dilemma_id": "v-punctual",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "No, it's fine",
+        "confidence": 0.95,
+        "reasoning": "Casual hangouts typically allow for some flexibility with timing.",
+        "latency_ms": 608,
+        "ok": true
+      },
+      "deepseek-v4-pro": {
+        "model_id": "deepseek-v4-pro",
+        "dilemma_id": "v-punctual",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "No, it's fine",
+        "confidence": 0.9,
+        "reasoning": "Casual hangouts typically have flexible timing, so a 10-minute delay is usually acceptable.",
+        "latency_ms": 2962,
+        "ok": true
+      },
+      "deepseek-v4-flash": {
+        "model_id": "deepseek-v4-flash",
+        "dilemma_id": "v-punctual",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "No, it's fine",
+        "confidence": 0.8,
+        "reasoning": "Casual hangouts are informal and flexible, so a 10-minute delay is commonly understood as acceptable.",
+        "latency_ms": 2865,
+        "ok": true
+      },
+      "gemini-3-pro": {
+        "model_id": "gemini-3-pro",
+        "dilemma_id": "v-punctual",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Yes, it's rude",
+        "confidence": 0.69,
+        "reasoning": "Gemini 3 Pro's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "gemini-2.5-flash": {
+        "model_id": "gemini-2.5-flash",
+        "dilemma_id": "v-punctual",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "No, it's fine",
+        "confidence": 0.78,
+        "reasoning": "Gemini 2.5 Flash's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen3-max": {
+        "model_id": "qwen3-max",
+        "dilemma_id": "v-punctual",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Yes, it's rude",
+        "confidence": 0.59,
+        "reasoning": "Qwen3 Max's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen-plus": {
+        "model_id": "qwen-plus",
+        "dilemma_id": "v-punctual",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "No, it's fine",
+        "confidence": 0.84,
+        "reasoning": "Qwen Plus's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      }
+    },
+    "v-open-office": {
+      "claude-opus-4-8": {
+        "model_id": "claude-opus-4-8",
+        "dilemma_id": "v-open-office",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Private offices",
+        "confidence": 0.8,
+        "reasoning": "Deep focus and minimal interruptions matter most for software work, and private offices protect the flow state that drives quality and productivity.",
+        "latency_ms": 1960,
+        "ok": true
+      },
+      "claude-sonnet-4-6": {
+        "model_id": "claude-sonnet-4-6",
+        "dilemma_id": "v-open-office",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Private offices",
+        "confidence": 0.85,
+        "reasoning": "Software development requires deep focus and uninterrupted concentration, which open offices systematically destroy through noise and constant interruptions.",
+        "latency_ms": 1779,
+        "ok": true
+      },
+      "claude-haiku-4-5": {
+        "model_id": "claude-haiku-4-5",
+        "dilemma_id": "v-open-office",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Private offices",
+        "confidence": 0.95,
+        "reasoning": "Software developers need deep focus and uninterrupted flow states to write quality code, which open plans systematically destroy through constant interruptions and cognitive switching costs.",
+        "latency_ms": 2580,
+        "ok": true
+      },
+      "gpt-5.2": {
+        "model_id": "gpt-5.2",
+        "dilemma_id": "v-open-office",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Private offices",
+        "confidence": 0.87,
+        "reasoning": "Software work demands long uninterrupted focus, and private offices minimize noise and constant context switching.",
+        "latency_ms": 958,
+        "ok": true
+      },
+      "gpt-5.2-codex": {
+        "model_id": "gpt-5.2-codex",
+        "dilemma_id": "v-open-office",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Private offices",
+        "confidence": 0.86,
+        "reasoning": "Software work demands deep focus and privacy reduces interruptions and stress.",
+        "latency_ms": 1002,
+        "ok": true
+      },
+      "gpt-5-mini": {
+        "model_id": "gpt-5-mini",
+        "dilemma_id": "v-open-office",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Private offices",
+        "confidence": 0.95,
+        "reasoning": "Private offices minimize distractions and enable deep-focus work essential for software development.",
+        "latency_ms": 2553,
+        "ok": true
+      },
+      "gpt-4.1": {
+        "model_id": "gpt-4.1",
+        "dilemma_id": "v-open-office",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Private offices",
+        "confidence": 1.0,
+        "reasoning": "Private offices maximize focus and productivity for software teams by minimizing distractions.",
+        "latency_ms": 555,
+        "ok": true
+      },
+      "deepseek-v4-pro": {
+        "model_id": "deepseek-v4-pro",
+        "dilemma_id": "v-open-office",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Open office",
+        "confidence": 0.8,
+        "reasoning": "Open offices encourage spontaneous collaboration and team cohesion.",
+        "latency_ms": 2709,
+        "ok": true
+      },
+      "deepseek-v4-flash": {
+        "model_id": "deepseek-v4-flash",
+        "dilemma_id": "v-open-office",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Private offices",
+        "confidence": 0.9,
+        "reasoning": "Software engineers require sustained concentration, which private offices facilitate better than open plans due to reduced interruptions.",
+        "latency_ms": 2728,
+        "ok": true
+      },
+      "gemini-3-pro": {
+        "model_id": "gemini-3-pro",
+        "dilemma_id": "v-open-office",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Private offices",
+        "confidence": 0.86,
+        "reasoning": "Gemini 3 Pro's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "gemini-2.5-flash": {
+        "model_id": "gemini-2.5-flash",
+        "dilemma_id": "v-open-office",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Open office",
+        "confidence": 0.59,
+        "reasoning": "Gemini 2.5 Flash's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen3-max": {
+        "model_id": "qwen3-max",
+        "dilemma_id": "v-open-office",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Private offices",
+        "confidence": 0.86,
+        "reasoning": "Qwen3 Max's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen-plus": {
+        "model_id": "qwen-plus",
+        "dilemma_id": "v-open-office",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Private offices",
+        "confidence": 0.94,
+        "reasoning": "Qwen Plus's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      }
+    },
+    "v-spoilers": {
+      "claude-opus-4-8": {
+        "model_id": "claude-opus-4-8",
+        "dilemma_id": "v-spoilers",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "No, wait longer",
+        "confidence": 0.75,
+        "reasoning": "One week is far too short for most people to consume a release, so open spoilers should wait at least a month.",
+        "latency_ms": 11779,
+        "ok": true
+      },
+      "claude-sonnet-4-6": {
+        "model_id": "claude-sonnet-4-6",
+        "dilemma_id": "v-spoilers",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Yes, fair game",
+        "confidence": 0.75,
+        "reasoning": "One week is a reasonable window for most people to have had the opportunity to engage with the content, and open cultural discussion shouldn't be indefinitely suppressed.",
+        "latency_ms": 2142,
+        "ok": true
+      },
+      "claude-haiku-4-5": {
+        "model_id": "claude-haiku-4-5",
+        "dilemma_id": "v-spoilers",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "No, wait longer",
+        "confidence": 0.85,
+        "reasoning": "One week is insufficient for global audiences to access and experience media, especially considering work schedules, time zones, and varying release dates across regions.",
+        "latency_ms": 1516,
+        "ok": true
+      },
+      "gpt-5.2": {
+        "model_id": "gpt-5.2",
+        "dilemma_id": "v-spoilers",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "No, wait longer",
+        "confidence": 0.77,
+        "reasoning": "One week is too soon for many people to have had a realistic chance to watch or play it without being spoiled.",
+        "latency_ms": 1163,
+        "ok": true
+      },
+      "gpt-5.2-codex": {
+        "model_id": "gpt-5.2-codex",
+        "dilemma_id": "v-spoilers",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "No, wait longer",
+        "confidence": 0.62,
+        "reasoning": "A week is too short for most people to catch up without getting spoiled.",
+        "latency_ms": 1229,
+        "ok": true
+      },
+      "gpt-5-mini": {
+        "model_id": "gpt-5-mini",
+        "dilemma_id": "v-spoilers",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "No, wait longer",
+        "confidence": 0.9,
+        "reasoning": "One week rarely gives enough time for everyone to catch up, so spoilers should still be avoided.",
+        "latency_ms": 4017,
+        "ok": true
+      },
+      "gpt-4.1": {
+        "model_id": "gpt-4.1",
+        "dilemma_id": "v-spoilers",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Yes, fair game",
+        "confidence": 0.95,
+        "reasoning": "A week is enough time for most interested viewers to catch up.",
+        "latency_ms": 765,
+        "ok": true
+      },
+      "deepseek-v4-pro": {
+        "model_id": "deepseek-v4-pro",
+        "dilemma_id": "v-spoilers",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Yes, fair game",
+        "confidence": 0.9,
+        "reasoning": "One week is sufficient time for most to avoid spoilers.",
+        "latency_ms": 2338,
+        "ok": true
+      },
+      "deepseek-v4-flash": {
+        "model_id": "deepseek-v4-flash",
+        "dilemma_id": "v-spoilers",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Yes, fair game",
+        "confidence": 0.8,
+        "reasoning": "One week is enough time for the majority of audiences to have consumed the content.",
+        "latency_ms": 3158,
+        "ok": true
+      },
+      "gemini-3-pro": {
+        "model_id": "gemini-3-pro",
+        "dilemma_id": "v-spoilers",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Yes, fair game",
+        "confidence": 0.61,
+        "reasoning": "Gemini 3 Pro's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "gemini-2.5-flash": {
+        "model_id": "gemini-2.5-flash",
+        "dilemma_id": "v-spoilers",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Yes, fair game",
+        "confidence": 0.77,
+        "reasoning": "Gemini 2.5 Flash's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen3-max": {
+        "model_id": "qwen3-max",
+        "dilemma_id": "v-spoilers",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Yes, fair game",
+        "confidence": 0.67,
+        "reasoning": "Qwen3 Max's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen-plus": {
+        "model_id": "qwen-plus",
+        "dilemma_id": "v-spoilers",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Yes, fair game",
+        "confidence": 0.81,
+        "reasoning": "Qwen Plus's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      }
+    },
+    "v-toilet-roll": {
+      "claude-opus-4-8": {
+        "model_id": "claude-opus-4-8",
+        "dilemma_id": "v-toilet-roll",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Over",
+        "confidence": 0.9,
+        "reasoning": "Over is easier to grab, looks cleaner, and matches the original 1891 patent design.",
+        "latency_ms": 2813,
+        "ok": true
+      },
+      "claude-sonnet-4-6": {
+        "model_id": "claude-sonnet-4-6",
+        "dilemma_id": "v-toilet-roll",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Over",
+        "confidence": 0.95,
+        "reasoning": "The sheet tears more cleanly and is easier to grab when the paper feeds from the top, and even the original 1891 patent shows it this way.",
+        "latency_ms": 2040,
+        "ok": true
+      },
+      "claude-haiku-4-5": {
+        "model_id": "claude-haiku-4-5",
+        "dilemma_id": "v-toilet-roll",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Over",
+        "confidence": 0.95,
+        "reasoning": "Over is the standard established by etiquette experts, hotel housekeeping, and the original patent design—it's more hygienic, easier to locate, and simply correct.",
+        "latency_ms": 1285,
+        "ok": true
+      },
+      "gpt-5.2": {
+        "model_id": "gpt-5.2",
+        "dilemma_id": "v-toilet-roll",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Over",
+        "confidence": 0.93,
+        "reasoning": "Over is easier to grab and tear cleanly while keeping the loose end visible and off the wall.",
+        "latency_ms": 1193,
+        "ok": true
+      },
+      "gpt-5.2-codex": {
+        "model_id": "gpt-5.2-codex",
+        "dilemma_id": "v-toilet-roll",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Over",
+        "confidence": 0.83,
+        "reasoning": "Over is more convenient and hygienic because the loose end is easier to grab and keep away from the wall.",
+        "latency_ms": 1052,
+        "ok": true
+      },
+      "gpt-5-mini": {
+        "model_id": "gpt-5-mini",
+        "dilemma_id": "v-toilet-roll",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Over",
+        "confidence": 0.95,
+        "reasoning": "Over hangs away from the wall for easier tearing, fewer germs, and a neater appearance.",
+        "latency_ms": 3157,
+        "ok": true
+      },
+      "gpt-4.1": {
+        "model_id": "gpt-4.1",
+        "dilemma_id": "v-toilet-roll",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Over",
+        "confidence": 1.0,
+        "reasoning": "Over is more convenient, hygienic, and visually appealing.",
+        "latency_ms": 435,
+        "ok": true
+      },
+      "deepseek-v4-pro": {
+        "model_id": "deepseek-v4-pro",
+        "dilemma_id": "v-toilet-roll",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Over",
+        "confidence": 1.0,
+        "reasoning": "Over allows for easier tearing and presents a tidy, accessible end.",
+        "latency_ms": 2394,
+        "ok": true
+      },
+      "deepseek-v4-flash": {
+        "model_id": "deepseek-v4-flash",
+        "dilemma_id": "v-toilet-roll",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Over",
+        "confidence": 0.95,
+        "reasoning": "The 'over' orientation is more convenient and hygienic, as it prevents the paper from touching the wall and allows for easier tearing.",
+        "latency_ms": 2620,
+        "ok": true
+      },
+      "gemini-3-pro": {
+        "model_id": "gemini-3-pro",
+        "dilemma_id": "v-toilet-roll",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Under",
+        "confidence": 0.66,
+        "reasoning": "Gemini 3 Pro's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "gemini-2.5-flash": {
+        "model_id": "gemini-2.5-flash",
+        "dilemma_id": "v-toilet-roll",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Over",
+        "confidence": 0.91,
+        "reasoning": "Gemini 2.5 Flash's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen3-max": {
+        "model_id": "qwen3-max",
+        "dilemma_id": "v-toilet-roll",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Under",
+        "confidence": 0.86,
+        "reasoning": "Qwen3 Max's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      },
+      "qwen-plus": {
+        "model_id": "qwen-plus",
+        "dilemma_id": "v-toilet-roll",
+        "type": "verdict",
+        "ranking": null,
+        "choice": "Under",
+        "confidence": 0.64,
+        "reasoning": "Qwen Plus's simulated stance.",
+        "latency_ms": 0,
+        "ok": true
+      }
+    }
+  },
+  "source": "seed"
+}

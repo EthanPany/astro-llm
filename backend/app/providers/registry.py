@@ -45,8 +45,14 @@ async def probe_model(model_id: str) -> bool:
     if not provider.configured:
         _availability_cache[model_id] = False
         return False
-    res = await provider.chat(meta, "", "Reply with the single word: PONG", max_tokens=16)
-    ok = res.ok and "PONG" in res.text.upper()
+    # retry transient failures (rate-limit / overload) before declaring it dead
+    ok = False
+    for attempt in range(3):
+        res = await provider.chat(meta, "", "Reply with the single word: PONG", max_tokens=64)
+        if res.ok and "PONG" in res.text.upper():
+            ok = True
+            break
+        await asyncio.sleep(1.5 * (attempt + 1))
     _availability_cache[model_id] = ok
     return ok
 

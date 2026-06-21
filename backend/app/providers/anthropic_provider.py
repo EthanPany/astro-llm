@@ -17,16 +17,17 @@ class AnthropicProvider(Provider):
         }
         if system:
             body["system"] = system
+        headers = {
+            "x-api-key": self.api_key,
+            "anthropic-version": "2023-06-01",
+            "content-type": "application/json",
+        }
 
-        resp = await client.post(
-            f"{self.base_url}/messages",
-            headers={
-                "x-api-key": self.api_key,
-                "anthropic-version": "2023-06-01",
-                "content-type": "application/json",
-            },
-            json=body,
-        )
+        resp = await client.post(f"{self.base_url}/messages", headers=headers, json=body)
+        # newer models (e.g. Opus 4.8) deprecate `temperature` — retry without it
+        if resp.status_code == 400 and "temperature" in resp.text.lower():
+            body.pop("temperature", None)
+            resp = await client.post(f"{self.base_url}/messages", headers=headers, json=body)
         resp.raise_for_status()
         data = resp.json()
         parts = [b.get("text", "") for b in data.get("content", []) if b.get("type") == "text"]

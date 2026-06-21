@@ -19,10 +19,53 @@ def _is_reasoning(api_model: str) -> bool:
     return m.startswith("gpt-5") or m.startswith("o1") or m.startswith("o3") or m.startswith("o4")
 
 
+def _is_responses_only(api_model: str) -> bool:
+    # Codex models are served via the Responses API, not chat/completions.
+    return "codex" in api_model.lower()
+
+
 class OpenAIProvider(Provider):
     name = "openai"
 
     async def _request(self, client, meta: ModelMeta, system, user, max_tokens, temperature):
+        if _is_responses_only(meta.api_model):
+            return await self._responses(client, meta, system, user, max_tokens)
+        return await self._chat(client, meta, system, user, max_tokens, temperature)
+
+    async def _responses(self, client, meta: ModelMeta, system, user, max_tokens):
+        body: dict = {
+            "model": meta.api_model,
+            "input": user,
+            "max_output_tokens": max(max_tokens, 1024) + 2048,
+        }
+        if system:
+            body["instructions"] = system
+        resp = await client.post(
+            f"{self.base_url}/responses",
+            headers={"Authorization": f"Bearer {self.api_key}"},
+            json=body,
+        )
+        resp.raise_for_status()
+        data = resp.json()
+        text = ""
+        for item in data.get("output", []) or []:
+            for c in item.get("content", []) or []:
+                if c.get("type") == "output_text":
+                    text += c.get("text", "")
+        text = (text or data.get("output_text") or "").strip()
+        usage = data.get("usage", {})
+        details = usage.get("output_tokens_details", {}) or {}
+        return ChatResult(
+            text=text,
+            prompt_tokens=usage.get("input_tokens", 0),
+            completion_tokens=usage.get("output_tokens", 0),
+            reasoning_tokens=details.get("reasoning_tokens", 0),
+            raw_finish=data.get("status"),
+            ok=bool(text),
+            error=None if text else "empty completion",
+        )
+
+    async def _chat(self, client, meta: ModelMeta, system, user, max_tokens, temperature):
         messages = []
         if system:
             messages.append({"role": "system", "content": system})

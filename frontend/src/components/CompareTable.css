@@ -1,0 +1,72 @@
+.cmp-wrap {
+  padding: 6px;
+  overflow-x: auto;
+}
+.cmp {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 760px;
+}
+.cmp th,
+.cmp td {
+  padding: 11px 13px;
+  text-align: center;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+.cmp thead th {
+  position: sticky;
+  top: 0;
+  background: var(--card);
+  border-bottom: 2px solid var(--ink);
+  vertical-align: bottom;
+}
+.cmp-glyph {
+  display: block;
+  font-size: 18px;
+}
+.cmp-mname {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: 3px;
+  max-width: 92px;
+  white-space: normal;
+}
+.cmp-sim {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 9px;
+  color: var(--ink-faint);
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+  padding: 0 4px;
+  margin-top: 2px;
+}
+.metric-head,
+.metric-cell {
+  position: sticky;
+  left: 0;
+  background: var(--card-2);
+  text-align: left;
+  z-index: 1;
+  border-right: 1px solid var(--line);
+}
+.metric-cell .m-zh {
+  font-weight: 700;
+  font-family: var(--sans);
+}
+.cmp td.best {
+  font-weight: 700;
+  background: color-mix(in srgb, var(--gold) 7%, transparent);
+}
+.crown {
+  font-size: 10px;
+  margin-left: 4px;
+}
+.cmp-note {
+  font-size: 12px;
+  margin-top: 10px;
+  line-height: 1.5;
+}

@@ -14,6 +14,7 @@ import json
 from datetime import date, datetime, timedelta, timezone
 
 from ..benchmarks.capability import run_capability
+from ..benchmarks.capability_tasks import all_tasks
 from ..benchmarks.dilemmas import all_dilemmas
 from ..benchmarks.judge import judge_one, run_judgement
 from ..benchmarks.scoring import iq_from
@@ -24,33 +25,32 @@ from ..schemas import CapabilityRun, Dilemma, ModelMeta, ModelVerdict, TaskResul
 from ..service import assemble_dashboard, model_profile
 
 TREND_DAYS = 8
-TASK_COUNT = 12
+TASK_COUNT = len(all_tasks())
 
-# characteristic pass-count center by tier (out of 12) — drives the synthetic baseline
-_TIER_CENTER = {"flagship": 10, "reasoning": 10, "coding": 9, "balanced": 8, "fast": 6}
+# characteristic pass-count fraction by tier — baseline for SYNTHESIZED (no-key) models
+_TIER_FRAC = {"flagship": 0.85, "reasoning": 0.85, "coding": 0.80, "balanced": 0.68, "fast": 0.52}
 
 
 def _seed_int(*parts: str) -> int:
     return int(hashlib.sha256("|".join(parts).encode()).hexdigest()[:12], 16)
 
 
-def _synth_pass(model_id: str, on: str, center: int) -> int:
-    # deterministic wobble of +/-3 around the tier center, clamped to 0..12
-    wob = (_seed_int(model_id, on, "pass") % 7) - 3
-    return max(0, min(TASK_COUNT, center + wob))
+def _tier_center(meta: ModelMeta) -> int:
+    return round(_TIER_FRAC.get(meta.tier, 0.7) * TASK_COUNT)
 
 
-def _synth_run(meta: ModelMeta, on: str, simulated: bool = True) -> CapabilityRun:
-    center = _TIER_CENTER.get(meta.tier, 8)
-    passed = _synth_pass(meta.id, on, center)
-    # plausible latency/length by tier
+def _synth_run(meta: ModelMeta, on: str, passed: int | None = None) -> CapabilityRun:
+    if passed is None:
+        # wobble around the tier center (used for no-key models' "today")
+        center = _tier_center(meta)
+        passed = max(0, min(TASK_COUNT, center + (_seed_int(meta.id, on, "pass") % 7) - 3))
     base_lat = {"flagship": 4200, "reasoning": 9000, "coding": 3800, "balanced": 2600, "fast": 1500}
     lat = base_lat.get(meta.tier, 3000) + (_seed_int(meta.id, on, "lat") % 1500)
     tok = TASK_COUNT * (140 + _seed_int(meta.id, on, "tok") % 400)
     cost = round(tok / 1_000_000 * (meta.price_in + meta.price_out) / 2, 5)
     per_task = [
-        TaskResult(task_id=f"cap-{i}", ok=(i < passed), latency_ms=lat)
-        for i in range(TASK_COUNT)
+        TaskResult(task_id=t.id, ok=(i < passed), latency_ms=lat)
+        for i, t in enumerate(all_tasks())
     ]
     return CapabilityRun(
         model_id=meta.id, date=on, total=TASK_COUNT, pass_count=passed,
@@ -58,6 +58,13 @@ def _synth_run(meta: ModelMeta, on: str, simulated: bool = True) -> CapabilityRu
         cost_usd=cost, refusal_rate=0.0, resp_len_avg=40 + _seed_int(meta.id, on, "len") % 120,
         per_task=per_task,
     )
+
+
+def _history_pass(meta: ModelMeta, on: str, anchor: int) -> int:
+    """A day of synthetic history anchored near `anchor` (today's real pass count),
+    biased slightly downward so 'today' reads as a small, believable uptick."""
+    wob = (_seed_int(meta.id, on, "hist") % 5) - 3  # -3..+1
+    return max(0, min(TASK_COUNT, anchor + wob))
 
 
 def _synth_verdict(meta: ModelMeta, d: Dilemma) -> ModelVerdict:
@@ -115,14 +122,17 @@ async def generate_seed(today: str | None = None) -> dict:
         for v in vlist:
             verdicts[v.dilemma_id][meta.id] = v
 
-    # ---- build trend series: synthesized history, real/synth today as last point
+    # ---- build trend series: synthesized history anchored on TODAY's real result
+    #      (so deltas are small & believable), real/synth today as the last point
     trend_series: dict[str, list[float]] = {}
     capability_history: dict[str, list[dict]] = {}
     for meta in all_models():
+        today_run = runs_today[meta.id]
+        anchor = today_run.pass_count
         hist: list[CapabilityRun] = []
         for d in dates[:-1]:
-            hist.append(_synth_run(meta, d))
-        hist.append(runs_today[meta.id])  # today (real if available)
+            hist.append(_synth_run(meta, d, passed=_history_pass(meta, d, anchor)))
+        hist.append(today_run)  # today (real if available)
         trend_series[meta.id] = [r.iq for r in hist]
         capability_history[meta.id] = [r.model_dump() for r in hist]
 

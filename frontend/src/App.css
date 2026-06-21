@@ -1,0 +1,32 @@
+.app.loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  text-align: center;
+  gap: 8px;
+}
+.loader {
+  font-size: 54px;
+  color: var(--gold);
+  animation: spin 3s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.app-footer {
+  margin-top: 48px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+  font-size: 12.5px;
+  text-align: center;
+}
+.app.loading code {
+  font-family: var(--mono);
+  background: var(--card-2);
+  padding: 1px 6px;
+  border-radius: 5px;
+}

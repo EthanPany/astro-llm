@@ -1,0 +1,43 @@
+.astro-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.af-row.two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.af-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.af-field > span {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.03em;
+  color: var(--ink-faint);
+}
+.af-field input,
+.af-field select {
+  font-family: var(--sans);
+  font-size: 14px;
+  padding: 10px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-md);
+  background: var(--card);
+  color: var(--ink);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.af-field input:focus,
+.af-field select:focus {
+  outline: none;
+  border-color: var(--ink);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--gold) 22%, transparent);
+}
+.af-hint {
+  font-size: 11.5px;
+  line-height: 1.5;
+  margin: 2px 0 0;
+}

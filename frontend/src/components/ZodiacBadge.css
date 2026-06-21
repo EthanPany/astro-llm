@@ -1,0 +1,35 @@
+.zbadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.zbadge .zsym {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--zc) 14%, transparent);
+  color: var(--zc);
+  font-size: 16px;
+  flex: none;
+}
+.zbadge.compact .zsym {
+  width: 24px;
+  height: 24px;
+  font-size: 13px;
+}
+.zbadge .ztext {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+.zbadge .zsign {
+  font-weight: 600;
+  font-size: 13.5px;
+}
+.zbadge .zmeta {
+  font-size: 11px;
+  color: var(--ink-faint);
+  font-family: var(--mono);
+}

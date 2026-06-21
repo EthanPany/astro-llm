@@ -1,0 +1,60 @@
+.trend-card {
+  padding: 20px;
+}
+.trend-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.normal-band {
+  fill: color-mix(in srgb, var(--gold) 12%, transparent);
+}
+.band-label {
+  font-family: var(--mono);
+  font-size: 10px;
+  fill: var(--ink-faint);
+}
+.grid {
+  stroke: var(--line);
+  stroke-width: 1;
+  stroke-dasharray: 2 4;
+}
+.axis-label {
+  font-family: var(--mono);
+  font-size: 10px;
+  fill: var(--ink-faint);
+}
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+.legend-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--line);
+  background: var(--card-2);
+  border-radius: var(--r-pill);
+  padding: 4px 11px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink);
+  transition: opacity 0.15s, border-color 0.15s;
+}
+.legend-chip .swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: var(--accent);
+}
+.legend-chip.off {
+  opacity: 0.4;
+  text-decoration: line-through;
+}
+.legend-chip:hover {
+  border-color: var(--accent);
+}

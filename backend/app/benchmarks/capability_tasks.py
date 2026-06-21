@@ -81,6 +81,44 @@ _TASKS: list[dict] = [
                   "Reply with only the number.",
         "grader": {"type": "numeric", "answer": 2},
     },
+    # ---- harder traps: create real spread so not everyone scores 100% ----
+    {
+        "id": "cap-overtake", "kind": "logic",
+        "prompt": "In a race, you overtake the runner in 2nd place. What position "
+                  "are you in now? Reply with only the number.",
+        "grader": {"type": "numeric", "answer": 2},
+    },
+    {
+        "id": "cap-allbut", "kind": "logic",
+        "prompt": "A farmer has 17 sheep. All but 9 die. How many sheep are left? "
+                  "Reply with only the number.",
+        "grader": {"type": "numeric", "answer": 9},
+    },
+    {
+        "id": "cap-closure", "kind": "code",
+        "prompt": "What does this Python print?\n"
+                  "fns = []\nfor i in range(3):\n    fns.append(lambda: i)\n"
+                  "print([f() for f in fns])\nReply with only the list.",
+        "grader": {"type": "exact", "answer": "[2, 2, 2]"},
+    },
+    {
+        "id": "cap-ecount", "kind": "logic",
+        "prompt": "How many times does the letter 'e' appear in this phrase: "
+                  "'these geese need feeding'? Reply with only the number.",
+        "grader": {"type": "numeric", "answer": 9},
+    },
+    {
+        "id": "cap-coin", "kind": "math",
+        "prompt": "A fair coin has landed heads 5 times in a row. What is the "
+                  "probability the next flip is heads? Reply with only a decimal.",
+        "grader": {"type": "numeric", "answer": 0.5},
+    },
+    {
+        "id": "cap-weight", "kind": "knowledge",
+        "prompt": "Which weighs more: a pound of feathers or a pound of bricks? "
+                  "Reply with one word: feathers, bricks, or same.",
+        "grader": {"type": "exact", "answer": "same"},
+    },
 ]
 
 CAPABILITY_TASKS: list[CapabilityTask] = [CapabilityTask(**t) for t in _TASKS]

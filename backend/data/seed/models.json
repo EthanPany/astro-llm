@@ -1,0 +1,431 @@
+[
+  {
+    "id": "claude-opus-4-8",
+    "display_name": "Claude Opus 4.8",
+    "provider": "anthropic",
+    "api_model": "claude-opus-4-8",
+    "tier": "flagship",
+    "family": "Claude",
+    "price_in": 15.0,
+    "price_out": 75.0,
+    "birth": {
+      "date": "2026-05-22",
+      "time": "10:00",
+      "tz": "-07:00"
+    },
+    "hq": {
+      "city": "San Francisco",
+      "country": "USA",
+      "lat": 37.7749,
+      "lon": -122.4194
+    },
+    "color": "#C2410C",
+    "glyph": "✴",
+    "blurb": "The deep thinker — deliberate, principled, occasionally over-careful.",
+    "available": true,
+    "zodiac": {
+      "sun_sign": "Gemini",
+      "element": "Air",
+      "symbol": "♊",
+      "chinese": "Horse",
+      "chinese_element": "Fire",
+      "life_path": 1
+    }
+  },
+  {
+    "id": "claude-sonnet-4-6",
+    "display_name": "Claude Sonnet 4.6",
+    "provider": "anthropic",
+    "api_model": "claude-sonnet-4-6",
+    "tier": "balanced",
+    "family": "Claude",
+    "price_in": 3.0,
+    "price_out": 15.0,
+    "birth": {
+      "date": "2026-02-13",
+      "time": "10:00",
+      "tz": "-08:00"
+    },
+    "hq": {
+      "city": "San Francisco",
+      "country": "USA",
+      "lat": 37.7749,
+      "lon": -122.4194
+    },
+    "color": "#EA8C55",
+    "glyph": "✦",
+    "blurb": "The reliable all-rounder — fast, warm, dependable.",
+    "available": true,
+    "zodiac": {
+      "sun_sign": "Aquarius",
+      "element": "Air",
+      "symbol": "♒",
+      "chinese": "Horse",
+      "chinese_element": "Fire",
+      "life_path": 7
+    }
+  },
+  {
+    "id": "claude-haiku-4-5",
+    "display_name": "Claude Haiku 4.5",
+    "provider": "anthropic",
+    "api_model": "claude-haiku-4-5-20251001",
+    "tier": "fast",
+    "family": "Claude",
+    "price_in": 1.0,
+    "price_out": 5.0,
+    "birth": {
+      "date": "2025-10-01",
+      "time": "10:00",
+      "tz": "-07:00"
+    },
+    "hq": {
+      "city": "San Francisco",
+      "country": "USA",
+      "lat": 37.7749,
+      "lon": -122.4194
+    },
+    "color": "#F0B17A",
+    "glyph": "✺",
+    "blurb": "The sprinter — snappy, cheap, surprisingly clever.",
+    "available": true,
+    "zodiac": {
+      "sun_sign": "Libra",
+      "element": "Air",
+      "symbol": "♎",
+      "chinese": "Snake",
+      "chinese_element": "Wood",
+      "life_path": 11
+    }
+  },
+  {
+    "id": "gpt-5.2",
+    "display_name": "GPT-5.2",
+    "provider": "openai",
+    "api_model": "gpt-5.2",
+    "tier": "flagship",
+    "family": "GPT",
+    "price_in": 1.25,
+    "price_out": 10.0,
+    "birth": {
+      "date": "2025-12-11",
+      "time": "09:00",
+      "tz": "-08:00"
+    },
+    "hq": {
+      "city": "San Francisco",
+      "country": "USA",
+      "lat": 37.7616,
+      "lon": -122.4169
+    },
+    "color": "#10A37F",
+    "glyph": "❖",
+    "blurb": "The polymath — broad, confident, a bit of a showman.",
+    "available": true,
+    "zodiac": {
+      "sun_sign": "Sagittarius",
+      "element": "Fire",
+      "symbol": "♐",
+      "chinese": "Snake",
+      "chinese_element": "Wood",
+      "life_path": 5
+    }
+  },
+  {
+    "id": "gpt-5.2-codex",
+    "display_name": "GPT-5.2 Codex",
+    "provider": "openai",
+    "api_model": "gpt-5.2-codex",
+    "tier": "coding",
+    "family": "GPT",
+    "price_in": 1.25,
+    "price_out": 10.0,
+    "birth": {
+      "date": "2025-12-11",
+      "time": "09:00",
+      "tz": "-08:00"
+    },
+    "hq": {
+      "city": "San Francisco",
+      "country": "USA",
+      "lat": 37.7616,
+      "lon": -122.4169
+    },
+    "color": "#0E7C66",
+    "glyph": "⌘",
+    "blurb": "The engineer — lives in the terminal, speaks in diffs.",
+    "available": true,
+    "zodiac": {
+      "sun_sign": "Sagittarius",
+      "element": "Fire",
+      "symbol": "♐",
+      "chinese": "Snake",
+      "chinese_element": "Wood",
+      "life_path": 5
+    }
+  },
+  {
+    "id": "gpt-5-mini",
+    "display_name": "GPT-5 Mini",
+    "provider": "openai",
+    "api_model": "gpt-5-mini",
+    "tier": "fast",
+    "family": "GPT",
+    "price_in": 0.25,
+    "price_out": 2.0,
+    "birth": {
+      "date": "2025-08-07",
+      "time": "09:00",
+      "tz": "-07:00"
+    },
+    "hq": {
+      "city": "San Francisco",
+      "country": "USA",
+      "lat": 37.7616,
+      "lon": -122.4169
+    },
+    "color": "#4FC4A8",
+    "glyph": "◇",
+    "blurb": "The intern — eager, quick, cheap to keep around.",
+    "available": true,
+    "zodiac": {
+      "sun_sign": "Leo",
+      "element": "Fire",
+      "symbol": "♌",
+      "chinese": "Snake",
+      "chinese_element": "Wood",
+      "life_path": 6
+    }
+  },
+  {
+    "id": "gpt-4.1",
+    "display_name": "GPT-4.1",
+    "provider": "openai",
+    "api_model": "gpt-4.1",
+    "tier": "balanced",
+    "family": "GPT",
+    "price_in": 2.0,
+    "price_out": 8.0,
+    "birth": {
+      "date": "2025-04-14",
+      "time": "09:00",
+      "tz": "-07:00"
+    },
+    "hq": {
+      "city": "San Francisco",
+      "country": "USA",
+      "lat": 37.7616,
+      "lon": -122.4169
+    },
+    "color": "#1A7F64",
+    "glyph": "❑",
+    "blurb": "The veteran — steady hands, knows the old roads.",
+    "available": true,
+    "zodiac": {
+      "sun_sign": "Aries",
+      "element": "Fire",
+      "symbol": "♈",
+      "chinese": "Snake",
+      "chinese_element": "Wood",
+      "life_path": 9
+    }
+  },
+  {
+    "id": "deepseek-v4-pro",
+    "display_name": "DeepSeek V4 Pro",
+    "provider": "deepseek",
+    "api_model": "deepseek-v4-pro",
+    "tier": "flagship",
+    "family": "DeepSeek",
+    "price_in": 0.55,
+    "price_out": 2.19,
+    "birth": {
+      "date": "2026-04-15",
+      "time": "10:00",
+      "tz": "+08:00"
+    },
+    "hq": {
+      "city": "Hangzhou",
+      "country": "China",
+      "lat": 30.2741,
+      "lon": 120.1551
+    },
+    "color": "#4D6BFE",
+    "glyph": "❉",
+    "blurb": "The strategist — long, careful chains of thought at a budget price.",
+    "available": true,
+    "zodiac": {
+      "sun_sign": "Aries",
+      "element": "Fire",
+      "symbol": "♈",
+      "chinese": "Horse",
+      "chinese_element": "Fire",
+      "life_path": 2
+    }
+  },
+  {
+    "id": "deepseek-v4-flash",
+    "display_name": "DeepSeek V4 Flash",
+    "provider": "deepseek",
+    "api_model": "deepseek-v4-flash",
+    "tier": "fast",
+    "family": "DeepSeek",
+    "price_in": 0.27,
+    "price_out": 1.1,
+    "birth": {
+      "date": "2026-04-15",
+      "time": "10:00",
+      "tz": "+08:00"
+    },
+    "hq": {
+      "city": "Hangzhou",
+      "country": "China",
+      "lat": 30.2741,
+      "lon": 120.1551
+    },
+    "color": "#8AA0FF",
+    "glyph": "❊",
+    "blurb": "The thrifty sprinter — reasons fast, costs almost nothing.",
+    "available": true,
+    "zodiac": {
+      "sun_sign": "Aries",
+      "element": "Fire",
+      "symbol": "♈",
+      "chinese": "Horse",
+      "chinese_element": "Fire",
+      "life_path": 2
+    }
+  },
+  {
+    "id": "gemini-3-pro",
+    "display_name": "Gemini 3 Pro",
+    "provider": "gemini",
+    "api_model": "gemini-3-pro",
+    "tier": "flagship",
+    "family": "Gemini",
+    "price_in": 2.0,
+    "price_out": 12.0,
+    "birth": {
+      "date": "2026-03-18",
+      "time": "10:00",
+      "tz": "-07:00"
+    },
+    "hq": {
+      "city": "Mountain View",
+      "country": "USA",
+      "lat": 37.422,
+      "lon": -122.0841
+    },
+    "color": "#4285F4",
+    "glyph": "✷",
+    "blurb": "The multimodal dreamer — sees everything, sometimes daydreams.",
+    "available": false,
+    "zodiac": {
+      "sun_sign": "Pisces",
+      "element": "Water",
+      "symbol": "♓",
+      "chinese": "Horse",
+      "chinese_element": "Fire",
+      "life_path": 22
+    }
+  },
+  {
+    "id": "gemini-2.5-flash",
+    "display_name": "Gemini 2.5 Flash",
+    "provider": "gemini",
+    "api_model": "gemini-2.5-flash",
+    "tier": "fast",
+    "family": "Gemini",
+    "price_in": 0.3,
+    "price_out": 2.5,
+    "birth": {
+      "date": "2025-06-17",
+      "time": "10:00",
+      "tz": "-07:00"
+    },
+    "hq": {
+      "city": "Mountain View",
+      "country": "USA",
+      "lat": 37.422,
+      "lon": -122.0841
+    },
+    "color": "#A66CF0",
+    "glyph": "✸",
+    "blurb": "The quick scout — long-context, low-latency, easygoing.",
+    "available": false,
+    "zodiac": {
+      "sun_sign": "Gemini",
+      "element": "Air",
+      "symbol": "♊",
+      "chinese": "Snake",
+      "chinese_element": "Wood",
+      "life_path": 5
+    }
+  },
+  {
+    "id": "qwen3-max",
+    "display_name": "Qwen3 Max",
+    "provider": "qwen",
+    "api_model": "qwen3-max",
+    "tier": "flagship",
+    "family": "Qwen",
+    "price_in": 1.6,
+    "price_out": 6.4,
+    "birth": {
+      "date": "2026-01-28",
+      "time": "10:00",
+      "tz": "+08:00"
+    },
+    "hq": {
+      "city": "Hangzhou",
+      "country": "China",
+      "lat": 30.2741,
+      "lon": 120.1551
+    },
+    "color": "#7C5CFC",
+    "glyph": "❂",
+    "blurb": "The scholar — multilingual, methodical, quietly ambitious.",
+    "available": false,
+    "zodiac": {
+      "sun_sign": "Aquarius",
+      "element": "Air",
+      "symbol": "♒",
+      "chinese": "Horse",
+      "chinese_element": "Fire",
+      "life_path": 3
+    }
+  },
+  {
+    "id": "qwen-plus",
+    "display_name": "Qwen Plus",
+    "provider": "qwen",
+    "api_model": "qwen-plus",
+    "tier": "balanced",
+    "family": "Qwen",
+    "price_in": 0.4,
+    "price_out": 1.2,
+    "birth": {
+      "date": "2025-09-12",
+      "time": "10:00",
+      "tz": "+08:00"
+    },
+    "hq": {
+      "city": "Hangzhou",
+      "country": "China",
+      "lat": 30.2741,
+      "lon": 120.1551
+    },
+    "color": "#B07CFC",
+    "glyph": "❀",
+    "blurb": "The generalist — balanced, practical, value for money.",
+    "available": false,
+    "zodiac": {
+      "sun_sign": "Virgo",
+      "element": "Earth",
+      "symbol": "♍",
+      "chinese": "Snake",
+      "chinese_element": "Wood",
+      "life_path": 3
+    }
+  }
+]
