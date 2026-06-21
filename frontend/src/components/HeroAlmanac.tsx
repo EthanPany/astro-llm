@@ -90,9 +90,9 @@ export function HeroAlmanac({ dash }: { dash: DashboardPayload }) {
 }
 
 function splitSummary(s: string): { zh: string; en: string } {
-  // summaries are "<chinese>。 <english>." — split on the first ASCII letter run
-  const m = s.match(/^(.*?[。.])\s*([A-Za-z].*)$/);
-  if (m) return { zh: m[1].trim(), en: m[2].trim() };
+  // summaries are "<chinese>。 <english>." — split on the first ideographic period
+  const i = s.indexOf("。");
+  if (i >= 0) return { zh: s.slice(0, i + 1).trim(), en: s.slice(i + 1).trim() };
   return { zh: s, en: "" };
 }
 

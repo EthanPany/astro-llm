@@ -14,9 +14,11 @@ WORKDIR /app
 # uv for fast, reproducible installs
 RUN pip install --no-cache-dir uv
 
-# install backend deps first (better layer caching)
-COPY backend/pyproject.toml /app/backend/pyproject.toml
-RUN cd /app/backend && uv pip install --system -e .
+# install runtime deps as a cached layer (the app runs as a local package from
+# the workdir, so we never need to build/install the project itself)
+RUN uv pip install --system \
+    "fastapi>=0.115" "uvicorn[standard]>=0.32" "httpx>=0.27" "pydantic>=2.9" \
+    "pydantic-settings>=2.6" "python-dotenv>=1.0" "apscheduler>=3.10" "mcp>=1.2"
 
 # app code + committed seed data
 COPY backend/ /app/backend/
