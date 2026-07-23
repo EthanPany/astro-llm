@@ -90,6 +90,12 @@ frontend/  React + Vite + TypeScript, handwritten CSS, GSAP, hand-drawn SVG char
 
 Full data contracts: [`ARCHITECTURE.md`](./ARCHITECTURE.md).
 
+### Earlier prompt harness
+
+`experiments/astro-twin-v1` preserves the earlier AstroTwin dual-pipeline
+prompt-testing harness. It remains runnable as a standalone Python project and
+records its exact source revision in `SOURCE_REPOSITORIES.md`.
+
 ### API
 `GET /api/dashboard` · `GET /api/models` · `GET /api/dilemmas` ·
 `POST /api/match` · `POST /api/harmonize` · `POST /api/judge` · `GET /api/health`

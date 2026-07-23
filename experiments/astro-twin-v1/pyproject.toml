@@ -1,0 +1,17 @@
+[project]
+name = "astrotwin-v1"
+version = "0.1.0"
+description = "Prompt-testing harness for the Astro Twin dual pipeline (astrology vs work-experience)."
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=2.35.0",
+    "playwright>=1.59.0",
+    "pydantic>=2.13.4",
+    "python-dotenv>=1.2.2",
+]
+
+# Note: this project is run via `python -m astrotwin.interactive` with the
+# package on PYTHONPATH (see run.sh). We deliberately do NOT install it as a
+# distribution because Python 3.13 + uv's editable install combo writes a .pth
+# file beginning with `_` that 3.13 treats as hidden. Using PYTHONPATH avoids
+# the issue entirely and keeps the workflow obvious.
